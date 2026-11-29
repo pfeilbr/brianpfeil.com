@@ -23,6 +23,8 @@ Le site dépasse désormais le blog. [Apprendre](/fr/learn/) rassemble des cours
 Commencez par les [articles](/fr/post/) ou les [projets](/fr/projects/), parcourez par [étiquette](/fr/tags/), ou voyez [tout, année par année](/fr/archive/).
 
 
+{{< social-label >}}
+
 <div class="about-social">
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>

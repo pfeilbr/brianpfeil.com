@@ -1360,6 +1360,12 @@ html[data-theme="dark"] .ic {
    from the topic sprite, tinted in each network's colour; the labels stay in
    the text colour. Scoped under .prose to outrank its link styling. */
 .prose .about-social { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+/* Same small uppercase label as .hub-socials-label on the home page. */
+.prose .about-social-label {
+  margin: 2rem 0 0.625rem; font-size: 0.75rem; line-height: 1rem; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint);
+}
+.prose .about-social-label + .about-social { margin-top: 0; }
 .prose .about-social a,
 .prose .about-social .social-copy { display: flex; align-items: center; text-decoration: none; color: currentColor; font-size: 14px; }
 .prose .about-social a:hover,

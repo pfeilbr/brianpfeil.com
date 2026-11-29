@@ -23,6 +23,8 @@ layout = "page"
 [記事](/ja/post/)や[プロジェクト](/ja/projects/)から始めるか、[タグ](/ja/tags/)で探すか、[年ごとの一覧](/ja/archive/)からどうぞ。
 
 
+{{< social-label >}}
+
 <div class="about-social">
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>

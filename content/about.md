@@ -23,6 +23,8 @@ The site has grown beyond the blog. [Learn](/learn/) gathers free courses and do
 Start with the [posts](/post/) or [projects](/projects/), browse by [tag](/tags/), or see [everything by year](/archive/).
 
 
+{{< social-label >}}
+
 <div class="about-social">
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>

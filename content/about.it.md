@@ -23,6 +23,8 @@ Il sito ormai è più di un blog. [Impara](/it/learn/) raccoglie corsi e documen
 Inizia dai [post](/it/post/) o dai [progetti](/it/projects/), sfoglia per [tag](/it/tags/) oppure guarda [tutto per anno](/it/archive/).
 
 
+{{< social-label >}}
+
 <div class="about-social">
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>

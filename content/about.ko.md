@@ -23,6 +23,8 @@ layout = "page"
 [글](/ko/post/)이나 [프로젝트](/ko/projects/)부터 시작하거나, [태그](/ko/tags/)로 둘러보거나, [연도별 전체 글](/ko/archive/)을 확인해 보세요.
 
 
+{{< social-label >}}
+
 <div class="about-social">
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>
