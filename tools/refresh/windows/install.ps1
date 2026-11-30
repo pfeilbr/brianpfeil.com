@@ -1,0 +1,40 @@
+# Set up (or update) the daily content sync on the Windows desktop. Repeatable.
+#   powershell -ExecutionPolicy Bypass -File install.ps1 [-At 04:47]
+# Puts portable Node + playwright-core and this folder's scripts in %USERPROFILE%\site-sync,
+# and registers the Task Scheduler task "brianpfeil.com daily sync" (runs while signed in, since
+# the Instagram harvest opens a Chrome window off-screen).
+# One-time by hand afterwards: sign in to Instagram in the sync's own Chrome profile:
+#   & "$env:USERPROFILE\site-sync\node\node.exe" "$env:USERPROFILE\site-sync\harvest.mjs" --login
+param([string]$At = '04:47', [string]$Distro = 'Ubuntu', [string]$WslUser = 'pfeilbr')
+$ErrorActionPreference = 'Stop'
+$Root = Join-Path $env:USERPROFILE 'site-sync'
+New-Item -ItemType Directory -Force $Root | Out-Null
+
+# Node (portable, no admin)
+if (-not (Test-Path "$Root\node\node.exe")) {
+  $v = (Invoke-RestMethod https://nodejs.org/dist/index.json | ? { $_.lts -and $_.version -like 'v22.*' } | select -First 1).version
+  $zip = "$env:TEMP\node-$v-win-x64.zip"
+  Invoke-WebRequest "https://nodejs.org/dist/$v/node-$v-win-x64.zip" -OutFile $zip
+  Expand-Archive $zip -DestinationPath $Root -Force
+  Rename-Item "$Root\node-$v-win-x64" 'node'; Remove-Item $zip
+}
+
+# Scripts, copied out of the WSL checkout (Task Scheduler and execution policy dislike UNC paths)
+$src = "\\wsl.localhost\$Distro\home\$WslUser\projects\brianpfeil.com\tools\refresh\windows"
+Copy-Item "$src\harvest.mjs", "$src\daily-sync.ps1" $Root -Force
+if (-not (Test-Path "$Root\node_modules\playwright-core")) {
+  Push-Location $Root
+  '{"type":"module","private":true}' | Set-Content package.json -Encoding ascii
+  & "$Root\node\npm.cmd" install --no-audit --no-fund --silent playwright-core@1
+  Pop-Location
+}
+
+$action  = New-ScheduledTaskAction -Execute 'powershell.exe' `
+  -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$Root\daily-sync.ps1`""
+$trigger = New-ScheduledTaskTrigger -Daily -At $At
+$set     = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -ExecutionTimeLimit (New-TimeSpan -Hours 3) `
+  -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+$who     = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
+Register-ScheduledTask -TaskName 'brianpfeil.com daily sync' -Action $action -Trigger $trigger -Settings $set `
+  -Principal $who -Description 'Instagram harvest + make refresh COMMIT=1 (brianpfeil.com tools/refresh/windows)' -Force | Out-Null
+"installed: $Root, task 'brianpfeil.com daily sync' daily at $At"
