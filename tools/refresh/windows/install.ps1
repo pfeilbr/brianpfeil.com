@@ -18,8 +18,11 @@ if (-not (Test-Path "$Root\node\node.exe")) {
   if (-not $v) { throw 'could not find the Node 22 LTS version' }
   $zip = "$env:TEMP\node-$v-win-x64.zip"
   Invoke-WebRequest "https://nodejs.org/dist/$v/node-$v-win-x64.zip" -OutFile $zip
-  Expand-Archive $zip -DestinationPath $Root -Force
-  Rename-Item "$Root\node-$v-win-x64" 'node'; Remove-Item $zip
+  if (-not (Test-Path "$Root\node-$v-win-x64")) { Expand-Archive $zip -DestinationPath $Root -Force }
+  # antivirus holds a fresh unzip open for a few seconds; retry the rename
+  foreach ($i in 1..30) { try { Rename-Item "$Root\node-$v-win-x64" 'node' -EA Stop; break } catch { Start-Sleep 2 } }
+  if (-not (Test-Path "$Root\node\node.exe")) { throw 'could not put Node in place' }
+  Remove-Item $zip -EA 0
 }
 
 # Scripts, copied out of the WSL checkout by WSL itself (\\wsl.localhost is not reliably mounted
