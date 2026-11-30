@@ -16,17 +16,18 @@ function Say($m) { "$(Get-Date -Format 'HH:mm:ss') $m" | Tee-Object -FilePath $L
 function Wsl([string[]]$a) { & wsl.exe -d $Distro -u $WslUser --cd "~" -- @a 2>&1 | % { $_ -replace "`0", '' } | Tee-Object -FilePath $Log -Append; $LASTEXITCODE }
 
 Say '=== daily sync start'
-$Daily = "/home/$WslUser/projects/brianpfeil.com/tools/refresh/windows/daily.sh"
-$rc = Wsl @('bash', '-l', $Daily, 'snippet')
-$Snippet = "\\wsl.localhost\$Distro\home\$WslUser\projects\instagram-archive\tmp\harvest-snippet.js"
+function ToWsl($p) { '/mnt/' + $p.Substring(0,1).ToLower() + ($p.Substring(2) -replace '\\', '/') }
+$Daily   = "/home/$WslUser/projects/brianpfeil.com/tools/refresh/windows/daily.sh"
+$Snippet = Join-Path $Root 'harvest-snippet.js'
+Remove-Item $Snippet -EA 0
+$rc = Wsl @('bash', '-l', $Daily, 'snippet', (ToWsl $Snippet))
 if ($rc -eq 0 -and (Test-Path $Snippet)) {
   Say 'harvest: Instagram in Chrome'
   & $Node (Join-Path $PSScriptRoot 'harvest.mjs') --snippet $Snippet --out $Inbox 2>&1 | Tee-Object -FilePath $Log -Append
   Say "harvest exit $LASTEXITCODE"
 } else { Say "snippet failed ($rc); skipping the harvest" }
 
-$InboxWsl = '/mnt/' + $Inbox.Substring(0,1).ToLower() + ($Inbox.Substring(2) -replace '\\', '/')
-$rc = Wsl @('bash', '-l', $Daily, 'refresh', $InboxWsl)
+$rc = Wsl @('bash', '-l', $Daily, 'refresh', (ToWsl $Inbox))
 Say "=== daily sync end (refresh exit $rc)"
 Get-ChildItem $Logs -Filter *.log | ? LastWriteTime -lt (Get-Date).AddDays(-60) | Remove-Item -EA 0
 exit $rc

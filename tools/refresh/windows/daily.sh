@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The WSL half of the Windows desktop's daily sync (daily-sync.ps1 calls it).
 #
-#   daily.sh snippet          write the Instagram collector to instagram-archive/tmp/
+#   daily.sh snippet <dest>   write the Instagram collector and copy it to <dest> (a Windows path under /mnt/c)
 #   daily.sh refresh <dir>    file captures from <dir>, then make refresh COMMIT=1
 #
 # refresh = every content refresher (music, YouTube, Twitch, movies, GitHub, lab notes,
@@ -15,7 +15,7 @@ ARCHIVE="$HOME/projects/instagram-archive"
 case "${1:-}" in
   snippet)
     git -C "$ARCHIVE" pull --ff-only -q
-    python3 "$ARCHIVE/scripts/refresh.py" snippet
+    python3 "$ARCHIVE/scripts/refresh.py" snippet && cp "$ARCHIVE/tmp/harvest-snippet.js" "${2:?dest}"
     ;;
   refresh)
     dir="${2:?capture dir}"
@@ -28,5 +28,5 @@ case "${1:-}" in
     git -C "$HOME/projects/learn" pull --ff-only -q || true
     cd "$SITE" && rm -rf public && make refresh COMMIT=1
     ;;
-  *) echo "usage: daily.sh snippet | refresh <capture dir>" >&2; exit 2 ;;
+  *) echo "usage: daily.sh snippet <dest> | refresh <capture dir>" >&2; exit 2 ;;
 esac

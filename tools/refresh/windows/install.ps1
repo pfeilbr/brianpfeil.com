@@ -19,9 +19,12 @@ if (-not (Test-Path "$Root\node\node.exe")) {
   Rename-Item "$Root\node-$v-win-x64" 'node'; Remove-Item $zip
 }
 
-# Scripts, copied out of the WSL checkout (Task Scheduler and execution policy dislike UNC paths)
-$src = "\\wsl.localhost\$Distro\home\$WslUser\projects\brianpfeil.com\tools\refresh\windows"
-Copy-Item "$src\harvest.mjs", "$src\daily-sync.ps1" $Root -Force
+# Scripts, copied out of the WSL checkout by WSL itself (\\wsl.localhost is not reliably mounted
+# in non-interactive sessions, and execution policy dislikes UNC paths)
+$dst = '/mnt/' + $Root.Substring(0,1).ToLower() + ($Root.Substring(2) -replace '\\', '/')
+& wsl.exe -d $Distro -u $WslUser -- cp "/home/$WslUser/projects/brianpfeil.com/tools/refresh/windows/harvest.mjs" `
+  "/home/$WslUser/projects/brianpfeil.com/tools/refresh/windows/daily-sync.ps1" "$dst/"
+if ($LASTEXITCODE) { throw 'could not copy the scripts out of WSL' }
 if (-not (Test-Path "$Root\node_modules\playwright-core")) {
   Push-Location $Root
   '{"type":"module","private":true}' | Set-Content package.json -Encoding ascii
