@@ -13,7 +13,11 @@ $WslUser = 'pfeilbr'
 New-Item -ItemType Directory -Force $Logs, $Inbox | Out-Null
 $Log = Join-Path $Logs ((Get-Date -Format 'yyyy-MM-dd') + '.log')
 function Say($m) { "$(Get-Date -Format 'HH:mm:ss') $m" | Tee-Object -FilePath $Log -Append }
-function Wsl([string[]]$a) { & wsl.exe -d $Distro -u $WslUser --cd "~" -- @a 2>&1 | % { $_ -replace "`0", '' } | Tee-Object -FilePath $Log -Append; $LASTEXITCODE }
+# Output goes to the log only; the function's sole return value is the exit code.
+function Wsl([string[]]$a) {
+  & wsl.exe -d $Distro -u $WslUser --cd "~" -- @a 2>&1 | % { Add-Content -Path $Log -Value ("$_" -replace "`0", '') }
+  return $LASTEXITCODE
+}
 
 Say '=== daily sync start'
 function ToWsl($p) { '/mnt/' + $p.Substring(0,1).ToLower() + ($p.Substring(2) -replace '\\', '/') }
