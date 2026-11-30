@@ -43,7 +43,7 @@ $action  = New-ScheduledTaskAction -Execute 'powershell.exe' `
 $trigger = New-ScheduledTaskTrigger -Daily -At $At
 $set     = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -ExecutionTimeLimit (New-TimeSpan -Hours 3) `
   -MultipleInstances IgnoreNew -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-$who     = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
+$who     = New-ScheduledTaskPrincipal -UserId ([Security.Principal.WindowsIdentity]::GetCurrent().Name) -LogonType Interactive -RunLevel Limited
 Register-ScheduledTask -TaskName 'brianpfeil.com daily sync' -Action $action -Trigger $trigger -Settings $set `
   -Principal $who -Description 'Instagram harvest + make refresh COMMIT=1 (brianpfeil.com tools/refresh/windows)' -Force | Out-Null
 "installed: $Root, task 'brianpfeil.com daily sync' daily at $At"
