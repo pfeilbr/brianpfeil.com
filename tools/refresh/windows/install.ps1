@@ -12,7 +12,10 @@ New-Item -ItemType Directory -Force $Root | Out-Null
 
 # Node (portable, no admin)
 if (-not (Test-Path "$Root\node\node.exe")) {
-  $v = (Invoke-RestMethod https://nodejs.org/dist/index.json | ? { $_.lts -and $_.version -like 'v22.*' } | select -First 1).version
+  [Net.ServicePointManager]::SecurityProtocol = 'Tls12'
+  $all = Invoke-RestMethod https://nodejs.org/dist/index.json   # PS 5 hands the array over whole: unroll it
+  $v = @($all | % { $_ } | ? { $_.lts -and $_.version -like 'v22.*' })[0].version
+  if (-not $v) { throw 'could not find the Node 22 LTS version' }
   $zip = "$env:TEMP\node-$v-win-x64.zip"
   Invoke-WebRequest "https://nodejs.org/dist/$v/node-$v-win-x64.zip" -OutFile $zip
   Expand-Archive $zip -DestinationPath $Root -Force
