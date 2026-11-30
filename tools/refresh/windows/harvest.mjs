@@ -34,20 +34,29 @@ if (process.argv.includes('--login')) {
   process.exit(0);
 }
 
-const fail = (msg) => { console.error(`harvest: ${msg}`); return ctx.close().then(() => process.exit(2)); };
+const shot = path.join(HOME, 'site-sync', 'logs', 'harvest-failed.png');
+const fail = async (msg) => {
+  console.error(`harvest: ${msg} (screenshot: ${shot})`);
+  await page.screenshot({ path: shot }).catch(() => {});
+  await ctx.close(); process.exit(2);
+};
 await page.waitForTimeout(6000);
-if (/accounts\/login/.test(page.url()) || await page.locator('input[name="password"]').count())
-  await fail('this Chrome profile is signed out of Instagram: run  node harvest.mjs --login');
+// sessionid is httpOnly, so ask the browser, not the page
+const signedIn = (await ctx.cookies('https://www.instagram.com')).some(c => c.name === 'sessionid' && c.value);
+if (!signedIn) await fail('this Chrome profile is signed out of Instagram: run  node harvest.mjs --login');
 
 // The snippet ends in top-level awaits (posts(), copyButton()). Wrap it in an async function and
 // pass it as the CDP expression itself: page CSP blocks eval(), not DevTools evaluation.
 const src = fs.readFileSync(arg('--snippet'), 'utf8');
 const out = await page.evaluate(`(async () => {\n${src}\n;return JSON.stringify({
+  armed: window.__IGH.armed ? window.__IGH.armed() : null,
   status: window.__IGH.status ? window.__IGH.status() : null, capture: window.__IGH.lastCapture || null }); })()`);
-const { status, capture } = JSON.parse(out);
-console.log('harvest:', JSON.stringify({ outcome: status?.outcome, pages: status?.pages, items: status?.items,
+const { armed, status, capture } = JSON.parse(out);
+console.log('harvest:', JSON.stringify({ armed, outcome: status?.outcome, pages: status?.pages, items: status?.items,
   errors: status?.errors }));
-if (!capture) await fail(`no capture (${status?.outcome || 'unknown'})`);
+if (!capture) await fail(armed === false
+  ? 'no capture: the profile timeline never loaded (no request to replay)'
+  : `no capture (${status?.outcome || 'unknown'})`);
 
 const dir = arg('--out'); fs.mkdirSync(dir, { recursive: true });
 const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
