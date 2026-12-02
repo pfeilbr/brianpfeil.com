@@ -44,7 +44,8 @@ network's colour, B's call 2026-11-07), then wide cards for Architecture guides,
 Articles and Learn, plain cards listed in `data/home.yaml` (projects, apps,
 lab notes, AI, GitHub, résumé; titles/blurbs `hub_<key>_title` /
 `hub_<key>_blurb`), and one "Off the clock" card for media, movies, music, the tech digest
-and subscriptions (its title links `/off-the-clock/`, which is also in the nav). Archive and Tags are footer-only. The footer's site map
+and subscriptions, plus the skiing site skiing.brianpfeil.com (an item with a `url`, linked as is, B's call
+2026-12-02) (its title links `/off-the-clock/`, which is also in the nav). Archive and Tags are footer-only. The footer's site map
 (`partials/footer.html`) links every section not in the nav.
 `tools/site-check/check_structure.py` (verify and CI) holds all of this in
 place in every language.

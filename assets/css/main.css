@@ -3855,6 +3855,7 @@ a:hover > .tag-n { color: inherit; }
 .food-tile:hover img { opacity: 0.85; }
 .food-tile:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 [data-ic="i-food"] { --ic-c: #e11d48; }
+[data-ic="i-ski"] { --ic-c: #0b63ce; }
 
 /* ---------------------------------------------------------------------------
    Tech Digest (/tech-digest/, partials/techdigest-view.html). Posts look like

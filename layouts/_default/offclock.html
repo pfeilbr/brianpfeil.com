@@ -14,7 +14,7 @@
 
   <div class="hub-grid offclock-grid">
     {{ range partial "offclock-items.html" . }}
-    <a class="hub-card hub-link" href="{{ $prefix }}{{ .path }}/" data-ic="{{ .icon }}">
+    <a class="hub-card hub-link" href="{{ with .url }}{{ . }}{{ else }}{{ $prefix }}{{ .path }}/{{ end }}" data-ic="{{ .icon }}">
       {{ partial "icons/chip.html" (dict "id" .icon "size" "lg") }}
       <span class="hub-card-text">
         <span class="hub-card-title">{{ i18n (printf "hub_%s_title" .key) }}</span>

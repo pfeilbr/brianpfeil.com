@@ -37,6 +37,8 @@ LANGS = ("en", "zh", "es", "pt", "fr", "de", "it", "ja", "ko")
 NAV = ("architecture", "courses", "learn", "post", "projects", "off-the-clock", "about")
 # /off-the-clock/ (the nav's "Off the clock") links each of these pages.
 OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest")
+# ...and these other sites of B's, by full URL (B, 2026-12-02: skiing under Off the clock).
+OFF_THE_CLOCK_SITES = ("https://skiing.brianpfeil.com/",)
 
 FRONT = re.compile(r"\A\+\+\+\n(.*?)\n\+\+\+", re.S)
 ROW = re.compile(r'<article class="?post-preview post-row[^>]*data-href="?([^">\s]+)')
@@ -159,6 +161,7 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
             text = f.read_text(encoding="utf-8")
             missing = [p for p in OFF_THE_CLOCK
                        if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', text)]
+            missing += [u for u in OFF_THE_CLOCK_SITES if not re.search(rf'href="?{re.escape(u)}["\s>]', text)]
             if missing:
                 errors.append(f"/{lang}/off-the-clock/: no link to {', '.join(missing)}")
         for path, kind in (("post", "article"), ("notes", "note")):

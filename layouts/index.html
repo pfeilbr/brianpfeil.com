@@ -228,7 +228,7 @@
     {{ partial "offclock-strip.html" $prefix }}
     <ul class="hub-offclock">
       {{ range partial "offclock-items.html" . }}
-      <li><a href="{{ $prefix }}{{ .path }}/" data-ic="{{ .icon }}">{{ partial "icons/chip.html" (dict "id" .icon "size" "sm") }}<span>{{ i18n (printf "hub_%s_title" .key) }}</span><small>{{ .count }}</small></a></li>
+      <li><a href="{{ with .url }}{{ . }}{{ else }}{{ $prefix }}{{ .path }}/{{ end }}" data-ic="{{ .icon }}">{{ partial "icons/chip.html" (dict "id" .icon "size" "sm") }}<span>{{ i18n (printf "hub_%s_title" .key) }}</span><small>{{ .count }}</small></a></li>
       {{ end }}
     </ul>
   </section>

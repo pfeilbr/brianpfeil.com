@@ -24,7 +24,8 @@ def home(pre):
 
 
 def offclock(pre):
-    return "".join(f'<a class="hub-card hub-link" href={pre}/{p}/ data-ic=x>{p}</a>' for p in cs.OFF_THE_CLOCK)
+    return "".join(f'<a class="hub-card hub-link" href={pre}/{p}/ data-ic=x>{p}</a>' for p in cs.OFF_THE_CLOCK) + "".join(
+        f'<a class="hub-card hub-link" href="{u}" data-ic=x>{u}</a>' for u in cs.OFF_THE_CLOCK_SITES)
 
 
 def row(slug):
@@ -76,6 +77,11 @@ class StructureTest(unittest.TestCase):
     def test_off_the_clock_without_a_page_link_fails(self):
         self.write(cs.page(self.public, "es", "off-the-clock"), offclock("/es").replace("/es/music/", "/es/x/"))
         self.assertIn("/es/off-the-clock/: no link to music", self.check())
+
+    def test_off_the_clock_without_the_skiing_site_fails(self):
+        self.write(cs.page(self.public, "fr", "off-the-clock"),
+                   offclock("/fr").replace("https://skiing.brianpfeil.com/", "https://example.com/"))
+        self.assertIn("/fr/off-the-clock/: no link to https://skiing.brianpfeil.com/", self.check())
 
     def test_off_the_clock_linking_another_language_fails(self):
         self.write(cs.page(self.public, "de", "off-the-clock"), offclock(""))
