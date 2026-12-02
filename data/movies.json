@@ -2234,14 +2234,6 @@
       "offers": [
         {
           "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/sixteen-candles--1032030",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "Hulu",
           "icon": "/movies/services/hulu.webp",
           "url": "https://www.hulu.com/watch/153ae7f9-3419-4b23-b6c5-b93afbf47d44",
@@ -2316,8 +2308,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-john-hughes/3620992",
-          "price": "$39.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-hughes/3620992",
+          "price": "$31.99",
           "quality": "DVD"
         },
         {
@@ -2329,7 +2321,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Weird Science",
@@ -2431,6 +2423,54 @@
       "offers": [
         {
           "type": "stream",
+          "service": "AMC Plus Apple TV channel",
+          "icon": "/movies/services/appletvamcplus.webp",
+          "url": "https://tv.apple.com",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "AMC+",
+          "icon": "/movies/services/amcplus.webp",
+          "url": "https://www.amcplus.com/movies/weird-science--1055127",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "AMC+ Amazon Channel",
+          "icon": "/movies/services/amazonamcplus.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.45eacaa0-b4e3-4ab0-943a-dee796d6de6a",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "AMC+ Roku Premium Channel",
+          "icon": "/movies/services/rokuchannelamcplus.webp",
+          "url": "https://app.roku.com/details/70a25fdf79775023995aeaad0e514425/weird-science?source=bing",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "BBC America",
+          "icon": "/movies/services/bbcamerica.webp",
+          "url": "https://www.bbcamerica.com/movies/weird-science--1055127",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDMxMTg",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "YouTube TV",
           "icon": "/movies/services/youtubetv.webp",
           "url": "https://tv.youtube.com/browse/UC5_BJ98ChzokT9e2dKWKR6g",
@@ -2465,9 +2505,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000BMUVFQ?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$20.06",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B00UGQHCXG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$12.99",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -2497,8 +2537,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-weird-science-john-hughes/3620981",
-          "price": "$49.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-weird-science-hughes/3620981",
+          "price": "$39.99",
           "quality": "DVD"
         },
         {
@@ -2510,7 +2550,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Real Genius",
@@ -2620,9 +2660,25 @@
         },
         {
           "type": "stream",
+          "service": "BBC America",
+          "icon": "/movies/services/bbcamerica.webp",
+          "url": "https://www.bbcamerica.com/movies/real-genius--1054060",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "fuboTV",
           "icon": "/movies/services/fubotv.webp",
           "url": "https://www.fubo.tv/welcome/program/MV000183490000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDY3Njg",
           "price": null,
           "quality": "HD"
         },
@@ -2711,11 +2767,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Real-Genius/26354",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Road House",
@@ -2807,10 +2863,42 @@
       "trailer": "YH3BMICpXyA",
       "offers": [
         {
+          "type": "free",
+          "service": "Fawesome",
+          "icon": "/movies/services/fawesometv.webp",
+          "url": "https://fawesome.tv/movies/10875155/road-house?utm_source=justwatch&utm_medium=feed",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV000271480000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "MGM+ Amazon Channel",
+          "icon": "/movies/services/amazonepix.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1a3525f3-aeac-4043-9881-1e2b2428383b",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDM3OTY",
+          "price": null,
+          "quality": "HD"
+        },
+        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3cb9526e-e7d2-4780-b981-384e3904d3a5",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1a3525f3-aeac-4043-9881-1e2b2428383b",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -2875,11 +2963,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Road-House/140666",
-          "price": "$5.00",
+          "price": "$14.99",
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "The Notebook",
@@ -2979,6 +3067,46 @@
           "quality": "SD"
         },
         {
+          "type": "free",
+          "service": "YouTube Free",
+          "icon": "/movies/services/youtubefree.webp",
+          "url": "https://www.youtube.com/watch?v=q-pY1Sy4iTA",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Apple TV",
+          "icon": "/movies/services/appletvplus.webp",
+          "url": "https://tv.apple.com/us/movie/the-notebook/umc.cmc.2c4fe2l41ytc6uz845wyzxyb8?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Apple TV Amazon Channel",
+          "icon": "/movies/services/amazonappletvplus.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b8ba6da7-bca9-bf94-4020-3061f9e1f5e3",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV001426430000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDIxMTg",
+          "price": null,
+          "quality": "HD"
+        },
+        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -3051,7 +3179,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "A River Runs Through It",
@@ -3194,7 +3322,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/0767836359?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$6.06",
+          "price": "$6.31",
           "quality": "DVD"
         },
         {
@@ -3226,11 +3354,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/A-River-Runs-Through-It/15418",
-          "price": "$7.99",
+          "price": "$13.99",
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Wedding Crashers",
@@ -3390,7 +3518,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B000BKVQS4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$6.49",
+          "price": "$5.29",
           "quality": "DVD"
         },
         {
@@ -3426,7 +3554,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Evil Dead II",
@@ -3536,27 +3664,19 @@
         },
         {
           "type": "stream",
-          "service": "HBO Max",
-          "icon": "/movies/services/max.webp",
-          "url": "https://play.hbomax.com/show/0f91efa9-deb9-4d82-b260-f6cc8954c004?utm_source=universal_search",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "HBO Max Amazon Channel",
-          "icon": "/movies/services/amazonhbomax.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.963f58fe-1879-4191-acb6-24644d5be03b",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "IndieFlix Shorts Amazon Channel",
           "icon": "/movies/services/amazonindieflix.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.963f58fe-1879-4191-acb6-24644d5be03b",
           "price": null,
           "quality": "SD"
+        },
+        {
+          "type": "stream",
+          "service": "Lionsgate+ Amazon Channel",
+          "icon": "/movies/services/amazonlionsgateplus.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.963f58fe-1879-4191-acb6-24644d5be03b",
+          "price": null,
+          "quality": "HD"
         },
         {
           "type": "rent",
@@ -3610,8 +3730,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-evil-dead-2-bruce-campbell/3620620",
-          "price": "$16.09",
+          "url": "https://www.barnesandnoble.com/w/dvd-evil-dead-2-film-collection-evil-dead-2-film-collection-dvd/1150306545",
+          "price": "$27.19",
           "quality": "DVD"
         },
         {
@@ -3623,7 +3743,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Teen Wolf",
@@ -3864,11 +3984,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Teen-Wolf/140927",
-          "price": "$9.99",
+          "price": "$14.99",
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "The Wolf of Wall Street",
@@ -3978,6 +4098,14 @@
         },
         {
           "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV004884690000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "Paramount Plus Essential",
           "icon": "/movies/services/paramountplusessential.webp",
           "url": "https://www.paramountplus.com/movies/wolf-of-wall-street/r_f3sYrm5VnjVJz1fQfYN3D_rxus_4y4?searchReferral=publisher&source=search-feeds",
@@ -4076,8 +4204,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-the-wolf-of-wall-street-rowland-v-lee/1147542086",
-          "price": "$38.49",
+          "url": "https://www.barnesandnoble.com/w/dvd-the-wolf-of-wall-street-leonardo-dicaprio/24205795",
+          "price": "$7.79",
           "quality": "DVD"
         },
         {
@@ -4089,7 +4217,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-02"
     },
     {
       "title": "Air",
@@ -12513,5 +12641,5 @@
       "refreshed": "2026-11-29"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-02"
 }
