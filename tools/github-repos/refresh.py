@@ -117,6 +117,8 @@ def post_tags(posts_dir=POSTS):
     """repo name -> set of lowercased tags/categories from its article."""
     out = {}
     for path in sorted(posts_dir.glob("*.md")):
+        if len(path.suffixes) > 1:  # a translation (foo.zh.md); its English twin counts
+            continue
         text = path.read_text(encoding="utf-8", errors="replace")
         m = re.match(r"\+\+\+\n(.*?)\n\+\+\+", text, re.S)
         if not m:

@@ -4113,8 +4113,27 @@ html[data-theme="dark"] .bt[data-f="make"]  { --acc: #b596ff; }
   .bt-hi:hover { transform: none; }
   .bt-hi { padding: 2rem; }
 }
+/* The welcome strip for readers of one language (above the chips). */
+.bt-local { margin: 0 0 1rem; padding: 1rem 1.25rem; border: 1px solid color-mix(in srgb, #c8102e 35%, var(--border)); border-radius: 1.5rem; background: radial-gradient(120% 140% at 100% 0, color-mix(in srgb, #c8102e 10%, transparent), transparent 60%), var(--bg-subtle); }
+.bt-local-h { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--text-strong); }
+.bt-local-h .bt-k { color: #c8102e; }
+html[data-theme="dark"] .bt-local-h .bt-k { color: #ff7a8a; }
+.bt-local-list { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.35rem; font-size: 0.9rem; color: var(--text-body); }
+@media (min-width: 900px) { .bt-local-list { grid-template-columns: 1fr 1fr; column-gap: 1.5rem; } }
+.bt-local-list a { color: var(--brand); }
+.bt-local-btn { display: inline-flex; align-items: center; margin: 0.15rem 0.25rem 0 0; padding: 0.1rem 0.65rem; border: 1px solid var(--border-strong); border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: var(--text-strong); text-decoration: none; background: var(--bg); cursor: pointer; }
+a.bt-local-btn { color: var(--text-strong); }
+.bt-local-btn:hover { border-color: #c8102e; }
+.bt-local-ai { color: var(--text-subtle); font-size: 0.82rem; }
 @media (prefers-reduced-motion: reduce) {
   .bt, .bt-go, .bt-strip > *, .bt-vid, .bt-bg { transition: none; }
   .bt:hover { transform: none; }
   .bt-eq i { animation: none; }
 }
+
+/* "This page is only in English", in the visitor's language (baseof.html). */
+.en-only { display: flex; align-items: flex-start; gap: 0.75rem; margin: 0 0 1.25rem; padding: 0.7rem 0.9rem; border: 1px solid var(--border); border-left: 3px solid var(--brand); border-radius: 0.6rem; background: var(--bg-subtle); font-size: 0.875rem; color: var(--text-body); }
+.en-only p { margin: 0; flex: 1; }
+.en-only a { color: var(--brand); font-weight: 600; white-space: nowrap; }
+.en-only-x { flex: none; border: 0; background: none; font-size: 1.25rem; line-height: 1; color: var(--text-subtle); cursor: pointer; }
+.en-only-x:hover { color: var(--text-strong); }

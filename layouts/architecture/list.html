@@ -1,17 +1,24 @@
 {{ define "main" }}
 {{- /* /architecture/: the guides, rendered at build time (they're ordinary
-   Markdown pages, so crawlers get the full list). The guides are English
-   only, like posts; every language lists the English pages. */ -}}
+   Markdown pages, so crawlers get the full list). Written in English; a
+   language with its own translation of a guide (<slug>.zh.md) lists that,
+   the rest list the English page. */ -}}
 {{ $section := hugo.Sites.Default.GetPage "/architecture" }}
+{{ $guides := slice }}{{ $english := false }}
+{{ range $section.Pages.ByWeight }}
+  {{ $p := . }}{{ range .Translations }}{{ if eq .Language.Lang site.Language.Lang }}{{ $p = . }}{{ end }}{{ end }}
+  {{ if ne $p.Language.Lang site.Language.Lang }}{{ $english = true }}{{ end }}
+  {{ $guides = $guides | append $p }}
+{{ end }}
 <article class="arch">
   <header class="mb-6">
     <h1 class="text-2xl font-bold text-gray-900 mb-2">{{ .Title }}</h1>
     <p class="text-gray-600">{{ i18n "arch_intro" }}</p>
-    {{ if ne .Site.Language.Lang "en" }}<p class="music-sub courses-en">{{ i18n "arch_english_note" }}</p>{{ end }}
+    {{ if $english }}<p class="music-sub courses-en">{{ i18n "arch_english_note" }}</p>{{ end }}
   </header>
 
   <ol class="arch-list">
-    {{ range $i, $p := $section.Pages.ByWeight }}
+    {{ range $i, $p := $guides }}
     <li>
       <a class="arch-card" href="{{ $p.RelPermalink }}">
         <span class="arch-n">{{ i18n "arch_guide_n" (dict "n" (add $i 1)) }}</span>

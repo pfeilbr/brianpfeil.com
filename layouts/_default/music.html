@@ -20,6 +20,9 @@
   <header class="mb-6">
     <h1 class="text-2xl font-bold text-gray-900 mb-2">{{ .Title }}</h1>
     <p class="text-gray-600">{{ i18n "music_intro" }}</p>
+    {{- /* Readers in a country where YouTube is blocked (data/home.yaml
+       local_welcome: the Chinese site) are told up front why nothing plays. */}}
+    {{ if in (hugo.Data.home.local_welcome | default slice) .Site.Language.Lang }}<p class="music-sub courses-en">{{ i18n "music_region_note" }}</p>{{ end }}
   </header>
 
   <div class="prose">{{ .Content }}</div>

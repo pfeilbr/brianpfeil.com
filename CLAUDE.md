@@ -197,8 +197,8 @@ unreliable here — see `infra/README.md`.
   Check before using one.
 - **The site ships in nine languages.** English at the root; `zh es pt fr de it
   ja ko` under `/<code>/`. Every new UI string goes in **all nine**
-  `i18n/*.toml`. Posts are English-only by design; standalone pages and layouts
-  are translated.
+  `i18n/*.toml`. Standalone pages and layouts are translated; posts are
+  English, except Chinese (below).
 - **Hugo falls back to English silently, and an empty value counts as
   missing.** A blank `other = ""` renders the English string with no warning —
   that is how `/ja/` once shipped an English author line. So key-count parity
@@ -233,6 +233,26 @@ unreliable here — see `infra/README.md`.
   also matched the empty `serverless-finances` repo. Anchor any new name that
   is a prefix of another repo's name, and list deliberately removed posts under
   `exclude`, or `make generate-posts` will quietly publish them again.
+
+## Chinese readers (B, 2026-12-04: "make it super engaging for them")
+
+A browser set to any Chinese locale lands on `/zh/` (the routing script in
+`baseof.html`; zh-TW/HK too). **Every published article and all six guides
+have a Chinese version** next to the English (`foo.zh.md`, `index.zh.md`),
+AI-translated with B's voice kept, English heading ids kept as `{#id}` so
+anchors work in both, no `aliases`. Lists, the guides page, the home tiles,
+prev/next and search swap in the translation where one exists
+(`partials/site-posts.html`, `architecture/list.html`, `index.json` `tr`).
+**A changed article or guide needs its `.zh.md` updated too**; a new one
+should get one. Lab notes, courses and projects' READMEs stay English: a
+visitor who wants another language gets a one-line notice in it there
+(`data/en_only.yaml`, all eight languages). Tools that read the guides or
+posts as files skip `*.<lang>.md` (dev.to, social kit, PDFs, radar, GitHub).
+`/zh/` also leads its social row with WeChat and 小红书 (`home.yaml`
+`social_first`; Instagram, WhatsApp, Facebook, X, YouTube are blocked in
+mainland China), opens with a welcome strip (`local_welcome`,
+`hub_local_*`), notes on /music/ that YouTube won't load there, and renders
+`lang="zh-CN"`. `hasCJKLanguage` gives Chinese pages real reading times.
 
 ## Page conventions
 
@@ -529,7 +549,8 @@ changes nothing) while empty.
   `sitemap.xml` and `sitemap-courses.xml` submitted. The domain property
   `sc-domain:brianpfeil.com` (every subdomain) is verified too, by the apex
   TXT record `aws_route53_record.apex_txt` in `infra/dns.tf` — add any
-  future TXT value to that one record. Bing is waiting on B: sign in to Bing Webmaster Tools and
+  future TXT value to that one record. Baidu (search in China) is waiting on B too: paste its HTML-tag code into
+  `params.verification.baidu`. Bing is waiting on B: sign in to Bing Webmaster Tools and
   "Import from Google Search Console" (an OAuth grant only B can give), or
   paste its `msvalidate.01` code into `params.verification.bing`.
 - **Repo secrets for the automation** (each is a no-op until set):

@@ -54,7 +54,9 @@ social:
     net: linkedin
     url: https://www.linkedin.com/in/brian-pfeil-175a011/
     icon: i-linkedin
+  # 小红书 to Chinese readers (i18n net_rednote).
   - name: Rednote
+    name_key: net_rednote
     net: rednote
     url: https://www.rednote.com/user/profile/6a5110ac0000000001004000
     icon: i-rednote
@@ -102,3 +104,14 @@ social:
     net: phone
     tel: true
     icon: i-phone
+
+# Networks moved to the front of the row for one language. Instagram,
+# WhatsApp, Facebook, X and YouTube are blocked in mainland China, so the
+# Chinese site leads with the two a visitor there can actually use.
+social_first:
+  zh: [wechat, rednote]
+
+# Languages whose home page opens with a welcome strip for its readers
+# (hub_local_* strings): what is translated, what opens from their country,
+# how to reach me. Chinese only: its articles and guides are translated.
+local_welcome: [zh]

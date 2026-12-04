@@ -2,7 +2,8 @@
    description. Tried in order: the front-matter description, then the
    first few real paragraphs (no repo banner, code, headings or tables).
    A candidate that is only a pointer ("see x.md", "based on y", "demo via
-   <url>", "App URL: ...") or has under 12 letters is skipped; URLs and a
+   <url>", "App URL: ...") or has under 12 letters (Chinese characters
+   count, for the translated articles) is skipped; URLs and a
    trailing "based on ..." clause are cut from the one that is kept.
    A lab note that opens "learn X" / "learn and experiment with X" -- most
    of them -- reads "Learning by building: X"; one with nothing usable reads
@@ -23,7 +24,7 @@
     {{- $t = replaceRE `(?i)[.,;]?\s+based on\b.*$` "" $t | strings.TrimSpace -}}
     {{- $pointer := findRE `(?i)^(see|based on|demo via|app url|tl;?dr|e\.g\.|todo|note \(to self\))\b` $t -}}
     {{- $table := ge (len (findRE `\s\|\s` $t)) 2 -}}
-    {{- if and (not $pointer) (not $table) (ge (len (replaceRE `[^A-Za-z]` "" $t)) 12) }}{{ $s = $t }}{{ end -}}
+    {{- if and (not $pointer) (not $table) (ge (strings.RuneCount (replaceRE `[^A-Za-z\p{Han}]` "" $t)) 12) }}{{ $s = $t }}{{ end -}}
   {{- end -}}
 {{- end -}}
 {{- if $isNote -}}

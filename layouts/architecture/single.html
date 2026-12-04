@@ -20,7 +20,7 @@
     <h1 class="text-2xl font-bold text-gray-900 mb-2">{{ .Title }}</h1>
     <p class="arch-lede">{{ .Description }}</p>
     <div class="text-sm text-gray-500">
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (.Site.Params.dateFormat | default "January 2, 2006") }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "fmt-date.html" (dict "t" .Date "f" "full") }}</time>
       <span class="mx-1.5 text-gray-300" aria-hidden="true">&middot;</span>
       <span>{{ i18n "min_read" .ReadingTime }}</span>
       {{- /* PDFs are made by tools/guides-pdf (make guides-pdf). */ -}}

@@ -141,7 +141,8 @@ def article(path, fm, body, cover=None, org=None):
 def guides(only=None):
     out = []
     for f in sorted(GUIDES.glob("*.md")):
-        if f.name.startswith("_"):
+        # _index pages, and translations (foo.zh.md): dev.to gets the English.
+        if f.name.startswith("_") or len(f.suffixes) > 1:
             continue
         fm, body = read_guide(f)
         slug = fm.get("slug", f.stem)

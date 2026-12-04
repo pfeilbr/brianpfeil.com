@@ -28,7 +28,7 @@
     <h1 class="text-2xl font-bold text-gray-900 mb-2">{{ .Title }}</h1>
     {{ if $isPost }}
     <div class="text-sm text-gray-500">
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (.Site.Params.dateFormat | default "January 2, 2006") }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "fmt-date.html" (dict "t" .Date "f" "full") }}</time>
       <span class="mx-1.5 text-gray-300" aria-hidden="true">&middot;</span>
       <span>{{ i18n "min_read" .ReadingTime }}</span>
       {{ with .Params.tags }}
@@ -38,7 +38,7 @@
     {{ end }}
     {{- /* Guides are kept current; say when one last changed (git date). */ -}}
     {{ if and (eq .Section "architecture") .IsPage (gt (sub .Lastmod.Unix .Date.Unix) 1209600) }}
-    <p class="text-sm text-gray-500 updated-on">{{ i18n "updated_on" (dict "date" (.Lastmod.Format (.Site.Params.dateFormat | default "January 2, 2006"))) }}</p>
+    <p class="text-sm text-gray-500 updated-on">{{ i18n "updated_on" (dict "date" (partial "fmt-date.html" (dict "t" .Lastmod "f" "full"))) }}</p>
     {{ end }}
     {{- /* An old post says so up front: its commands and APIs may have moved on. */ -}}
     {{ if and (eq .Section "post") (not $story) (ge (sub now.Year .Date.Year) 3) }}

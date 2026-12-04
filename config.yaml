@@ -11,6 +11,10 @@ defaultContentLanguage: "en"
 defaultContentLanguageInSubdir: false
 
 buildFuture: true
+# Count Chinese/Japanese/Korean characters as words, so the translated
+# articles get a real reading time and table of contents (an English page
+# has no CJK text and is unaffected).
+hasCJKLanguage: true
 # Lastmod from git: accurate sitemap dates, and the "Updated" line on the
 # architecture guides. The deploy checks out full history for this.
 enableGitInfo: true
@@ -83,6 +87,9 @@ params:
     google: "1DJQUTVWpKiCAx3Hqh9J2U4Z1CLgisozBz4nshMt3RE"
     bing: ""
     yandex: ""
+    # Baidu Webmaster (ziyuan.baidu.com), for search in China: the code from
+    # its "HTML tag" method. Waiting on B (needs his Baidu account).
+    baidu: ""
   homeTitle: "Brian Pfeil"
   mainSections: ["post", "posts"]
   dateFormat: "January 2, 2006"

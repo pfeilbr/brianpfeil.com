@@ -21,9 +21,13 @@ def tel(place, skip=()):
     return "" if place in skip else f"<a href=tel:{cp.PHONE}>call</a>"
 
 
+def markers(order):
+    return "".join(f"<li data-net={n}></li>" for n in order)
+
+
 def row(order=cp.ORDER_FIRST, whatsapp=True):
     """The social row's order markers and the WhatsApp link."""
-    return ("".join(f"<li data-net={n}></li>" for n in order)
+    return (markers(order)
             + (f"<a href={cp.WHATSAPP}>wa</a>" if whatsapp else ""))
 
 
@@ -47,8 +51,11 @@ class CheckProfiles(unittest.TestCase):
         for lang in cp.LANGS:
             base = root / ("" if lang == "en" else lang)
             (base / "about").mkdir(parents=True)
-            (base / "about" / "index.html").write_text(about or about_page())
-            (base / "index.html").write_text(home_html or home())
+            # A language with its own row order (cp.ORDER_FIRST_BY_LANG, the
+            # Chinese site) gets that order wherever the fixture used the default.
+            fix = lambda html: html.replace(markers(cp.ORDER_FIRST), markers(cp.order_first(lang)))
+            (base / "about" / "index.html").write_text(fix(about or about_page()))
+            (base / "index.html").write_text(fix(home_html or home()))
         return root
 
     def test_complete_site_passes(self):
@@ -122,6 +129,13 @@ class CheckProfiles(unittest.TestCase):
 
     def test_unbuilt_site(self):
         self.assertTrue(cp.check(Path(tempfile.mkdtemp())))
+
+    def test_chinese_row_leads_with_wechat_and_rednote(self):
+        root = self.build()
+        (root / "zh" / "about" / "index.html").write_text(about_page())
+        errors = cp.check(root)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("/zh/about/: socials start", errors[0])
 
 
 if __name__ == "__main__":

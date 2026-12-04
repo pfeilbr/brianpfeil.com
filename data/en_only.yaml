@@ -1,0 +1,39 @@
+# "This page is only in English", shown on an untranslated page (a lab note,
+# a tag page...) to a visitor whose browser or stored choice asks for another
+# language (the script at the end of layouts/_default/baseof.html). Kept here
+# rather than in i18n/ because the English page has to carry every language's
+# line, and a page can only read its own language's i18n.
+#   notice: the sentence; home: the link back to that language's home page;
+#   close: the dismiss button's label.
+zh:
+  notice: 这一页目前只有英文版，可以用浏览器自带的翻译功能阅读。
+  home: 回到中文首页 →
+  close: 关闭
+es:
+  notice: Esta página solo está en inglés; el traductor de tu navegador puede ayudarte.
+  home: Ir a la portada en español →
+  close: Cerrar
+pt:
+  notice: Esta página só existe em inglês; o tradutor do seu navegador pode ajudar.
+  home: Ir para a página inicial em português →
+  close: Fechar
+fr:
+  notice: Cette page n’existe qu’en anglais ; le traducteur de votre navigateur peut vous aider.
+  home: Aller à l’accueil en français →
+  close: Fermer
+de:
+  notice: Diese Seite gibt es nur auf Englisch; die Übersetzungsfunktion Ihres Browsers hilft weiter.
+  home: Zur deutschen Startseite →
+  close: Schließen
+it:
+  notice: Questa pagina è disponibile solo in inglese; il traduttore del browser può aiutarti.
+  home: Vai alla home in italiano →
+  close: Chiudi
+ja:
+  notice: このページは英語のみです。ブラウザの翻訳機能をご利用ください。
+  home: 日本語のトップページへ →
+  close: 閉じる
+ko:
+  notice: 이 페이지는 영어로만 제공됩니다. 브라우저의 번역 기능을 이용해 보세요.
+  home: 한국어 홈으로 →
+  close: 닫기

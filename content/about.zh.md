@@ -23,15 +23,17 @@ layout = "page"
 还有更多：[学习](/zh/learn/)按目标整理了免费资源，[AI 雷达](/zh/ai/)每天早上更新，这里还有[我关注的频道](/zh/subscriptions/)和我的[简历](/zh/resume-full/)。可以按[标签](/zh/tags/)浏览，或者[按年份看全部内容](/zh/archive/)。
 
 
+**写给中文读者：** 这个网站的文章和[架构指南](/zh/architecture/)都有中文版，中文由 AI 协助翻译，如果哪里读着别扭，欢迎告诉我。照片、视频和美食图都由本站自己托管，不经过 Instagram 或 YouTube，在国内一般也能直接打开；YouTube、Instagram 等外部平台在中国大陆可能无法访问。想聊聊的话，最方便的是加我微信（methym00）或者在小红书上找我。
+
 {{< social-label >}}
 
 <div class="about-social">
+<button type="button" class="social-copy" data-copy="methym00" title="微信: methym00" data-net="wechat"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-wechat"/></svg><span class="social-copy-label">微信</span><span class="social-copy-done" hidden>已复制</span></button>
+<a target="_blank" rel="noopener noreferrer" href="https://www.rednote.com/user/profile/6a5110ac0000000001004000" data-net="rednote"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-rednote"/></svg> 小红书 (Rednote)</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/pfeilbr/" data-net="instagram"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg> Instagram</a>
 <a target="_blank" rel="noopener noreferrer" href="https://wa.me/12158722791" data-net="whatsapp"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg> WhatsApp</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/brian.pfeil" data-net="facebook"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-facebook"/></svg> Facebook</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/brian-pfeil-175a011/" data-net="linkedin"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg> LinkedIn</a>
-<a target="_blank" rel="noopener noreferrer" href="https://www.rednote.com/user/profile/6a5110ac0000000001004000" data-net="rednote"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-rednote"/></svg> 小红书 (Rednote)</a>
-<button type="button" class="social-copy" data-copy="methym00" title="微信: methym00" data-net="wechat"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-wechat"/></svg><span class="social-copy-label">微信</span><span class="social-copy-done" hidden>已复制</span></button>
 <a target="_blank" rel="noopener noreferrer" href="https://www.tiktok.com/@pfeilbr" data-net="tiktok"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-tiktok"/></svg> TikTok</a>
 <a target="_blank" rel="noopener noreferrer" href="https://www.snapchat.com/@pfeilbr" data-net="snapchat"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-snapchat"/></svg> Snapchat</a>
 <a target="_blank" rel="me noopener noreferrer" href="https://twitter.com/pfeilbr" data-net="x"><svg class="about-social-icon" aria-hidden="true" focusable="false"><use href="#i-x"/></svg> X（推特）</a>

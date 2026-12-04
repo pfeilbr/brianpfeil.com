@@ -152,7 +152,8 @@ def course_items():
 def guide_items():
     out = []
     for f in sorted((REPO / "content" / "architecture").glob("*.md")):
-        if f.name.startswith("_"):
+        # _index pages, and translations (foo.zh.md): the kit is English.
+        if f.name.startswith("_") or len(f.suffixes) > 1:
             continue
         fm = front_matter(f)
         if fm.get("draft"):

@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang }}">
+{{- /* zh-CN, not bare zh: browsers pick Simplified rather than Traditional
+   or Japanese glyph forms for Han characters from the region. */}}
+<html lang="{{ cond (eq .Site.Language.Lang "zh") "zh-CN" .Site.Language.Lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -62,6 +64,7 @@
      home page they didn't ask for. */
   {{- $langURLs := dict -}}
   {{- range .AllTranslations }}{{ $langURLs = merge $langURLs (dict .Site.Language.Lang .RelPermalink) }}{{ end -}}
+  {{- $siteLangs := slice }}{{ range hugo.Sites }}{{ $siteLangs = $siteLangs | append .Language.Lang }}{{ end -}}
   (function() {
     var KEY = "LANG_PREF";
     var current = {{ .Site.Language.Lang }};
@@ -71,18 +74,17 @@
     var pref = null;
     try { pref = localStorage.getItem(KEY); } catch (e) {}
 
-    /* Detect only on the default-language URLs. A visitor who followed a link
-       straight to /zh/ asked for that language explicitly, so never bounce them
-       back out of it on a browser-language guess. An explicit stored choice
-       still applies in both directions. */
-    if (!pref && current === {{ hugo.Sites.Default.Language.Lang }}) {
-      /* Any Chinese locale (zh, zh-CN, zh-Hans, zh-TW...) maps to the zh site. */
+    /* The language this visitor wants: an explicit choice, else the first of
+       the browser's languages this site is published in. Any Chinese locale
+       (zh, zh-CN, zh-Hans, zh-TW...) maps to the zh site. */
+    var langs = {{ $siteLangs | jsonify | safeJS }};
+    var want = pref;
+    if (!want) {
       var navLangs = navigator.languages || [navigator.language || ""];
-      for (var i = 0; i < navLangs.length; i++) {
+      for (var i = 0; i < navLangs.length && !want; i++) {
         var tag = String(navLangs[i]).toLowerCase();
-        var base = tag.split("-")[0];
-        if (urls[tag]) { pref = tag; break; }
-        if (urls[base]) { pref = base; break; }
+        if (langs.indexOf(tag) >= 0) want = tag;
+        else if (langs.indexOf(tag.split("-")[0]) >= 0) want = tag.split("-")[0];
       }
     }
 
@@ -92,8 +94,14 @@
        eight translated sites would bounce anyone who has ever picked a
        language, which is most returning visitors. Arriving at the root still
        honours the stored choice, so the convenience is kept. */
-    if (pref && pref !== current && urls[pref] && current === {{ hugo.Sites.Default.Language.Lang }}) {
-      location.replace(urls[pref] + location.search + location.hash);
+    if (current !== {{ hugo.Sites.Default.Language.Lang }} || !want || want === current) return;
+    if (urls[want]) {
+      location.replace(urls[want] + location.search + location.hash);
+    } else {
+      /* No translation of this page in their language (a lab note, say):
+         say so in their language, with the way back (the script at the end
+         of <body> draws it from data/en_only.yaml). */
+      window.EN_ONLY_FOR = want;
     }
   })();
   </script>
@@ -129,6 +137,43 @@
   {{ partial "code-copy.html" . }}
   {{ partial "image-zoom.html" . }}
   {{ partial "back-to-top.html" . }}
+  {{- if and (eq .Site.Language.Lang hugo.Sites.Default.Language.Lang) (ne .Kind "404") }}
+  <script>
+  /* "This page is only in English", in the visitor's language, when the
+     routing script above found no translation for them (data/en_only.yaml:
+     the strings live in data because an English page cannot read another
+     language's i18n). Dismissed for the rest of the visit. */
+  (function() {
+    var l = window.EN_ONLY_FOR, t = {{ hugo.Data.en_only | jsonify | safeJS }}[l];
+    if (!t) return;
+    try { if (sessionStorage.getItem("EN_ONLY_HIDE")) return; } catch (e) {}
+    var main = document.getElementById("main-content");
+    if (!main) return;
+    var bar = document.createElement("aside");
+    bar.className = "en-only";
+    bar.lang = l;
+    bar.setAttribute("role", "note");
+    var p = document.createElement("p");
+    p.textContent = t.notice + " ";
+    var a = document.createElement("a");
+    a.href = "/" + l + "/";
+    a.textContent = t.home;
+    p.appendChild(a);
+    var x = document.createElement("button");
+    x.type = "button";
+    x.className = "en-only-x";
+    x.setAttribute("aria-label", t.close);
+    x.textContent = "\u00d7";
+    x.addEventListener("click", function() {
+      bar.remove();
+      try { sessionStorage.setItem("EN_ONLY_HIDE", "1"); } catch (e) {}
+    });
+    bar.appendChild(p);
+    bar.appendChild(x);
+    main.insertBefore(bar, main.firstChild);
+  })();
+  </script>
+  {{- end }}
   <script>
   /* Remember an explicit language choice so it wins over browser detection on
      every later page load. */

@@ -149,7 +149,7 @@ The following services are commonly used for AWS solutions.  Each service specif
 
 ## Serverless Services
 
-- [Route53](#route53)
+- [Route53](#route-53)
 - [Global Accelerator](#global-accelerator)
 - [WAF](#waf)
 - [Cognito](#cognito)
@@ -171,9 +171,9 @@ The following services are commonly used for AWS solutions.  Each service specif
 - [SSM Parameter Store](#ssm-parameter-store)
 - [Secrets Manager](#secrets-manager)
 - [AppConfig](#appconfig)
-- [AWS Config](#aws-config)
+- [AWS Config](#config)
 - [CloudWatch Synthetics (Canaries)](#cloudwatch-synthetics-canaries)
-- [CloudWatch Metrics and Alarms](#cloudwatch-metrics-and-alarms)
+- [CloudWatch Metrics and Alarms](#cloudwatch-metrics)
 - [CloudWatch Logs](#cloudwatch-logs)
 - [CloudFormation](#cloudformation)
 - [Serverless Application Repository (SAR)](#serverless-application-repository-sar)

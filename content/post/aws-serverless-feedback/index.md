@@ -33,7 +33,7 @@ Feedback on serverless usage on AWS.  Based on working with and observations of 
     * [Suggestion: Deployment Time](#suggestion-deployment-time)
 * [Lambda](#lambda)
     * [Challenge: Lambda or Container Decision](#challenge-lambda-or-container-decision)
-    * [Suggestion: FaaS or Container Decision](#suggestion-faas-or-container-decision)
+    * [Suggestion: FaaS or Container Decision](#suggestion-lambda-or-container-decision)
     * [Challenge: Cost vs. Performance Tuning](#challenge-cost-vs-performance-tuning)
     * [Suggestion: Cost vs. Performance Tuning](#suggestion-cost-vs-performance-tuning)
 * [DynamoDB](#dynamodb)

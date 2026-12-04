@@ -419,6 +419,8 @@ def my_posts(posts_dir=POSTS, limit=8):
                "gpt", "mcp", "agents", "machine-learning", "genai", "generative-ai"}
     out = []
     for p in sorted(posts_dir.glob("*.md")):
+        if len(p.suffixes) > 1:  # a translation (foo.zh.md) of a post already counted
+            continue
         s = p.read_text(errors="replace")
         fm = s.split("+++" if s.startswith("+++") else "---", 2)
         if len(fm) < 3:

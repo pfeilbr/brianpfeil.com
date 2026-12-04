@@ -58,6 +58,15 @@ HERO_ONLY = {"facebook": "https://www.facebook.com/brian.pfeil"}
 WHATSAPP = "https://wa.me/" + "12158722791"
 # Order of the row (B, 2026-12-04): these first, the rest after.
 ORDER_FIRST = ("instagram", "whatsapp", "facebook", "linkedin", "rednote", "wechat", "tiktok", "snapchat")
+# The Chinese site leads with the two networks that open in mainland China
+# (data/home.yaml social_first), then the same order.
+ORDER_FIRST_BY_LANG = {
+    "zh": ("wechat", "rednote") + tuple(n for n in ORDER_FIRST if n not in ("wechat", "rednote")),
+}
+
+
+def order_first(lang: str) -> tuple:
+    return ORDER_FIRST_BY_LANG.get(lang, ORDER_FIRST)
 
 # Copy-only handles and where they appear: about, hero, footer.
 HANDLES = {
@@ -142,8 +151,8 @@ def check(public: Path) -> list[str]:
             errors.append(f"/{lang}/about/: no {k} copy button")
         if WHATSAPP not in about_html:
             errors.append(f"/{lang}/about/: no WhatsApp link")
-        if first_nets(about_html) != list(ORDER_FIRST):
-            errors.append(f"/{lang}/about/: socials start {first_nets(about_html)}, not {list(ORDER_FIRST)}")
+        if first_nets(about_html) != list(order_first(lang)):
+            errors.append(f"/{lang}/about/: socials start {first_nets(about_html)}, not {list(order_first(lang))}")
         if not has_tel(about_html):
             errors.append(f"/{lang}/about/: no phone link")
         html = home.read_text()
@@ -157,8 +166,8 @@ def check(public: Path) -> list[str]:
             errors.append(f"/{lang}/ hero: no {k} copy button")
         if WHATSAPP not in hero:
             errors.append(f"/{lang}/ hero: no WhatsApp link")
-        if first_nets(hero) != list(ORDER_FIRST):
-            errors.append(f"/{lang}/ hero: socials start {first_nets(hero)}, not {list(ORDER_FIRST)}")
+        if first_nets(hero) != list(order_first(lang)):
+            errors.append(f"/{lang}/ hero: socials start {first_nets(hero)}, not {list(order_first(lang))}")
         if not has_tel(hero):
             errors.append(f"/{lang}/ hero: no phone link")
         if telephone(html) != PHONE:

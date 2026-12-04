@@ -1922,6 +1922,10 @@ other = "Jan 2006"
 [date_day_month]
 other = "Jan 2"
 
+# A full date, as on an article or guide (time.Format translates the month name).
+[date_full]
+other = "January 2, 2006"
+
 # --- /github/, second round ---------------------------------------------------
 
 [gh_syntax_path]
@@ -2361,3 +2365,40 @@ other = "On repeat"
 
 [hub_about_blurb]
 other = "Who I am, on the clock and off"
+
+# Rednote's name in this language (home page social row).
+[net_rednote]
+other = "Rednote"
+
+# Home page welcome strip for readers of one language (data/home.yaml
+# local_welcome; only zh today, so the other languages carry the English).
+[hub_local_k]
+other = "For Chinese readers"
+
+[hub_local_t]
+other = "The whole site has a Chinese edition"
+
+[hub_local_read]
+other = "{{ .articles }} and {{ .guides }} are translated into Chinese, and a browser set to Chinese opens them automatically; lab notes stay in English."
+
+[hub_local_articles]
+other = "Articles"
+
+[hub_local_guides]
+other = "architecture guides"
+
+[hub_local_media]
+other = "{{ .media }} are hosted by this site itself, not Instagram or YouTube, so they usually open in mainland China too."
+
+[hub_local_media_link]
+other = "Photos, videos and food pictures"
+
+[hub_local_chat]
+other = "Want to talk? Add me on WeChat or find me on Rednote."
+
+[hub_local_ai]
+other = "The Chinese was translated with AI help; tell me where it reads awkwardly."
+
+# /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
+[music_region_note]
+other = "These playlists play from YouTube, which is blocked in some countries; the artists I play most are listed below, so you can find them on your local music service."

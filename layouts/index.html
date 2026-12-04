@@ -19,6 +19,22 @@
 {{ $articles := partial "site-articles.html" . }}
 {{ $rot := slice }}{{ range seq 8 }}{{ $rot = $rot | append (i18n (printf "hub_rot_%d" .)) }}{{ end }}
 
+{{- /* A welcome for readers of this language (data/home.yaml local_welcome):
+   what is translated, what opens from their country, how to reach me. */}}
+{{ if in (hugo.Data.home.local_welcome | default slice) $lang }}
+<section class="bt-local" aria-labelledby="bt-local-h">
+  <h2 class="bt-local-h" id="bt-local-h"><span class="bt-k">{{ i18n "hub_local_k" }}</span> {{ i18n "hub_local_t" }}</h2>
+  <ul class="bt-local-list">
+    <li>{{ i18n "hub_local_read" (dict "articles" (printf `<a href="%spost/">%s</a>` $prefix (i18n "hub_local_articles")) "guides" (printf `<a href="%sarchitecture/">%s</a>` $prefix (i18n "hub_local_guides"))) | safeHTML }}</li>
+    <li>{{ i18n "hub_local_media" (dict "media" (printf `<a href="%smedia/">%s</a>` $prefix (i18n "hub_local_media_link"))) | safeHTML }}</li>
+    <li>{{ i18n "hub_local_chat" }}
+      {{ with site.Params.author.wechat }}<button type="button" class="social-copy bt-local-btn" data-copy="{{ . }}" title="{{ i18n "copy_wechat" . }}"><span class="social-copy-label">{{ i18n "wechat" }} · {{ . }}</span><span class="social-copy-done" hidden>{{ i18n "copied" }}</span></button>{{ end }}
+      {{ with site.Params.author.rednote }}<a class="bt-local-btn" href="https://www.rednote.com/user/profile/{{ . }}" target="_blank" rel="noopener noreferrer">{{ i18n "net_rednote" }}</a>{{ end }}</li>
+    <li class="bt-local-ai">{{ i18n "hub_local_ai" }}</li>
+  </ul>
+</section>
+{{ end }}
+
 <div class="bt-chips" id="bt-chips" role="group" aria-label="{{ i18n "hub_filter_label" }}" hidden>
   {{ range $i, $f := slice "all" "out" "taste" "work" "make" }}
   <button type="button" class="bt-chip" data-f="{{ $f }}" aria-pressed="{{ cond (eq $i 0) "true" "false" }}">{{ i18n (printf "hub_f_%s" $f) }}</button>
@@ -42,7 +58,16 @@
     <nav class="hub-socials" aria-labelledby="hub-socials-label">
       <p id="hub-socials-label" class="hub-socials-label">{{ i18n "hub_social_label" }}</p>
       <ul class="hub-socials-list">
-        {{ range hugo.Data.home.social }}
+        {{- $social := hugo.Data.home.social }}
+        {{- with index (hugo.Data.home.social_first | default dict) $lang }}
+          {{- $first := slice }}
+          {{- $lead := . }}
+          {{- range $n := $lead }}{{ range $social }}{{ if eq .net $n }}{{ $first = $first | append . }}{{ end }}{{ end }}{{ end }}
+          {{- range $social }}{{ if not (in $lead .net) }}{{ $first = $first | append . }}{{ end }}{{ end }}
+          {{- $social = $first }}
+        {{- end }}
+        {{ range $social }}
+        {{- $name := .name }}{{ with .name_key }}{{ $name = i18n . }}{{ end }}
         <li data-net="{{ .net }}">
         {{ if .copy }}
           {{ $t := i18n (printf "copy_%s" .key) .copy }}
@@ -64,7 +89,7 @@
           </a>
           {{ end }}
         {{ else }}
-          <a href="{{ .url }}" target="_blank" rel="{{ if .me }}me {{ end }}noopener noreferrer" title="{{ .name }}" aria-label="{{ .name }}">
+          <a href="{{ .url }}" target="_blank" rel="{{ if .me }}me {{ end }}noopener noreferrer" title="{{ $name }}" aria-label="{{ $name }}">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
           </a>
         {{ end }}
@@ -97,7 +122,7 @@
       {{ i18n "author_role" (dict "company" $merck) | safeHTML }} &middot; {{ i18n "aws_community_builder" }}
     </p>
     <ul class="bt-list">
-      {{ range first 3 .Pages.ByWeight }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+      {{ range first 3 .Pages.ByWeight }}{{ $p := . }}{{ range .Translations }}{{ if eq .Language.Lang $lang }}{{ $p = . }}{{ end }}{{ end }}<li><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></li>{{ end }}
     </ul>
     {{ partial "hub/foot.html" (i18n "hub_architecture_count" (dict "count" (len .Pages))) }}
   </article>

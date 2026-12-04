@@ -1921,6 +1921,10 @@ other = "2006年1月"
 [date_day_month]
 other = "1月2日"
 
+# A full date, as on an article or guide (time.Format translates the month name).
+[date_full]
+other = "2006年1月2日"
+
 # --- /github/, second round ---------------------------------------------------
 
 [gh_syntax_path]
@@ -2360,3 +2364,40 @@ other = "单曲循环"
 
 [hub_about_blurb]
 other = "工作内外的我"
+
+# Rednote's name in this language (home page social row).
+[net_rednote]
+other = "小红书"
+
+# Home page welcome strip for readers of one language (data/home.yaml
+# local_welcome; only zh today, so the other languages carry the English).
+[hub_local_k]
+other = "写给中文读者"
+
+[hub_local_t]
+other = "这个网站有完整的中文版"
+
+[hub_local_read]
+other = "{{ .articles }}和{{ .guides }}都已译成中文，浏览器语言设为中文时会自动打开中文版；实验笔记保留英文原文。"
+
+[hub_local_articles]
+other = "文章"
+
+[hub_local_guides]
+other = "架构指南"
+
+[hub_local_media]
+other = "{{ .media }}由本站自己托管，不经过 Instagram 或 YouTube，在国内一般可以直接打开。"
+
+[hub_local_media_link]
+other = "照片、视频和美食图"
+
+[hub_local_chat]
+other = "想聊聊？加我微信，或者在小红书上找我。"
+
+[hub_local_ai]
+other = "中文由 AI 协助翻译，读着别扭的地方欢迎告诉我。"
+
+# /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
+[music_region_note]
+other = "这些歌单通过 YouTube 播放，在中国大陆通常打不开；下面列出了我最常听的歌手，可以在 QQ 音乐或网易云音乐里搜到他们。"

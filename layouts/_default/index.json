@@ -18,6 +18,18 @@
     {{- end }}{{ end }}{{ end -}}
     {{- $contents = delimit $words " · " | truncate 1500 | htmlUnescape -}}
   {{- end -}}
-  {{- $.Scratch.Add "index" (dict "title" .Title "kind" (.Params.kind | default "") "tags" .Params.tags "categories" .Params.categories "contents" $contents "permalink" .RelPermalink "date" (.Date.Format "January 2, 2006")) -}}
+  {{- $item := dict "title" .Title "kind" (.Params.kind | default "") "tags" .Params.tags "categories" .Params.categories "contents" $contents "permalink" .RelPermalink "date" (.Date.Format "January 2, 2006") -}}
+  {{- /* Articles and guides with a translation (foo.zh.md) carry it, so a
+         search on that language's site finds and opens the translated page
+         (assets/js/search.js). Standalone pages are left out: every one is
+         translated into all eight, and they are short. */ -}}
+  {{- if and .IsTranslated (in (slice "post" "architecture") .Section) -}}
+    {{- $tr := dict -}}
+    {{- range .Translations -}}
+      {{- $tr = merge $tr (dict .Language.Lang (dict "title" .Title "contents" (.Content | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 600 | htmlUnescape) "permalink" .RelPermalink)) -}}
+    {{- end -}}
+    {{- $item = merge $item (dict "tr" $tr) -}}
+  {{- end -}}
+  {{- $.Scratch.Add "index" $item -}}
 {{- end -}}
 {{- $.Scratch.Get "index" | jsonify -}}

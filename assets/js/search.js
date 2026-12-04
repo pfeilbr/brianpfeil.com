@@ -43,6 +43,17 @@
     fetch("/index.json")
       .then(function (r) { return r.json(); })
       .then(function (data) {
+        // On a translated site, an article or guide with a translation in
+        // this language shows and opens that (its English text still
+        // matches, so an English query finds it too).
+        var lang = (document.documentElement.lang || "en").split("-")[0];
+        data.forEach(function (item) {
+          var tr = item.tr && item.tr[lang];
+          if (!tr) return;
+          item.contents = tr.contents + " " + (item.title || "") + " " + (item.contents || "");
+          item.title = tr.title;
+          item.permalink = tr.permalink;
+        });
         indexCache = data;
         cb(data);
       })

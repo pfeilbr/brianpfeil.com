@@ -47,7 +47,7 @@ def chrome() -> str:
 
 
 def guides() -> dict[str, Path]:
-    return {p.stem: p for p in sorted(GUIDES.glob("*.md")) if not p.name.startswith("_")}
+    return {p.stem: p for p in sorted(GUIDES.glob("*.md")) if not p.name.startswith("_") and len(p.suffixes) == 1}
 
 
 def digest(path: Path) -> str:
