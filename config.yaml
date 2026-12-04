@@ -156,27 +156,30 @@ languages:
       homeTitle: "Brian Pfeil"
     menus:
       main:
+        - name: "photos"
+          url: "/media/"
+          weight: 10
+        - name: "food"
+          url: "/food/"
+          weight: 20
+        - name: "movies"
+          url: "/movies/"
+          weight: 30
+        - name: "music"
+          url: "/music/"
+          weight: 40
         - name: "guides"
           url: "/architecture/"
-          weight: 10
+          weight: 50
         - name: "courses"
           url: "/courses/"
-          weight: 20
-        - name: "learn"
-          url: "/learn/"
-          weight: 30
+          weight: 60
         - name: "articles"
           url: "/post/"
-          weight: 40
-        - name: "projects"
-          url: "/projects/"
-          weight: 50
-        - name: "off the clock"
-          url: "/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "about"
           url: "/about/"
-          weight: 60
+          weight: 80
 
   zh:
     locale: "zh-CN"
@@ -193,27 +196,30 @@ languages:
         - html
     menus:
       main:
+        - name: "照片"
+          url: "/zh/media/"
+          weight: 10
+        - name: "美食"
+          url: "/zh/food/"
+          weight: 20
+        - name: "电影"
+          url: "/zh/movies/"
+          weight: 30
+        - name: "音乐"
+          url: "/zh/music/"
+          weight: 40
         - name: "指南"
           url: "/zh/architecture/"
-          weight: 10
+          weight: 50
         - name: "课程"
           url: "/zh/courses/"
-          weight: 20
-        - name: "学习"
-          url: "/zh/learn/"
-          weight: 30
+          weight: 60
         - name: "文章"
           url: "/zh/post/"
-          weight: 40
-        - name: "项目"
-          url: "/zh/projects/"
-          weight: 50
-        - name: "工作之外"
-          url: "/zh/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "关于"
           url: "/zh/about/"
-          weight: 60
+          weight: 80
 
   es:
     locale: "es-es"
@@ -230,27 +236,30 @@ languages:
         - html
     menus:
       main:
+        - name: "fotos"
+          url: "/es/media/"
+          weight: 10
+        - name: "comida"
+          url: "/es/food/"
+          weight: 20
+        - name: "películas"
+          url: "/es/movies/"
+          weight: 30
+        - name: "música"
+          url: "/es/music/"
+          weight: 40
         - name: "guías"
           url: "/es/architecture/"
-          weight: 10
+          weight: 50
         - name: "cursos"
           url: "/es/courses/"
-          weight: 20
-        - name: "aprender"
-          url: "/es/learn/"
-          weight: 30
+          weight: 60
         - name: "artículos"
           url: "/es/post/"
-          weight: 40
-        - name: "proyectos"
-          url: "/es/projects/"
-          weight: 50
-        - name: "tiempo libre"
-          url: "/es/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "acerca de"
           url: "/es/about/"
-          weight: 60
+          weight: 80
 
   pt:
     locale: "pt-br"
@@ -267,27 +276,30 @@ languages:
         - html
     menus:
       main:
+        - name: "fotos"
+          url: "/pt/media/"
+          weight: 10
+        - name: "comida"
+          url: "/pt/food/"
+          weight: 20
+        - name: "filmes"
+          url: "/pt/movies/"
+          weight: 30
+        - name: "música"
+          url: "/pt/music/"
+          weight: 40
         - name: "guias"
           url: "/pt/architecture/"
-          weight: 10
+          weight: 50
         - name: "cursos"
           url: "/pt/courses/"
-          weight: 20
-        - name: "aprender"
-          url: "/pt/learn/"
-          weight: 30
+          weight: 60
         - name: "artigos"
           url: "/pt/post/"
-          weight: 40
-        - name: "projetos"
-          url: "/pt/projects/"
-          weight: 50
-        - name: "lazer"
-          url: "/pt/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "sobre"
           url: "/pt/about/"
-          weight: 60
+          weight: 80
 
   fr:
     locale: "fr-fr"
@@ -304,27 +316,30 @@ languages:
         - html
     menus:
       main:
+        - name: "photos"
+          url: "/fr/media/"
+          weight: 10
+        - name: "cuisine"
+          url: "/fr/food/"
+          weight: 20
+        - name: "films"
+          url: "/fr/movies/"
+          weight: 30
+        - name: "musique"
+          url: "/fr/music/"
+          weight: 40
         - name: "guides"
           url: "/fr/architecture/"
-          weight: 10
+          weight: 50
         - name: "cours"
           url: "/fr/courses/"
-          weight: 20
-        - name: "apprendre"
-          url: "/fr/learn/"
-          weight: 30
+          weight: 60
         - name: "articles"
           url: "/fr/post/"
-          weight: 40
-        - name: "projets"
-          url: "/fr/projects/"
-          weight: 50
-        - name: "loisirs"
-          url: "/fr/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "à propos"
           url: "/fr/about/"
-          weight: 60
+          weight: 80
 
   de:
     locale: "de-de"
@@ -341,27 +356,30 @@ languages:
         - html
     menus:
       main:
+        - name: "fotos"
+          url: "/de/media/"
+          weight: 10
+        - name: "essen"
+          url: "/de/food/"
+          weight: 20
+        - name: "filme"
+          url: "/de/movies/"
+          weight: 30
+        - name: "musik"
+          url: "/de/music/"
+          weight: 40
         - name: "guides"
           url: "/de/architecture/"
-          weight: 10
+          weight: 50
         - name: "kurse"
           url: "/de/courses/"
-          weight: 20
-        - name: "lernen"
-          url: "/de/learn/"
-          weight: 30
+          weight: 60
         - name: "artikel"
           url: "/de/post/"
-          weight: 40
-        - name: "projekte"
-          url: "/de/projects/"
-          weight: 50
-        - name: "freizeit"
-          url: "/de/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "über mich"
           url: "/de/about/"
-          weight: 60
+          weight: 80
 
   it:
     locale: "it-it"
@@ -378,27 +396,30 @@ languages:
         - html
     menus:
       main:
+        - name: "foto"
+          url: "/it/media/"
+          weight: 10
+        - name: "cibo"
+          url: "/it/food/"
+          weight: 20
+        - name: "film"
+          url: "/it/movies/"
+          weight: 30
+        - name: "musica"
+          url: "/it/music/"
+          weight: 40
         - name: "guide"
           url: "/it/architecture/"
-          weight: 10
+          weight: 50
         - name: "corsi"
           url: "/it/courses/"
-          weight: 20
-        - name: "impara"
-          url: "/it/learn/"
-          weight: 30
+          weight: 60
         - name: "articoli"
           url: "/it/post/"
-          weight: 40
-        - name: "progetti"
-          url: "/it/projects/"
-          weight: 50
-        - name: "tempo libero"
-          url: "/it/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "chi sono"
           url: "/it/about/"
-          weight: 60
+          weight: 80
 
   ja:
     locale: "ja-jp"
@@ -415,27 +436,30 @@ languages:
         - html
     menus:
       main:
+        - name: "写真"
+          url: "/ja/media/"
+          weight: 10
+        - name: "食べ物"
+          url: "/ja/food/"
+          weight: 20
+        - name: "映画"
+          url: "/ja/movies/"
+          weight: 30
+        - name: "音楽"
+          url: "/ja/music/"
+          weight: 40
         - name: "ガイド"
           url: "/ja/architecture/"
-          weight: 10
+          weight: 50
         - name: "コース"
           url: "/ja/courses/"
-          weight: 20
-        - name: "学ぶ"
-          url: "/ja/learn/"
-          weight: 30
+          weight: 60
         - name: "記事"
           url: "/ja/post/"
-          weight: 40
-        - name: "プロジェクト"
-          url: "/ja/projects/"
-          weight: 50
-        - name: "趣味"
-          url: "/ja/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "プロフィール"
           url: "/ja/about/"
-          weight: 60
+          weight: 80
 
   ko:
     locale: "ko-kr"
@@ -452,24 +476,27 @@ languages:
         - html
     menus:
       main:
+        - name: "사진"
+          url: "/ko/media/"
+          weight: 10
+        - name: "음식"
+          url: "/ko/food/"
+          weight: 20
+        - name: "영화"
+          url: "/ko/movies/"
+          weight: 30
+        - name: "음악"
+          url: "/ko/music/"
+          weight: 40
         - name: "가이드"
           url: "/ko/architecture/"
-          weight: 10
+          weight: 50
         - name: "강좌"
           url: "/ko/courses/"
-          weight: 20
-        - name: "배우기"
-          url: "/ko/learn/"
-          weight: 30
+          weight: 60
         - name: "글"
           url: "/ko/post/"
-          weight: 40
-        - name: "프로젝트"
-          url: "/ko/projects/"
-          weight: 50
-        - name: "취미"
-          url: "/ko/off-the-clock/"
-          weight: 55
+          weight: 70
         - name: "소개"
           url: "/ko/about/"
-          weight: 60
+          weight: 80

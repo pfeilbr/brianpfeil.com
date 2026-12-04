@@ -282,7 +282,7 @@ touching a template:
   `td_topic_<key>` (a new topic key in the twitter repo needs its string in all nine files). Avatars are
   copies under `static/tech-digest/av/`; post media loads from X only on a click ("Show media"). It sits
   under Off the clock (`partials/offclock-items.html`: the /off-the-clock/ page and the home card's
-  row, B's call 2026-11-16) and in the footer, not in the nav row (the row stays at seven).
+  row, B's call 2026-11-16) and in the footer, not in the nav row.
 - **/apps/:** B's own apps, each with a short link `/apps/<key>/` (all
   lowercase) that redirects to it — `partials/apps-links.html` publishes those
   from the English home page, carrying `?query` and `#hash` along. To add one:
@@ -355,16 +355,16 @@ touching a template:
   `tools/ai-radar/i18n_strings.py` (`make ai-i18n` writes them into the nine
   toml files between markers), so after a merge conflict in `i18n/`, re-run
   that rather than hand-merging the block.
-- **Seven nav links** since 2026-10-16 (guides, courses, learn, articles,
-  projects, off the clock, about; it was ten, then six). "Off the clock" goes
-  to `/off-the-clock/` (`layouts/_default/offclock.html`), a landing page for
-  media, movies, music and subscriptions; it and the home card share
-  `partials/offclock-items.html` and `offclock-strip.html`. Its nav label is
-  short on purpose (es "tiempo libre", fr "loisirs", de "freizeit") and
-  matches `hub_offclock_title`. The full row shows from 820px, measured in
-  es, fr and de (narrowest clearance: es, 80px at 820). Every other section
-  is in the footer's site map; keep it that way rather than growing the row
-  again.
+- **Eight nav links** since 2026-12-04, life first and then work (B: "rework
+  the nav to mix life and work"): photos (`/media/`), food, movies, music,
+  guides, courses, articles, about. It was seven, all tech but one. Learn,
+  projects and "Off the clock" (`/off-the-clock/`,
+  `layouts/_default/offclock.html`, which shares `partials/offclock-items.html`
+  and `offclock-strip.html` with nothing else now) left the row for the
+  footer's site map and the home grid. The full row shows from 820px, measured
+  in every language (narrowest clearance: es, 106px at 820). Every other
+  section is in the footer's site map; keep it that way rather than growing
+  the row again.
 
 - **/github/:** `make github-refresh` re-fetches every *public* repo (via
   `gh`, README excerpts included) and classifies it. Areas and learning

@@ -23,7 +23,8 @@ def home(pre):
         f'<a class=bt-link href="{u}">{u}</a>' for u in cs.OFF_THE_CLOCK_SITES)
     chips = "<button class=bt-chip data-f=x>x</button>" * cs.HOME_CHIPS
     return (nav(pre) + f'<div class=bt-chips>{chips}</div>'
-            f'<div class=bt-grid id=bt-grid><article id=hub-guides>{tiles}</article></div><script>')
+            f'<div class=bt-grid id=bt-grid><article id=hub-guides>{tiles}</article></div><script>'
+            + "<footer>" + "".join(f"<a href={pre}/{p}/ class=f>{p}</a>" for p in cs.FOOTER_MAP) + "</footer>")
 
 
 def offclock(pre):
@@ -69,9 +70,14 @@ class StructureTest(unittest.TestCase):
     def test_good_site_passes(self):
         self.assertEqual(self.check(), [])
 
-    def test_off_the_clock_is_in_the_nav(self):
-        self.assertIn("off-the-clock", cs.NAV)
-        self.assertEqual(cs.NAV.index("off-the-clock"), cs.NAV.index("about") - 1)
+    def test_nav_mixes_life_and_work(self):
+        self.assertEqual(cs.NAV[:4], ("media", "food", "movies", "music"))
+        self.assertEqual(cs.NAV[-1], "about")
+        self.assertIn("off-the-clock", cs.FOOTER_MAP)
+
+    def test_footer_without_off_the_clock_fails(self):
+        self.write(cs.page(self.public, "it", ""), home("/it").replace("/it/off-the-clock/ class=f", "/it/x/ class=f"))
+        self.assertIn("/it/ footer: no link to off-the-clock", self.check())
 
     def test_missing_off_the_clock_page_fails(self):
         cs.page(self.public, "fr", "off-the-clock").unlink()
@@ -90,8 +96,8 @@ class StructureTest(unittest.TestCase):
         self.write(cs.page(self.public, "de", "off-the-clock"), offclock(""))
         self.assertTrue(any(e.startswith("/de/off-the-clock/: no link to") for e in self.check()))
 
-    def test_an_eighth_nav_link_fails(self):
-        self.write(cs.page(self.public, "de", ""), home("/de").replace("<button", "<a href=/de/music/>m</a><button"))
+    def test_a_ninth_nav_link_fails(self):
+        self.write(cs.page(self.public, "de", ""), home("/de").replace("<button", "<a href=/de/learn/>m</a><button"))
         self.assertTrue(any(e.startswith("/de/ nav:") for e in self.check()))
 
     def test_missing_filter_chips_fail(self):

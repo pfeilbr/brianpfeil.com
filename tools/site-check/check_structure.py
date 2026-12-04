@@ -3,8 +3,9 @@
 
 What it holds in place, on a built site (hugo --minify first):
 
-  - the nav row has the seven section links, in every language, and the
-    "Off the clock" page links media, movies, music and subscriptions;
+  - the nav row has the eight section links (four of life, three of work,
+    about), in every language; the footer links learn, projects and
+    "Off the clock", whose page links media, movies, music and subscriptions;
   - the home page is the bento grid (B, 2026-12-04): the five filter chips
     and a tile linking every section (HOME_TILES), the guides tile included;
   - /post/ lists articles only and /notes/ lists lab notes only (a lab note
@@ -35,7 +36,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 LANGS = ("en", "zh", "es", "pt", "fr", "de", "it", "ja", "ko")
-NAV = ("architecture", "courses", "learn", "post", "projects", "off-the-clock", "about")
+# Life first, then work (B, 2026-12-04: "rework the nav to mix life and work").
+NAV = ("media", "food", "movies", "music", "architecture", "courses", "post", "about")
+# Sections that left the nav row are in the footer's site map instead.
+FOOTER_MAP = ("learn", "projects", "off-the-clock")
 # /off-the-clock/ (the nav's "Off the clock") links each of these pages.
 OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest")
 # ...and these other sites of B's, by full URL (B, 2026-12-02: skiing under Off the clock).
@@ -157,6 +161,10 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
         want = [f"{pre}/{p}/" for p in NAV]
         if nav_links(html) != want:
             errors.append(f"/{lang}/ nav: {nav_links(html)} != {want}")
+        foot = re.search(r"<footer\b.*?</footer>", html, re.S)
+        lost = [p for p in FOOTER_MAP if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', foot.group(0) if foot else "")]
+        if lost:
+            errors.append(f"/{lang}/ footer: no link to {', '.join(lost)}")
         grid = re.search(r'id="?bt-grid"?.*?<script', html, re.S)
         tiles = grid.group(0) if grid else ""
         gone = [p for p in HOME_TILES if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', tiles)]
