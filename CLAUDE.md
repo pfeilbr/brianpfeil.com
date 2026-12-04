@@ -291,7 +291,7 @@ touching a template:
   then `make apps-icon KEY=… FROM=<its icon png>` (or `EMOJI=…`). The home
   card counts them; `tools/apps/check_page.py` (in verify and CI) checks the
   data, the page in every language and every redirect. `"private": true`
-  marks an app only B can sign in to (memex, relhub, media, …).
+  marks an app only B can sign in to (memex, media, …).
   **apps.brianpfeil.com** (B, 2026-11-20: "a directory of all my web apps
   ... cards ... open a new tab") is the same list: `partials/apps-portal.html`
   writes one self-contained page to `/apps-home/` (icons inlined), and the
