@@ -174,3 +174,13 @@ resource "aws_route53_record" "caa" {
     "0 issue \"amazonaws.com\"",
   ]
 }
+
+# Bluesky handle @brianpfeil.com (2026-12-04): Bluesky resolves the handle by this
+# TXT record, which names the account's DID (was pfeilbr.bsky.social).
+resource "aws_route53_record" "atproto" {
+  zone_id = local.zone_id
+  name    = "_atproto.brianpfeil.com"
+  type    = "TXT"
+  ttl     = 300
+  records = ["did=did:plc:ynbwdpopruwpiumurlhumhzs"]
+}
