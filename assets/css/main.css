@@ -2217,11 +2217,13 @@ nav details > summary {
 [data-net="rednote"]   { --net: #e8183a; }
 [data-net="discord"]   { --net: #5865f2; }
 [data-net="wechat"]    { --net: #07a852; }
+[data-net="whatsapp"]  { --net: #1a9e4b; }
 [data-net="phone"]     { --net: var(--brand); }
 html[data-theme="dark"] [data-net="github"]   { --net: #a682f0; }
 html[data-theme="dark"] [data-net="linkedin"] { --net: #3b8fe0; }
 html[data-theme="dark"] [data-net="snapchat"] { --net: #fffc00; }
 html[data-theme="dark"] [data-net="discord"]  { --net: #7f8bff; }
+html[data-theme="dark"] [data-net="whatsapp"] { --net: #25d366; }
 /* X and the phone are drawn in the text colour: white text on them would
    vanish in dark mode, so their hover inverts to the page background. */
 .hub-socials-list [data-net="x"] a:hover,
@@ -2241,8 +2243,8 @@ html[data-theme="dark"] [data-net="discord"]  { --net: #7f8bff; }
 .hub-grid { display: grid; gap: 0.75rem; grid-template-columns: 1fr; }
 @media (min-width: 640px) {
   .hub-avatar { width: 120px; height: 120px; margin: calc(-60px - 1rem) 0 0 1.5rem; }
-  /* All 14 on one line, spread edge to edge: up to 44px each, shrinking
-     (still round) when the row is narrower than 14 x 44px + gaps. */
+  /* All 15 on one line, spread edge to edge: up to 44px each, shrinking
+     (still round) when the row is narrower than 15 x 44px + gaps. */
   .hub-socials-list { flex-wrap: nowrap; justify-content: space-between; gap: 0.25rem; }
   .hub-socials-list li { flex: 0 1 2.75rem; min-width: 0; }
   .hub-socials-list a, .hub-socials-list .social-copy { width: 100%; height: auto; aspect-ratio: 1; }

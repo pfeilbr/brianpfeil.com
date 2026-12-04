@@ -59,6 +59,12 @@
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
           <span class="social-copy-done" role="status" hidden>{{ i18n "copied" }}</span>
         </button>
+      {{ else if .whatsapp }}
+        {{ with site.Params.author.phone }}
+        <a href="https://wa.me/{{ replaceRE `[^0-9]` "" . }}" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-whatsapp"/></svg>
+        </a>
+        {{ end }}
       {{ else if .tel }}
         {{ with site.Params.author.phone }}
         {{ $t := i18n "call_me" . }}

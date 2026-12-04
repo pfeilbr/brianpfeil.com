@@ -37,14 +37,43 @@ sections:
 # Names are brand names, so not translated. /about/ and the footer list
 # them too; tools/profiles/check_profiles.py keeps all three in step.
 social:
-  - name: GitHub
-    net: github
-    url: https://github.com/pfeilbr
-    icon: i-github
+  - name: Instagram
+    net: instagram
+    url: https://www.instagram.com/pfeilbr/
+    icon: i-instagram
+  # A wa.me link built from params.author.phone (the same published number).
+  - name: WhatsApp
+    net: whatsapp
+    whatsapp: true
+    icon: i-whatsapp
+  - name: Facebook
+    net: facebook
+    url: https://www.facebook.com/brian.pfeil
+    icon: i-facebook
   - name: LinkedIn
     net: linkedin
     url: https://www.linkedin.com/in/brian-pfeil-175a011/
     icon: i-linkedin
+  - name: Rednote
+    net: rednote
+    url: https://www.rednote.com/user/profile/6a5110ac0000000001004000
+    icon: i-rednote
+  - key: wechat
+    net: wechat
+    copy: methym00
+    icon: i-wechat
+  - name: TikTok
+    net: tiktok
+    url: https://www.tiktok.com/@pfeilbr
+    icon: i-tiktok
+  - name: Snapchat
+    net: snapchat
+    url: https://www.snapchat.com/@pfeilbr
+    icon: i-snapchat
+  - name: GitHub
+    net: github
+    url: https://github.com/pfeilbr
+    icon: i-github
   - name: X (Twitter)
     net: x
     url: https://twitter.com/pfeilbr
@@ -58,40 +87,16 @@ social:
     net: stack
     url: https://stackoverflow.com/users/29148/pfeilbr
     icon: i-stack
-  - name: Instagram
-    net: instagram
-    url: https://www.instagram.com/pfeilbr/
-    icon: i-instagram
-  - name: TikTok
-    net: tiktok
-    url: https://www.tiktok.com/@pfeilbr
-    icon: i-tiktok
-  - name: Facebook
-    net: facebook
-    url: https://www.facebook.com/brian.pfeil
-    icon: i-facebook
   - name: Pinterest
     net: pinterest
     url: https://www.pinterest.com/pfeilbr/
     icon: i-pinterest
-  - name: Snapchat
-    net: snapchat
-    url: https://www.snapchat.com/@pfeilbr
-    icon: i-snapchat
-  - name: Rednote
-    net: rednote
-    url: https://www.rednote.com/user/profile/6a5110ac0000000001004000
-    icon: i-rednote
   # No profile URL: a button that copies the ID (the footer's script), its
   # tooltip from i18n "copy_<key>".
   - key: discord
     net: discord
     copy: pfeilbr
     icon: i-discord
-  - key: wechat
-    net: wechat
-    copy: methym00
-    icon: i-wechat
   # A tel: link; the number is params.author.phone, its tooltip i18n "call_me".
   - key: phone
     net: phone

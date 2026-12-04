@@ -12,6 +12,28 @@
   <div class="max-w-2xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-500">
     <span>&copy; {{ now.Format "2006" }} {{ .Site.Params.author.name }}</span>
     <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="https://www.instagram.com/pfeilbr/" class="hover:text-brand no-underline" title="Instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+      {{ with .Site.Params.author.phone }}
+      <a href="https://wa.me/{{ replaceRE `[^0-9]` "" . }}" class="hover:text-brand no-underline" title="WhatsApp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      {{ end }}
+      <a href="https://www.facebook.com/brian.pfeil" class="hover:text-brand no-underline" title="Facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.linkedin.com/in/brian-pfeil-175a011/" class="hover:text-brand no-underline" title="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      {{ with .Site.Params.author.rednote }}
+      <a href="https://www.rednote.com/user/profile/{{ . }}" class="hover:text-brand no-underline" title="Rednote" target="_blank" rel="noopener noreferrer">Rednote</a>
+      {{ end }}
+      {{ with .Site.Params.author.wechat }}
+      {{- /* WeChat has no public profile URL: people add you by ID. */ -}}
+      <button type="button" class="social-copy" data-copy="{{ . }}" title="{{ i18n "copy_wechat" . }}">
+        <span class="social-copy-label">{{ i18n "wechat" }}</span>
+        <span class="social-copy-done" hidden>{{ i18n "copied" }}</span>
+      </button>
+      {{ end }}
+      {{ with .Site.Params.author.tiktok }}
+      <a href="https://www.tiktok.com/@{{ . }}" class="hover:text-brand no-underline" title="TikTok" target="_blank" rel="noopener noreferrer">TikTok</a>
+      {{ end }}
+      {{ with .Site.Params.author.snapchat }}
+      <a href="https://www.snapchat.com/@{{ . }}" class="hover:text-brand no-underline" title="Snapchat" target="_blank" rel="noopener noreferrer">Snapchat</a>
+      {{ end }}
       {{ with .Site.Params.author.twitter }}
       <a href="https://twitter.com/{{ . }}" class="hover:text-brand no-underline" title="Twitter" target="_blank" rel="noopener noreferrer">Twitter</a>
       {{ end }}
@@ -27,28 +49,12 @@
       {{ with .Site.Params.author.pinterest }}
       <a href="https://www.pinterest.com/{{ . }}/" class="hover:text-brand no-underline" title="Pinterest" target="_blank" rel="noopener noreferrer">Pinterest</a>
       {{ end }}
-      {{ with .Site.Params.author.snapchat }}
-      <a href="https://www.snapchat.com/@{{ . }}" class="hover:text-brand no-underline" title="Snapchat" target="_blank" rel="noopener noreferrer">Snapchat</a>
-      {{ end }}
-      {{ with .Site.Params.author.tiktok }}
-      <a href="https://www.tiktok.com/@{{ . }}" class="hover:text-brand no-underline" title="TikTok" target="_blank" rel="noopener noreferrer">TikTok</a>
-      {{ end }}
-      {{ with .Site.Params.author.rednote }}
-      <a href="https://www.rednote.com/user/profile/{{ . }}" class="hover:text-brand no-underline" title="Rednote" target="_blank" rel="noopener noreferrer">Rednote</a>
-      {{ end }}
       {{ with .Site.Params.author.discord }}
       {{- /* Not a link: Discord profile URLs key off a numeric user id, not the
          handle, so the useful action is copying the handle to paste into
          Discord itself. */ -}}
       <button type="button" class="social-copy" data-copy="{{ . }}" title="{{ i18n "copy_discord" . }}">
         <span class="social-copy-label">Discord</span>
-        <span class="social-copy-done" hidden>{{ i18n "copied" }}</span>
-      </button>
-      {{ end }}
-      {{ with .Site.Params.author.wechat }}
-      {{- /* WeChat has no public profile URL: people add you by ID. */ -}}
-      <button type="button" class="social-copy" data-copy="{{ . }}" title="{{ i18n "copy_wechat" . }}">
-        <span class="social-copy-label">{{ i18n "wechat" }}</span>
         <span class="social-copy-done" hidden>{{ i18n "copied" }}</span>
       </button>
       {{ end }}

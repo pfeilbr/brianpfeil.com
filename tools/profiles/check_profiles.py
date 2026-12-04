@@ -49,10 +49,15 @@ PROFILES = {
 }
 # The JSON-LD spells X as x.com; the links still use twitter.com.
 SAME_AS = {**PROFILES, "x": "https://x.com/pfeilbr"}
-FOOTER = ("x", "github", "stackoverflow", "youtube", "pinterest", "snapchat", "tiktok", "rednote")
+FOOTER = ("instagram", "linkedin", "rednote", "tiktok", "snapchat", "x", "github", "stackoverflow", "youtube", "pinterest")
 HERO = tuple(PROFILES)
 # On the home page and /about/, not (yet) in sameAs or the check above.
 HERO_ONLY = {"facebook": "https://www.facebook.com/brian.pfeil"}
+# WhatsApp is the published phone number (PHONE) as a wa.me link: on /about/,
+# the hero and the footer, not in sameAs (it is a chat link, not a profile).
+WHATSAPP = "https://wa.me/" + "12158722791"
+# Order of the row (B, 2026-12-04): these first, the rest after.
+ORDER_FIRST = ("instagram", "whatsapp", "facebook", "linkedin", "rednote", "wechat", "tiktok", "snapchat")
 
 # Copy-only handles and where they appear: about, hero, footer.
 HANDLES = {
@@ -111,6 +116,16 @@ def same_as(html: str) -> list[str]:
     return []
 
 
+def first_nets(html: str) -> list[str]:
+    """The first networks of the social row, in page order (data-net, quoted
+    or not); phone and duplicates dropped."""
+    seen = []
+    for n in re.findall(r'data-net="?([a-z]+)', html):
+        if n not in seen:
+            seen.append(n)
+    return seen[: len(ORDER_FIRST)]
+
+
 def check(public: Path) -> list[str]:
     errors = []
     for lang in LANGS:
@@ -125,6 +140,10 @@ def check(public: Path) -> list[str]:
             errors.append(f"/{lang}/about/: no link to {k} ({PROFILES[k]})")
         for k in no_copy(about_html, "about"):
             errors.append(f"/{lang}/about/: no {k} copy button")
+        if WHATSAPP not in about_html:
+            errors.append(f"/{lang}/about/: no WhatsApp link")
+        if first_nets(about_html) != list(ORDER_FIRST):
+            errors.append(f"/{lang}/about/: socials start {first_nets(about_html)}, not {list(ORDER_FIRST)}")
         if not has_tel(about_html):
             errors.append(f"/{lang}/about/: no phone link")
         html = home.read_text()
@@ -136,6 +155,10 @@ def check(public: Path) -> list[str]:
             errors.append(f"/{lang}/ hero: no link to {k} ({HERO_ONLY[k]})")
         for k in no_copy(hero, "hero"):
             errors.append(f"/{lang}/ hero: no {k} copy button")
+        if WHATSAPP not in hero:
+            errors.append(f"/{lang}/ hero: no WhatsApp link")
+        if first_nets(hero) != list(ORDER_FIRST):
+            errors.append(f"/{lang}/ hero: socials start {first_nets(hero)}, not {list(ORDER_FIRST)}")
         if not has_tel(hero):
             errors.append(f"/{lang}/ hero: no phone link")
         if telephone(html) != PHONE:
@@ -148,6 +171,8 @@ def check(public: Path) -> list[str]:
                 errors.append(f"footer: no link to {k} ({PROFILES[k]})")
             for k in no_copy(foot.group(0) if foot else "", "footer"):
                 errors.append(f"footer: no {k} copy button")
+            if WHATSAPP not in (foot.group(0) if foot else ""):
+                errors.append("footer: no WhatsApp link")
             if not has_tel(foot.group(0) if foot else ""):
                 errors.append("footer: no phone link")
     return errors
