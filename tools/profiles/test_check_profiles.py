@@ -21,18 +21,24 @@ def tel(place, skip=()):
     return "" if place in skip else f"<a href=tel:{cp.PHONE}>call</a>"
 
 
+def row(order=cp.ORDER_FIRST, whatsapp=True):
+    """The social row's order markers and the WhatsApp link."""
+    return ("".join(f"<li data-net={n}></li>" for n in order)
+            + (f"<a href={cp.WHATSAPP}>wa</a>" if whatsapp else ""))
+
+
 def home(keys=cp.HERO, same=cp.SAME_AS, foot=cp.FOOTER, skip=(), phone=cp.PHONE,
          hero_only=tuple(cp.HERO_ONLY)):
     ld = json.dumps({"@graph": [{"@type": "Person", "telephone": phone,
                                  "sameAs": [same[k] for k in same]}]})
     return (f"<script type=application/ld+json>{ld}</script>"
-            f"<div>{links(keys)}{links(hero_only, cp.HERO_ONLY)}"
+            f"<div>{row()}{links(keys)}{links(hero_only, cp.HERO_ONLY)}"
             f"{copies('hero', skip)}{tel('hero', skip)}</div>"
-            f"<footer>{links(foot)}{copies('footer', skip)}{tel('footer', skip)}</footer>")
+            f"<footer><a href={cp.WHATSAPP}>wa</a>{links(foot)}{copies('footer', skip)}{tel('footer', skip)}</footer>")
 
 
-def about_page(keys=cp.PROFILES, skip=()):
-    return links(keys) + copies("about", skip) + tel("about", skip)
+def about_page(keys=cp.PROFILES, skip=(), **row_args):
+    return row(**row_args) + links(keys) + copies("about", skip) + tel("about", skip)
 
 
 class CheckProfiles(unittest.TestCase):
@@ -106,6 +112,13 @@ class CheckProfiles(unittest.TestCase):
         self.assertTrue(cp.has_tel('<a href="tel:+12158722791">'))
         self.assertTrue(cp.has_tel('<a href="tel:&#43;12158722791" title=x>'))
         self.assertFalse(cp.has_tel("<a href=tel:+121587227910>"))
+
+    def test_about_needs_whatsapp_and_order(self):
+        # B, 2026-12-04: ig, wa, fb, linkedin, rednote, wechat, tiktok, snap first.
+        errors = cp.check(self.build(about=about_page(whatsapp=False)))
+        self.assertIn("/en/about/: no WhatsApp link", errors)
+        errors = cp.check(self.build(about=about_page(order=("github",) + cp.ORDER_FIRST)))
+        self.assertTrue(any(e.startswith("/en/about/: socials start") for e in errors), errors)
 
     def test_unbuilt_site(self):
         self.assertTrue(cp.check(Path(tempfile.mkdtemp())))
