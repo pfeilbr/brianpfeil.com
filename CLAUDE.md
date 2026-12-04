@@ -549,8 +549,10 @@ changes nothing) while empty.
   `sitemap.xml` and `sitemap-courses.xml` submitted. The domain property
   `sc-domain:brianpfeil.com` (every subdomain) is verified too, by the apex
   TXT record `aws_route53_record.apex_txt` in `infra/dns.tf` — add any
-  future TXT value to that one record. Baidu (search in China) is waiting on B too: paste its HTML-tag code into
-  `params.verification.baidu`. Bing is waiting on B: sign in to Bing Webmaster Tools and
+  future TXT value to that one record. Baidu (search in China) is blocked: a Baidu account needs a mainland
+  China (+86) mobile number (tried 2026-12-04: WeChat sign-in, then phone
+  binding, SMS login and registration all accept only 11-digit +86 numbers).
+  With one, paste its HTML-tag code into `params.verification.baidu`. Bing is waiting on B: sign in to Bing Webmaster Tools and
   "Import from Google Search Console" (an OAuth grant only B can give), or
   paste its `msvalidate.01` code into `params.verification.bing`.
 - **Repo secrets for the automation** (each is a no-op until set):
