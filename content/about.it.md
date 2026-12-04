@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "Chi è Brian Pfeil: 30 anni a costruire con la tecnologia, Principal Cloud Architect e AWS Community Builder. Condivido ciò che imparo perché altri ne traggano beneficio."
+description = "Su Brian Pfeil: architetto cloud che da 30 anni costruisce cose con la tecnologia, e sciatore, ciclista e gran buongustaio per il resto del tempo."
 draft = false
 slug = "about"
 title = "Chi sono"
@@ -16,11 +16,11 @@ Attualmente lavoro in <a href="https://merck.com" target="_blank" rel="noopener 
 
 Sono un [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/community/community-builders/)
 
-Quasi tutto ciò che ho scritto è nato come repository di prova: un progetto piccolo e autonomo per imparare qualcosa costruendoci sopra, dai servizi AWS e dagli strumenti per l'infrastruttura fino ai runtime dei linguaggi, al machine learning e all'IA. Ultimamente pubblico anche piccole app per il browser: una partita a scacchi con pezzi mostruosi, un allenatore di mira per FPS, un suggeritore di frasi in mandarino, un gioco di battaglie tra creature a colpi di matematica. Tutto lato client, tutto open source.
+Questo è un lato. L'altro è all'aperto: giri nello snowpark con gli sci, lunghe uscite in bici, il kayak quando l'acqua è calma, e una spiaggia o un sentiero per il resto del tempo. Mangio con vero impegno (guarda [tutto quello che mangio](/it/food/)), tengo una lista di [film](/it/movies/) che rivedrò sempre e ho [playlist](/it/music/) per ogni umore. Le mie [foto e i miei video](/it/media/) sono tutti qui, senza bisogno di un account, e lo sci ha [un sito tutto suo](https://skiing.brianpfeil.com/).
 
-Il sito ormai è più di un blog. [Impara](/it/learn/) raccoglie corsi e documentazione gratuiti su codice, cloud e IA, ordinati per obiettivo, e [GitHub](/it/github/) elenca tutti i miei repository pubblici con percorsi di apprendimento tra i progetti di prova. Ci sono anche le mie [foto e video](/it/media/), le playlist di [musica](/it/music/), i [canali che seguo](/it/subscriptions/) su YouTube e Twitch, i miei [film](/it/movies/) preferiti e il mio [curriculum](/it/resume-full/).
+Sul lato del lavoro ci sono [guide di architettura](/it/architecture/) nate da qualche centinaio di review cloud, [corsi gratuiti](/it/courses/) che ho scritto mentre imparavo ogni argomento, [articoli](/it/post/) e brevi [note di laboratorio](/it/notes/) prese imparando uno strumento costruendoci qualcosa. Creo anche piccole app e giochi per browser per divertimento ([progetti](/it/projects/), [app](/it/apps/)), tutti open source su [GitHub](/it/github/).
 
-Inizia dai [post](/it/post/) o dai [progetti](/it/projects/), sfoglia per [tag](/it/tags/) oppure guarda [tutto per anno](/it/archive/).
+E c'è altro: [Impara](/it/learn/) raccoglie risorse gratuite ordinate per obiettivo, il [radar IA](/it/ai/) si aggiorna ogni mattina, e ci sono anche i [canali che seguo](/it/subscriptions/) e il mio [curriculum](/it/resume-full/). Sfoglia per [tag](/it/tags/) o guarda [tutto per anno](/it/archive/).
 
 
 {{< social-label >}}

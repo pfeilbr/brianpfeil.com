@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "Brian Pfeil 소개: 30년 동안 기술로 무언가를 만들어 온 프린시펄 클라우드 아키텍트이자 AWS Community Builder. 다른 사람들의 배움에 도움이 되도록 배운 것을 나눕니다."
+description = "Brian Pfeil 소개: 기술로 무언가를 만들어 온 지 30년 된 클라우드 아키텍트이자, 나머지 시간에는 스키어, 자전거 라이더, 진지한 미식가입니다."
 draft = false
 slug = "about"
 title = "소개"
@@ -16,11 +16,11 @@ layout = "page"
 
 저는 [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/community/community-builders/)입니다
 
-글의 대부분은 연습용 저장소에서 시작했습니다. 직접 만들어 보며 무언가를 익히기 위한 작고 독립적인 프로젝트들로, AWS 서비스와 인프라 도구부터 언어 런타임, 머신러닝, AI까지 다양합니다. 요즘은 작은 브라우저 앱도 만들어 내놓고 있습니다. 말이 몬스터인 체스 게임, FPS 에임 트레이너, 중국어 문장 프롬프터, 수학 문제로 굴러가는 몬스터 배틀 게임 같은 것들입니다. 전부 클라이언트에서만 돌아가고, 전부 오픈 소스입니다.
+그것이 한쪽 면입니다. 다른 한쪽은 야외에 있습니다. 스키를 신고 파크를 몇 바퀴씩 돌고, 자전거로 먼 길을 달리고, 물이 잔잔하면 카약을 타고, 그 밖의 시간에는 해변이나 산길로 갑니다. 먹는 일에도 진심이고([제가 먹은 모든 것](/ko/food/)을 보세요), 몇 번이고 다시 보는 [영화](/ko/movies/) 목록과 기분마다 듣는 [플레이리스트](/ko/music/)가 있습니다. [사진과 영상](/ko/media/)은 모두 여기에 있고 계정이 필요 없으며, 스키는 [전용 사이트](https://skiing.brianpfeil.com/)가 따로 있습니다.
 
-이제 이 사이트는 블로그 그 이상입니다. [배우기](/ko/learn/)에는 코드, 클라우드, AI 무료 강좌와 문서를 목표별로 모아 두었고, [GitHub](/ko/github/)에는 모든 공개 저장소를 연습용 저장소를 잇는 학습 경로와 함께 정리했습니다. 그 밖에 [사진과 영상](/ko/media/), [음악](/ko/music/) 플레이리스트, 구독 중인 YouTube·Twitch [채널](/ko/subscriptions/), 좋아하는 [영화](/ko/movies/), 그리고 [이력서](/ko/resume-full/)도 있습니다.
+일 쪽으로는 수백 건의 클라우드 리뷰에서 나온 [아키텍처 가이드](/ko/architecture/), 주제를 배우면서 직접 쓴 [무료 강좌](/ko/courses/), [글](/ko/post/), 그리고 도구를 직접 만들어 보며 배운 짧은 [실험 노트](/ko/notes/)가 있습니다. 재미로 작은 브라우저 앱과 게임도 만들며([프로젝트](/ko/projects/), [앱](/ko/apps/)), 모두 [GitHub](/ko/github/)에 오픈 소스로 공개합니다.
 
-[글](/ko/post/)이나 [프로젝트](/ko/projects/)부터 시작하거나, [태그](/ko/tags/)로 둘러보거나, [연도별 전체 글](/ko/archive/)을 확인해 보세요.
+더 있습니다. [배우기](/ko/learn/)는 목표별로 정리한 무료 자료를 모았고, [AI 레이더](/ko/ai/)는 매일 아침 새로 고쳐지며, [구독 중인 채널](/ko/subscriptions/)과 [이력서](/ko/resume-full/)도 여기에 있습니다. [태그](/ko/tags/)로 둘러보거나 [연도별 전체 목록](/ko/archive/)을 보세요.
 
 
 {{< social-label >}}

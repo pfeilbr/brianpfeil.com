@@ -627,7 +627,7 @@ other = "邮件内容为英文。"
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil——首席云架构师，AWS 社区建设者。提供免费课程、云架构指南、学习资源，以及关于 AWS、Serverless 和 AI 的实践笔记。"
+other = "Brian Pfeil：云架构师、滑雪爱好者、骑行者，也是认真的吃货。架构指南、免费课程和文章，还有我的照片和视频、美食、喜爱的电影和音乐。"
 
 [tag_desc]
 other = "Brian Pfeil 标记为“{{ .tag }}”的文章。"
@@ -1110,7 +1110,7 @@ other = "{{ .count }} 个免费资源"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "三十年的技术实践，几百次云架构评审。这里有我在评审中关注的要点、我边学边写的免费课程，以及我动手做项目时留下的笔记。"
+other = "我的本行是云架构师，用技术做东西已经三十年。工作之外，我不是在滑雪就是在骑车，要么在找下一顿好饭，重看喜欢的电影，或者做些好玩的小应用。这一切都放在这里。"
 
 [hub_social_label]
 other = "在网上找到我"
@@ -2305,3 +2305,70 @@ other = "机器人"
 
 [td_topic_science]
 other = "科学"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "你好，我是 Brian"
+
+[hub_rot_1]
+other = "我滑雪。"
+
+[hub_rot_2]
+other = "我设计云端系统。"
+
+[hub_rot_3]
+other = "我什么都吃。"
+
+[hub_rot_4]
+other = "我骑车。"
+
+[hub_rot_5]
+other = "我做小应用。"
+
+[hub_rot_6]
+other = "我把学到的写下来。"
+
+[hub_rot_7]
+other = "我划皮划艇。"
+
+[hub_rot_8]
+other = "我爱看好电影。"
+
+[hub_filter_label]
+other = "只看网站的某一面"
+
+[hub_f_all]
+other = "全部"
+
+[hub_f_out]
+other = "户外"
+
+[hub_f_taste]
+other = "美食、电影和音乐"
+
+[hub_f_work]
+other = "工作与写作"
+
+[hub_f_make]
+other = "我做的东西"
+
+[hub_byday]
+other = "我的工作"
+
+[hub_reel]
+other = "最新短视频"
+
+[hub_outdoors_title]
+other = "户外"
+
+[hub_outdoors_blurb]
+other = "骑行、皮划艇、海滩和徒步"
+
+[hub_ig_title]
+other = "Instagram 最新动态"
+
+[hub_onrepeat]
+other = "单曲循环"
+
+[hub_about_blurb]
+other = "工作内外的我"

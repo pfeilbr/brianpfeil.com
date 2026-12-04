@@ -4000,3 +4000,121 @@ a.td-quote:hover { background: var(--bg-muted); }
 @media (prefers-reduced-motion: reduce) {
   .td-post, .td-chip, .td-topic, .td-step { transition: none; }
 }
+
+/* === Home: bento grid (2026-12-04) =====================================
+   One tile per side of the site. Twelve columns from 900px, two below.
+   Each tile takes its accent from its side (data-f); the chips above the
+   grid dim every tile outside the chosen side. */
+.hub-main { max-width: 74rem; }
+body.is-home .nav-row { max-width: 74rem; }
+.hub-after { max-width: 42rem; margin: 0 auto; }
+.bt-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.bt-chips[hidden] { display: none; }
+.bt-chip {
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.bt-chip:hover { border-color: var(--text-strong); color: var(--text-strong); }
+.bt-chip[aria-pressed="true"] { background: var(--text-strong); border-color: var(--text-strong); color: var(--bg); }
+.bt-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: minmax(5.5rem, auto); gap: 0.875rem; }
+.bt {
+  --acc: var(--brand);
+  position: relative;
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.25rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s, opacity 0.3s, filter 0.3s;
+}
+.bt.bt-half { grid-column: span 1; }
+.bt[data-f="out"]   { --acc: #0b7fb3; }
+.bt[data-f="taste"] { --acc: #c2410c; }
+.bt[data-f="make"]  { --acc: #7c3aed; }
+html[data-theme="dark"] .bt[data-f="out"]   { --acc: #6cc8f5; }
+html[data-theme="dark"] .bt[data-f="taste"] { --acc: #ff9a5c; }
+html[data-theme="dark"] .bt[data-f="make"]  { --acc: #b596ff; }
+.bt:hover, .bt:focus-within { border-color: var(--acc); }
+.bt.is-off { opacity: 0.2; filter: grayscale(1); pointer-events: none; }
+.bt-h { margin: 0; font-size: 1.25rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; }
+.bt-link { display: block; color: var(--text-strong); text-decoration: none; }
+.bt-link::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.bt-link:focus-visible { outline: none; }
+.bt-link:focus-visible::after { outline: 2px solid var(--acc); outline-offset: -4px; }
+.bt-k { display: block; margin-bottom: 0.25rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--acc); }
+.bt-t { display: block; }
+.bt-p { margin: 0.5rem 0 0; font-size: 0.875rem; color: var(--text-subtle); }
+/* Anything clickable inside a tile sits above the tile-wide link. */
+.bt-role a, .bt-list a, .bt-tags a, .bt-strip a, .bt-hi a, .bt-hi button { position: relative; z-index: 2; }
+.bt-role a { color: var(--brand); }
+.bt-list { list-style: none; margin: 0.75rem 0 0; padding: 0; }
+.bt-list li { border-top: 1px solid var(--border); }
+.bt-list a { display: block; padding: 0.5rem 0; font-size: 0.9rem; color: var(--text-body); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bt-list a:hover { color: var(--acc); }
+.bt-n { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin: auto 0 0; padding-top: 0.875rem; font-size: 0.8125rem; color: var(--text-subtle); }
+.bt-go { flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--text-strong); color: var(--bg); transition: background-color 0.2s, transform 0.2s; }
+.bt-go svg { width: 1rem; height: 1rem; }
+.bt:hover .bt-go { background: var(--acc); transform: rotate(-45deg); }
+.bt-tags { display: flex; flex-wrap: wrap; gap: 0.375rem; margin: 0.75rem 0 0; }
+.bt-tags > * { font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 999px; border: 1px solid var(--border-strong); color: var(--text-muted); text-decoration: none; }
+.bt-tags a:hover { border-color: var(--acc); color: var(--acc); }
+/* Rows of pictures: each cell is cropped to fill, so a tile's height never
+   depends on its images. */
+.bt-strip { display: flex; gap: 0.375rem; flex: 1; min-height: 8rem; margin-top: 0.875rem; }
+.bt-strip > * { position: relative; flex: 1; min-width: 0; border-radius: 0.75rem; overflow: hidden; background: var(--bg-muted); transition: flex 0.4s; }
+.bt-strip img, .bt-mosaic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bt-grow > *:hover { flex: 2.2; }
+.bt-mosaic { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 0.375rem; flex: 1; min-height: 11rem; margin-top: 0.875rem; }
+.bt-mosaic span { position: relative; border-radius: 0.75rem; overflow: hidden; background: var(--bg-muted); }
+.bt-mosaic small { position: absolute; left: 0.3rem; right: 0.3rem; bottom: 0.3rem; width: fit-content; max-width: calc(100% - 0.6rem); padding: 0.1rem 0.45rem; border-radius: 999px; background: rgba(0, 0, 0, 0.65); color: #fff; font-size: 0.66rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bt-apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-top: 0.875rem; }
+.bt-apps img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 22%; }
+.bt-eq { display: flex; align-items: flex-end; gap: 0.25rem; height: 2.75rem; margin-top: 0.875rem; }
+.bt-eq i { flex: 1; height: 60%; border-radius: 3px; background: var(--acc); animation: bt-eq 1.1s ease-in-out infinite alternate; }
+@keyframes bt-eq { from { height: 12%; } to { height: 100%; } }
+/* Photo and video tiles: the picture fills the tile, the words sit on a
+   dark fade, so they are white in both themes. */
+.bt-photo { padding: 0; min-height: 24rem; justify-content: flex-end; background: #111; }
+.bt-vid, .bt-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+.bt-photo:hover .bt-vid, .bt-photo:hover .bt-bg { transform: scale(1.04); }
+.bt-photo .bt-cap { position: relative; padding: 4rem 1.25rem 1.25rem; background: linear-gradient(transparent, rgba(0, 0, 0, 0.85)); }
+.bt-photo .bt-link, .bt-photo .bt-k { color: #fff; }
+/* The intro tile. */
+.bt-hi { justify-content: center; padding: 1.5rem; background: radial-gradient(120% 120% at 0 0, color-mix(in srgb, var(--brand) 14%, transparent), transparent 55%), var(--bg-subtle); }
+.bt-hi:hover { border-color: var(--border); }
+.bt-who { display: flex; align-items: center; gap: 1rem; }
+.bt-avatar { flex: none; width: 5.5rem; height: 5.5rem; border-radius: 50%; border: 3px solid var(--brand); object-fit: cover; }
+.bt-h1 { margin: 0; font-size: clamp(1.75rem, 4.4vw, 2.9rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; color: var(--text-strong); }
+.bt-h1 .bt-k { color: var(--brand); letter-spacing: 0.09em; }
+.bt-rot { display: block; transition: opacity 0.22s; }
+.bt-rot.is-out { opacity: 0; }
+.bt-hi .hub-bio { margin: 1rem 0 0; max-width: 56ch; font-size: 1.0625rem; }
+.bt-hi .hub-more { margin-top: 0.75rem; }
+.bt-hi .hub-socials { margin-top: 1rem; }
+.bt-small .bt-h { font-size: 1.05rem; }
+@media (min-width: 900px) {
+  .bt-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; }
+  .bt.c3 { grid-column: span 3; } .bt.c4 { grid-column: span 4; } .bt.c6 { grid-column: span 6; } .bt.c8 { grid-column: span 8; }
+  .bt.r2 { grid-row: span 2; } .bt.r3 { grid-row: span 3; } .bt.r4 { grid-row: span 4; } .bt.r5 { grid-row: span 5; }
+  .bt-photo { min-height: 0; }
+  .bt:hover { transform: translateY(-3px); }
+  .bt-hi:hover { transform: none; }
+  .bt-hi { padding: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bt, .bt-go, .bt-strip > *, .bt-vid, .bt-bg { transition: none; }
+  .bt:hover { transform: none; }
+  .bt-eq i { animation: none; }
+}

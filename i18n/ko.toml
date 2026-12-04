@@ -627,7 +627,7 @@ other = "이메일은 영어로 작성됩니다."
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil — 프린시펄 클라우드 아키텍트이자 AWS Community Builder. 무료 강좌, 클라우드 아키텍처 가이드, 학습 자료, AWS·서버리스·AI 실전 노트를 제공합니다."
+other = "Brian Pfeil: 클라우드 아키텍트, 스키어, 자전거 라이더, 그리고 진지한 미식가. 아키텍처 가이드, 무료 강좌와 글, 그리고 사진과 영상, 음식, 좋아하는 영화와 음악을 담았습니다."
 
 [tag_desc]
 other = "Brian Pfeil의 ‘{{ .tag }}’ 태그 글."
@@ -1110,7 +1110,7 @@ other = "무료 자료 {{ .count }}개"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "30년 동안 기술로 무언가를 만들어 왔고, 수백 건의 클라우드 아키텍처 리뷰를 했습니다. 리뷰에서 무엇을 보는지, 배우면서 쓴 무료 강좌, 그리고 직접 만들며 남긴 실습 노트를 모았습니다."
+other = "본업은 클라우드 아키텍트이고, 기술로 무언가를 만들어 온 지 삼십 년입니다. 일을 마치면 스키나 자전거를 타고, 다음 맛집을 찾아다니고, 좋아하는 영화를 다시 보고, 재미로 작은 앱을 만듭니다. 그 모든 것을 여기 한곳에 모았습니다."
 
 [hub_social_label]
 other = "온라인에서 만나요"
@@ -2305,3 +2305,70 @@ other = "로보틱스"
 
 [td_topic_science]
 other = "과학"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "안녕하세요, Brian입니다"
+
+[hub_rot_1]
+other = "스키를 탑니다."
+
+[hub_rot_2]
+other = "클라우드를 설계합니다."
+
+[hub_rot_3]
+other = "뭐든 잘 먹습니다."
+
+[hub_rot_4]
+other = "자전거를 탑니다."
+
+[hub_rot_5]
+other = "작은 앱을 만듭니다."
+
+[hub_rot_6]
+other = "배운 것을 글로 남깁니다."
+
+[hub_rot_7]
+other = "카약을 탑니다."
+
+[hub_rot_8]
+other = "좋은 영화를 사랑합니다."
+
+[hub_filter_label]
+other = "사이트의 한 면만 보기"
+
+[hub_f_all]
+other = "전체"
+
+[hub_f_out]
+other = "아웃도어"
+
+[hub_f_taste]
+other = "음식·영화·음악"
+
+[hub_f_work]
+other = "일과 글"
+
+[hub_f_make]
+other = "만든 것들"
+
+[hub_byday]
+other = "본업"
+
+[hub_reel]
+other = "최신 릴스"
+
+[hub_outdoors_title]
+other = "아웃도어"
+
+[hub_outdoors_blurb]
+other = "자전거, 카약, 해변 그리고 하이킹"
+
+[hub_ig_title]
+other = "인스타그램 최신 글"
+
+[hub_onrepeat]
+other = "무한 반복 중"
+
+[hub_about_blurb]
+other = "일할 때와 쉴 때의 나"

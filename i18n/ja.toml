@@ -627,7 +627,7 @@ other = "メールは英語です。"
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil（プリンシパル・クラウドアーキテクト、AWS Community Builder）のサイト。無料コース、クラウドアーキテクチャのガイド、学習リソース、AWS・サーバーレス・AI の実践ノートを公開しています。"
+other = "Brian Pfeil：クラウドアーキテクト、スキーヤー、サイクリスト、そして食べることが大好き。アーキテクチャガイド、無料コース、記事に加えて、写真と動画、食べたもの、好きな映画と音楽を載せています。"
 
 [tag_desc]
 other = "Brian Pfeil の「{{ .tag }}」タグの記事。"
@@ -1110,7 +1110,7 @@ other = "{{ .count }} 件の無料リソース"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "30年間テクノロジーでものを作り、数百件のクラウドアーキテクチャレビューをしてきました。レビューで何を見るか、学びながら書いた無料コース、そして作ったものの実践ノートをまとめています。"
+other = "本業はクラウドアーキテクト。テクノロジーでものを作り続けて三十年になります。仕事を離れると、スキーや自転車に乗り、次のおいしい一皿を探し、好きな映画を見返し、楽しみで小さなアプリを作っています。そのすべてをここにまとめました。"
 
 [hub_social_label]
 other = "SNS・連絡先"
@@ -2305,3 +2305,70 @@ other = "ロボティクス"
 
 [td_topic_science]
 other = "科学"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "こんにちは、Brian です"
+
+[hub_rot_1]
+other = "スキーをします。"
+
+[hub_rot_2]
+other = "クラウドを設計します。"
+
+[hub_rot_3]
+other = "何でも食べます。"
+
+[hub_rot_4]
+other = "自転車に乗ります。"
+
+[hub_rot_5]
+other = "小さなアプリを作ります。"
+
+[hub_rot_6]
+other = "学んだことを書き残します。"
+
+[hub_rot_7]
+other = "カヤックを漕ぎます。"
+
+[hub_rot_8]
+other = "いい映画が好きです。"
+
+[hub_filter_label]
+other = "サイトの一面だけを表示"
+
+[hub_f_all]
+other = "すべて"
+
+[hub_f_out]
+other = "アウトドア"
+
+[hub_f_taste]
+other = "食・映画・音楽"
+
+[hub_f_work]
+other = "仕事と執筆"
+
+[hub_f_make]
+other = "作ったもの"
+
+[hub_byday]
+other = "本業"
+
+[hub_reel]
+other = "最新のリール"
+
+[hub_outdoors_title]
+other = "アウトドア"
+
+[hub_outdoors_blurb]
+other = "自転車、カヤック、ビーチ、ハイキング"
+
+[hub_ig_title]
+other = "Instagram の最新投稿"
+
+[hub_onrepeat]
+other = "ヘビロテ中"
+
+[hub_about_blurb]
+other = "仕事の顔と、それ以外の顔"

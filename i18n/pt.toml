@@ -627,7 +627,7 @@ other = "Os e-mails são em inglês."
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil, Arquiteto de Nuvem Principal e AWS Community Builder. Cursos gratuitos, guias de arquitetura em nuvem e anotações práticas sobre AWS, serverless e AI."
+other = "Brian Pfeil: arquiteto de cloud, esquiador, ciclista e bom de garfo. Guias de arquitetura, cursos gratuitos e artigos, além das minhas fotos e vídeos, comida, filmes favoritos e música."
 
 [tag_desc]
 other = "Artigos de Brian Pfeil com a tag “{{ .tag }}”."
@@ -1110,7 +1110,7 @@ other = "{{ .count }} recursos gratuitos"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "Trinta anos construindo com tecnologia e algumas centenas de revisões de arquitetura em nuvem. Aqui está o que procuro numa revisão, cursos gratuitos que escrevi enquanto aprendia e notas práticas do que construo."
+other = "Arquiteto de cloud por profissão, com trinta anos construindo coisas com tecnologia. Fora do trabalho estou nos esquis ou na bicicleta, atrás da próxima grande refeição, revendo um filme favorito ou criando pequenos apps por diversão. Está tudo aqui, num só lugar."
 
 [hub_social_label]
 other = "Me encontre online"
@@ -2305,3 +2305,70 @@ other = "Robótica"
 
 [td_topic_science]
 other = "Ciência"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "Olá, sou o Brian"
+
+[hub_rot_1]
+other = "Esquio."
+
+[hub_rot_2]
+other = "Projeto sistemas na nuvem."
+
+[hub_rot_3]
+other = "Como de tudo."
+
+[hub_rot_4]
+other = "Ando de bicicleta."
+
+[hub_rot_5]
+other = "Crio pequenos apps."
+
+[hub_rot_6]
+other = "Escrevo o que aprendo."
+
+[hub_rot_7]
+other = "Ando de caiaque."
+
+[hub_rot_8]
+other = "Adoro um bom filme."
+
+[hub_filter_label]
+other = "Mostrar um lado do site"
+
+[hub_f_all]
+other = "Tudo"
+
+[hub_f_out]
+other = "Ao ar livre"
+
+[hub_f_taste]
+other = "Comida, cinema e música"
+
+[hub_f_work]
+other = "Trabalho e textos"
+
+[hub_f_make]
+other = "Coisas que criei"
+
+[hub_byday]
+other = "De dia"
+
+[hub_reel]
+other = "Último reel"
+
+[hub_outdoors_title]
+other = "Ao ar livre"
+
+[hub_outdoors_blurb]
+other = "Bicicleta, caiaque, dias de praia e trilhas"
+
+[hub_ig_title]
+other = "Últimas do Instagram"
+
+[hub_onrepeat]
+other = "No repeat"
+
+[hub_about_blurb]
+other = "Quem sou, dentro e fora do trabalho"

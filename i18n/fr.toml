@@ -629,7 +629,7 @@ other = "Les e-mails sont en anglais."
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil, architecte cloud principal et AWS Community Builder. Cours gratuits, guides d'architecture cloud et notes pratiques sur AWS, le serverless et l'AI."
+other = "Brian Pfeil : architecte cloud, skieur, cycliste et grand gourmand. Guides d'architecture, cours gratuits et articles, ainsi que mes photos et vidéos, mes repas, mes films préférés et ma musique."
 
 [tag_desc]
 other = "Articles de Brian Pfeil avec l’étiquette « {{ .tag }} »."
@@ -1111,7 +1111,7 @@ other = "{{ .count }} ressources gratuites"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "Trente ans à construire avec la technologie et quelques centaines de revues d'architecture cloud. Vous trouverez ici ce que je regarde lors d'une revue, des cours gratuits écrits en apprenant, et des notes pratiques sur ce que je construis."
+other = "Architecte cloud de métier, trente ans passés à construire des choses avec la technologie. En dehors du travail, je suis sur des skis ou à vélo, à la recherche du prochain grand repas, devant un film que j'adore revoir, ou en train de créer de petites applis pour le plaisir. Tout est ici, au même endroit."
 
 [hub_social_label]
 other = "Retrouvez-moi en ligne"
@@ -2306,3 +2306,70 @@ other = "Robotique"
 
 [td_topic_science]
 other = "Science"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "Bonjour, moi c'est Brian"
+
+[hub_rot_1]
+other = "Je skie."
+
+[hub_rot_2]
+other = "Je conçois des systèmes cloud."
+
+[hub_rot_3]
+other = "Je mange de tout."
+
+[hub_rot_4]
+other = "Je roule à vélo."
+
+[hub_rot_5]
+other = "Je crée de petites applis."
+
+[hub_rot_6]
+other = "J'écris ce que j'apprends."
+
+[hub_rot_7]
+other = "Je fais du kayak."
+
+[hub_rot_8]
+other = "J'aime les bons films."
+
+[hub_filter_label]
+other = "Afficher une partie du site"
+
+[hub_f_all]
+other = "Tout"
+
+[hub_f_out]
+other = "Plein air"
+
+[hub_f_taste]
+other = "Table, cinéma et musique"
+
+[hub_f_work]
+other = "Travail et écrits"
+
+[hub_f_make]
+other = "Mes créations"
+
+[hub_byday]
+other = "Le jour"
+
+[hub_reel]
+other = "Dernier reel"
+
+[hub_outdoors_title]
+other = "Plein air"
+
+[hub_outdoors_blurb]
+other = "Vélo, kayak, journées à la plage et randonnées"
+
+[hub_ig_title]
+other = "Derniers posts Instagram"
+
+[hub_onrepeat]
+other = "En boucle"
+
+[hub_about_blurb]
+other = "Qui je suis, au travail et en dehors"

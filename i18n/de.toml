@@ -629,7 +629,7 @@ other = "Die E-Mails sind auf Englisch."
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil – Principal Cloud Architect und AWS Community Builder. Kostenlose Kurse, Leitfäden zur Cloud-Architektur und Praxisnotizen zu AWS, Serverless und AI."
+other = "Brian Pfeil: Cloud-Architekt, Skifahrer, Radfahrer und leidenschaftlicher Esser. Architektur-Leitfäden, kostenlose Kurse und Artikel, dazu meine Fotos und Videos, Essen, Lieblingsfilme und Musik."
 
 [tag_desc]
 other = "Beiträge von Brian Pfeil mit dem Tag „{{ .tag }}“."
@@ -1112,7 +1112,7 @@ other = "{{ .count }} kostenlose Angebote"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "Dreißig Jahre Arbeit mit Technologie und einige hundert Cloud-Architektur-Reviews. Hier steht, worauf ich in einem Review achte, dazu kostenlose Kurse, die ich beim Lernen geschrieben habe, und praktische Notizen zu dem, was ich baue."
+other = "Von Beruf Cloud-Architekt, seit dreißig Jahren baue ich Dinge mit Technologie. Nach Feierabend stehe ich auf Skiern oder sitze auf dem Rad, suche das nächste großartige Essen, schaue einen Lieblingsfilm noch einmal oder baue zum Spaß kleine Apps. Hier ist alles an einem Ort."
 
 [hub_social_label]
 other = "Finde mich online"
@@ -2307,3 +2307,70 @@ other = "Robotik"
 
 [td_topic_science]
 other = "Wissenschaft"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "Hallo, ich bin Brian"
+
+[hub_rot_1]
+other = "Ich fahre Ski."
+
+[hub_rot_2]
+other = "Ich entwerfe Cloud-Systeme."
+
+[hub_rot_3]
+other = "Ich esse alles."
+
+[hub_rot_4]
+other = "Ich fahre Rad."
+
+[hub_rot_5]
+other = "Ich baue kleine Apps."
+
+[hub_rot_6]
+other = "Ich schreibe es auf."
+
+[hub_rot_7]
+other = "Ich paddle Kajak."
+
+[hub_rot_8]
+other = "Ich liebe gute Filme."
+
+[hub_filter_label]
+other = "Einen Teil der Seite zeigen"
+
+[hub_f_all]
+other = "Alles"
+
+[hub_f_out]
+other = "Draußen"
+
+[hub_f_taste]
+other = "Essen, Film & Musik"
+
+[hub_f_work]
+other = "Arbeit & Texte"
+
+[hub_f_make]
+other = "Selbst gebaut"
+
+[hub_byday]
+other = "Tagsüber"
+
+[hub_reel]
+other = "Neuestes Reel"
+
+[hub_outdoors_title]
+other = "Draußen"
+
+[hub_outdoors_blurb]
+other = "Radfahren, Kajak, Strandtage und Wanderungen"
+
+[hub_ig_title]
+other = "Neu auf Instagram"
+
+[hub_onrepeat]
+other = "In Dauerschleife"
+
+[hub_about_blurb]
+other = "Wer ich bin, im Job und danach"

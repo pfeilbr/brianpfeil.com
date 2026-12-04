@@ -627,7 +627,7 @@ other = "The emails are in English."
 # --- SEO (partials/head-meta.html) ---
 
 [site_description]
-other = "Brian Pfeil — Principal Cloud Architect and AWS Community Builder. Free courses, cloud architecture guides, learning resources and hands-on notes on AWS, serverless and AI."
+other = "Brian Pfeil: cloud architect, skier, cyclist and serious eater. Architecture guides, free courses and articles, plus my photos and video, food, favorite films and music."
 
 [tag_desc]
 other = "Posts tagged “{{ .tag }}” by Brian Pfeil."
@@ -1111,7 +1111,7 @@ other = "{{ .count }} free resources"
 
 # Home page table of contents (layouts/index.html, data/home.yaml)
 [hub_bio]
-other = "Thirty years of building with technology and a few hundred cloud architecture reviews. Here is what I look for in a review, free courses I wrote while learning, and hands-on notes from the things I build."
+other = "Cloud architect by trade, thirty years into building things with technology. Off the clock I'm on skis or a bike, chasing the next great meal, rewatching a favorite film, or making small apps for fun. This is all of it in one place."
 
 [hub_social_label]
 other = "Find me online"
@@ -2306,3 +2306,70 @@ other = "Robotics"
 
 [td_topic_science]
 other = "Science"
+
+# Home page bento grid (2026-12-04).
+[hub_hi]
+other = "Hi, I'm Brian"
+
+[hub_rot_1]
+other = "I ski."
+
+[hub_rot_2]
+other = "I design cloud systems."
+
+[hub_rot_3]
+other = "I eat everything."
+
+[hub_rot_4]
+other = "I ride bikes."
+
+[hub_rot_5]
+other = "I build small apps."
+
+[hub_rot_6]
+other = "I write it down."
+
+[hub_rot_7]
+other = "I kayak."
+
+[hub_rot_8]
+other = "I love a good film."
+
+[hub_filter_label]
+other = "Show one side of the site"
+
+[hub_f_all]
+other = "Everything"
+
+[hub_f_out]
+other = "Outdoors"
+
+[hub_f_taste]
+other = "Food, film & music"
+
+[hub_f_work]
+other = "Work & writing"
+
+[hub_f_make]
+other = "Things I built"
+
+[hub_byday]
+other = "By day"
+
+[hub_reel]
+other = "Latest reel"
+
+[hub_outdoors_title]
+other = "Outdoors"
+
+[hub_outdoors_blurb]
+other = "Biking, kayaking, beach days and hikes"
+
+[hub_ig_title]
+other = "Latest on Instagram"
+
+[hub_onrepeat]
+other = "On repeat"
+
+[hub_about_blurb]
+other = "Who I am, on the clock and off"

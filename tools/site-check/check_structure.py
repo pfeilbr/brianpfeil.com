@@ -5,7 +5,8 @@ What it holds in place, on a built site (hugo --minify first):
 
   - the nav row has the seven section links, in every language, and the
     "Off the clock" page links media, movies, music and subscriptions;
-  - the home page leads with the three calls to action and the guides card;
+  - the home page is the bento grid (B, 2026-12-04): the five filter chips
+    and a tile linking every section (HOME_TILES), the guides tile included;
   - /post/ lists articles only and /notes/ lists lab notes only (a lab note
     is a generated-*.md post; see the cascade in content/post/_index.md),
     and both exist in every language;
@@ -39,6 +40,13 @@ NAV = ("architecture", "courses", "learn", "post", "projects", "off-the-clock", 
 OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest")
 # ...and these other sites of B's, by full URL (B, 2026-12-02: skiing under Off the clock).
 OFF_THE_CLOCK_SITES = ("https://skiing.brianpfeil.com/",)
+
+# The home page's bento grid has a tile (or the intro tile's link) for each
+# of these, in every language, plus the skiing site.
+HOME_TILES = ("about", "architecture", "food", "movies", "media", "music", "apps", "projects", "courses",
+              "post", "notes", "github", "learn", "ai", "subscriptions", "tech-digest", "resume-full",
+              "off-the-clock")
+HOME_CHIPS = 5
 
 FRONT = re.compile(r"\A\+\+\+\n(.*?)\n\+\+\+", re.S)
 ROW = re.compile(r'<article class="?post-preview post-row[^>]*data-href="?([^">\s]+)')
@@ -149,11 +157,16 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
         want = [f"{pre}/{p}/" for p in NAV]
         if nav_links(html) != want:
             errors.append(f"/{lang}/ nav: {nav_links(html)} != {want}")
-        cta = re.search(r'class="?hub-cta"?.*?</nav>', html, re.S)
-        if not cta or len(re.findall(r"<a ", cta.group(0))) != 3:
-            errors.append(f"/{lang}/: home page has no three calls to action")
+        grid = re.search(r'id="?bt-grid"?.*?<script', html, re.S)
+        tiles = grid.group(0) if grid else ""
+        gone = [p for p in HOME_TILES if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', tiles)]
+        gone += [u for u in OFF_THE_CLOCK_SITES if not re.search(rf'href="?{re.escape(u)}["\s>]', tiles)]
+        if gone:
+            errors.append(f"/{lang}/: home grid has no tile for {', '.join(gone)}")
+        if len(re.findall(r'class="?bt-chip"?[\s>]', html)) != HOME_CHIPS:
+            errors.append(f"/{lang}/: home page has no {HOME_CHIPS} filter chips")
         if "hub-guides" not in html:
-            errors.append(f"/{lang}/: home page has no guides card")
+            errors.append(f"/{lang}/: home page has no guides tile")
         f = page(public, lang, "off-the-clock")
         if not f.exists():
             errors.append(f"/{lang}/off-the-clock/: not built")

@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "关于 Brian Pfeil：在技术领域动手做东西已有 30 年，首席云架构师、AWS 社区建设者，分享所学，希望能帮助别人学习。"
+description = "关于 Brian Pfeil：用技术做东西三十年的云架构师，其余时间是滑雪爱好者、骑行者和认真的吃货。"
 draft = false
 slug = "about"
 title = "关于"
@@ -16,11 +16,11 @@ layout = "page"
 
 我是 [AWS 社区建设者（Serverless 方向）](https://aws.amazon.com/developer/community/community-builders/)
 
-这里的大部分文章都始于一个「练手仓库」—— 一个小而完整的项目，靠亲手搭建来学会某样东西，从 AWS 服务、基础设施工具，到各种语言运行时、机器学习和 AI。最近我也在做一些小型浏览器应用：一款棋子是怪兽的国际象棋、一个 FPS 瞄准训练器、一个中文口语提示器、一个用数学题驱动的怪兽对战游戏。全部纯客户端运行，全部开源。
+这是一面。另一面在户外：踩着雪板在公园里一圈圈地滑，骑车跑长途，水面平静时划皮划艇，其余时间去海滩或山径。我吃得很认真（看看[我吃过的一切](/zh/food/)），有一份会反复重看的[电影](/zh/movies/)清单，还有适合各种心情的[歌单](/zh/music/)。我的[照片和视频](/zh/media/)都在这里，不需要账号，滑雪还有[自己的网站](https://skiing.brianpfeil.com/)。
 
-这个网站早已不只是博客。[学习](/zh/learn/)按目标整理了编程、云和 AI 的免费课程与文档；[GitHub](/zh/github/) 列出我所有的公开仓库，并附有贯穿练手项目的学习路径。此外还有我的[照片和视频](/zh/media/)、[音乐](/zh/music/)歌单、我关注的 YouTube 和 Twitch [频道](/zh/subscriptions/)、喜爱的[电影](/zh/movies/)，以及我的[简历](/zh/resume-full/)。
+工作这一面，有从几百次云架构评审中总结出的[架构指南](/zh/architecture/)、我边学边写的[免费课程](/zh/courses/)、[文章](/zh/post/)，以及通过动手做来学习工具时留下的简短[实验笔记](/zh/notes/)。我也出于兴趣做一些浏览器小应用和小游戏（[项目](/zh/projects/)、[应用](/zh/apps/)），全部在 [GitHub](/zh/github/) 上开源。
 
-可以从[文章](/zh/post/)或[项目](/zh/projects/)开始，按[标签](/zh/tags/)浏览，或者[按年份查看全部内容](/zh/archive/)。
+还有更多：[学习](/zh/learn/)按目标整理了免费资源，[AI 雷达](/zh/ai/)每天早上更新，这里还有[我关注的频道](/zh/subscriptions/)和我的[简历](/zh/resume-full/)。可以按[标签](/zh/tags/)浏览，或者[按年份看全部内容](/zh/archive/)。
 
 
 {{< social-label >}}

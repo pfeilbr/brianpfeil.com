@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "Über Brian Pfeil: 30 Jahre Bauen mit Technik, Principal Cloud Architect und AWS Community Builder. Ich teile, was ich lerne, damit andere davon profitieren."
+description = "Über Brian Pfeil: Cloud-Architekt mit 30 Jahren Erfahrung im Bauen mit Technik, und in der übrigen Zeit Skifahrer, Radfahrer und leidenschaftlicher Esser."
 draft = false
 slug = "about"
 title = "Über mich"
@@ -16,11 +16,11 @@ Ich arbeite derzeit bei <a href="https://merck.com" target="_blank" rel="noopene
 
 Ich bin [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/community/community-builders/)
 
-Das meiste Geschriebene hat als Spielwiesen-Repo angefangen — ein kleines, in sich geschlossenes Projekt, um etwas zu lernen, indem man damit baut: von AWS-Diensten und Infrastruktur-Werkzeugen bis zu Sprach-Runtimes, Machine Learning und KI. In letzter Zeit baue ich außerdem kleine Browser-Apps: ein Schachspiel mit Monsterfiguren, einen FPS-Aim-Trainer, einen Mandarin-Sprachtrainer, einen mathegetriebenen Kreaturen-Kampf. Alles im Browser, alles Open Source.
+Das ist die eine Seite. Die andere findet draußen statt: Runden im Snowpark, lange Touren mit dem Rad, das Kajak, wenn das Wasser glatt ist, sonst ein Strand oder ein Wanderweg. Ich esse mit vollem Einsatz (siehe [alles, was ich esse](/de/food/)), führe eine Liste von [Filmen](/de/movies/), die ich immer wieder schaue, und habe [Playlists](/de/music/) für jede Stimmung. Meine [Fotos und Videos](/de/media/) sind alle hier, ganz ohne Konto, und das Skifahren hat [eine eigene Seite](https://skiing.brianpfeil.com/).
 
-Die Seite ist längst mehr als ein Blog. [Lernen](/de/learn/) sammelt kostenlose Kurse und Dokumentation zu Code, Cloud und KI, sortiert nach Ziel, und [GitHub](/de/github/) listet alle meine öffentlichen Repos mit Lernpfaden durch die Spielwiesen. Außerdem gibt es meine [Fotos und Videos](/de/media/), [Musik](/de/music/)-Playlists, die YouTube- und Twitch-[Kanäle, denen ich folge](/de/subscriptions/), Lieblings[filme](/de/movies/) und meinen [Lebenslauf](/de/resume-full/).
+Auf der beruflichen Seite gibt es [Architektur-Leitfäden](/de/architecture/) aus einigen hundert Cloud-Reviews, [kostenlose Kurse](/de/courses/), die ich beim Lernen geschrieben habe, [Artikel](/de/post/) und kurze [Labornotizen](/de/notes/) vom Lernen durch Ausprobieren. Zum Spaß baue ich außerdem kleine Browser-Apps und Spiele ([Projekte](/de/projects/), [Apps](/de/apps/)), alles Open Source auf [GitHub](/de/github/).
 
-Fang mit den [Beiträgen](/de/post/) oder [Projekten](/de/projects/) an, stöbere nach [Schlagwort](/de/tags/) oder sieh dir [alles nach Jahren](/de/archive/) an.
+Und es gibt noch mehr: [Lernen](/de/learn/) sammelt kostenlose Ressourcen, sortiert nach Ziel, das [KI-Radar](/de/ai/) wird jeden Morgen aktualisiert, und auch die [Kanäle, denen ich folge](/de/subscriptions/), und mein [Lebenslauf](/de/resume-full/) sind hier. Stöbere nach [Schlagwort](/de/tags/) oder sieh dir [alles nach Jahren](/de/archive/) an.
 
 
 {{< social-label >}}

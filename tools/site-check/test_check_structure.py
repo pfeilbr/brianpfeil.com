@@ -19,8 +19,11 @@ def nav(pre):
 
 
 def home(pre):
-    return (nav(pre) + '<nav class=hub-cta aria-label=x><a href=1>a</a><a href=2>b</a><a href=3>c</a></nav>'
-            '<ol class="hub-latest hub-guides"></ol>')
+    tiles = "".join(f"<a class=bt-link href={pre}/{p}/>{p}</a>" for p in cs.HOME_TILES) + "".join(
+        f'<a class=bt-link href="{u}">{u}</a>' for u in cs.OFF_THE_CLOCK_SITES)
+    chips = "<button class=bt-chip data-f=x>x</button>" * cs.HOME_CHIPS
+    return (nav(pre) + f'<div class=bt-chips>{chips}</div>'
+            f'<div class=bt-grid id=bt-grid><article id=hub-guides>{tiles}</article></div><script>')
 
 
 def offclock(pre):
@@ -91,9 +94,13 @@ class StructureTest(unittest.TestCase):
         self.write(cs.page(self.public, "de", ""), home("/de").replace("<button", "<a href=/de/music/>m</a><button"))
         self.assertTrue(any(e.startswith("/de/ nav:") for e in self.check()))
 
-    def test_missing_calls_to_action_fail(self):
-        self.write(cs.page(self.public, "ja", ""), nav("/ja") + "hub-guides")
-        self.assertIn("/ja/: home page has no three calls to action", self.check())
+    def test_missing_filter_chips_fail(self):
+        self.write(cs.page(self.public, "ja", ""), home("/ja").replace("bt-chip ", "x "))
+        self.assertIn("/ja/: home page has no 5 filter chips", self.check())
+
+    def test_missing_tile_fails(self):
+        self.write(cs.page(self.public, "fr", ""), home("/fr").replace("href=/fr/food/>", "href=/fr/x/>"))
+        self.assertIn("/fr/: home grid has no tile for food", self.check())
 
     def test_a_note_on_the_articles_page_fails(self):
         self.write(cs.page(self.public, "en", "post"), row("article-one") + row("a"))

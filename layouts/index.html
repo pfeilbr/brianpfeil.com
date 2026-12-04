@@ -2,243 +2,272 @@
 {{- /* Publishes every data/ file as /data/<name>.json for the data-driven
    pages; once, from the English home page. */ -}}
 {{- if eq .Site.Language.Lang "en" }}{{ partial "publish-data.html" . }}{{ partial "apps-links.html" . }}{{ partial "apps-portal.html" . }}{{ end }}
-{{- /* The home page is a table of contents: who I am up top, then a card for
-   every section of the site. The post list that used to live here is at
-   /post/ (layouts/post/list.html).
+{{- /* The home page is a bento grid (B picked it from three mockups,
+   2026-12-04: "a true personal site showing all my sides"): one tile for
+   who I am, then a tile for every section of the site, work and life mixed,
+   each drawn from that section's own data file. The chips above the grid
+   dim every tile outside one side (data-f: out, taste, work, make).
 
-   Sections come from data/home.yaml so adding one never means touching this
-   template; titles and blurbs are i18n keys (hub_<key>_title / _blurb). */ -}}
+   A tile's kicker is its section name (hub_<key>_title) and its title the
+   pitch (hub_<key>_blurb); the whole tile is one link (partials/hub/head.html).
+   tools/site-check/check_structure.py holds the set of tiles in place. */ -}}
 {{ $lang := .Site.Language.Lang }}
 {{ $prefix := cond (eq $lang hugo.Sites.Default.Language.Lang) "/" (printf "/%s/" $lang) }}
-{{ $posts := partial "site-posts.html" . }}
 
-<section class="hub-hero">
-  {{- /* The LinkedIn cover (a lake at dusk) as a banner, the photo overlapping
-     its lower edge. Decorative, so no alt text. Shown at most 640px wide. */}}
-  <img class="hub-cover" src="/images/2026-11-07-brian-pfeil-linkedin-cover-lake-at-dusk-1400.webp"
-       srcset="/images/2026-11-07-brian-pfeil-linkedin-cover-lake-at-dusk-800.webp 800w, /images/2026-11-07-brian-pfeil-linkedin-cover-lake-at-dusk-1400.webp 1400w"
-       sizes="(min-width: 700px) 640px, 100vw"
-       alt="" width="1400" height="350" decoding="async">
-  {{- /* Shown at 88px (120px from 640px wide): WebP at 2x, the 320px JPEG
-     only for 3x screens. */}}
-  <img class="hub-avatar" src="/images/2026-11-07-profile-brian-pfeil-linkedin-avatar-240.webp"
-       srcset="/images/2026-11-07-profile-brian-pfeil-linkedin-avatar-176.webp 176w, /images/2026-11-07-profile-brian-pfeil-linkedin-avatar-240.webp 240w, /images/2026-11-07-profile-brian-pfeil-linkedin-avatar.jpg 320w"
-       sizes="(min-width: 640px) 120px, 88px"
-       alt="Brian Pfeil" width="320" height="320" decoding="async" fetchpriority="high">
-  <div class="hub-hero-text">
-    <h1 class="hub-name">{{ .Site.Title }}</h1>
-    <p class="author-role">
-      {{- /* One string with the employer as a placeholder: a prefix/suffix pair
-         cannot express languages that put the company before the job title. */ -}}
-      {{ $merck := `<a href="https://merck.com" target="_blank" rel="noopener noreferrer">Merck</a>` }}
-      {{ i18n "author_role" (dict "company" $merck) | safeHTML }}
-      &middot; {{ i18n "aws_community_builder" }}
-    </p>
-    <p class="hub-bio">{{ i18n "hub_bio" }}</p>
-    {{- /* The three things worth a stranger's time, as buttons. */}}
-    <nav class="hub-cta" aria-label="{{ i18n "hub_cta_label" }}">
-      <a class="hub-cta-main" href="{{ $prefix }}architecture/">{{ i18n "hub_cta_guides" }}</a>
-      <a href="{{ $prefix }}courses/">{{ i18n "hub_cta_courses" }}</a>
-      <a href="{{ $prefix }}post/">{{ i18n "hub_cta_articles" }}</a>
-    </nav>
-    <div class="hub-social">
-      <a class="hub-more" href="{{ $prefix }}about/">{{ i18n "hub_more_about" }}
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
-    </div>
-  </div>
-  {{- /* Every profile, full width under the hero, each in its network's
-     colour (data/home.yaml `social`). */}}
-  <nav class="hub-socials" aria-labelledby="hub-socials-label">
-    <p id="hub-socials-label" class="hub-socials-label">{{ i18n "hub_social_label" }}</p>
-    <ul class="hub-socials-list">
-      {{ range hugo.Data.home.social }}
-      <li data-net="{{ .net }}">
-      {{ if .copy }}
-        {{ $t := i18n (printf "copy_%s" .key) .copy }}
-        <button type="button" class="social-copy" data-copy="{{ .copy }}" title="{{ $t }}" aria-label="{{ $t }}">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
-          <span class="social-copy-done" role="status" hidden>{{ i18n "copied" }}</span>
-        </button>
-      {{ else if .whatsapp }}
-        {{ with site.Params.author.phone }}
-        <a href="https://wa.me/{{ replaceRE `[^0-9]` "" . }}" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-whatsapp"/></svg>
-        </a>
-        {{ end }}
-      {{ else if .tel }}
-        {{ with site.Params.author.phone }}
-        {{ $t := i18n "call_me" . }}
-        <a href="tel:{{ replaceRE `[^+0-9]` "" . }}" title="{{ $t }}" aria-label="{{ $t }}">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
-        </a>
-        {{ end }}
-      {{ else }}
-        <a href="{{ .url }}" target="_blank" rel="{{ if .me }}me {{ end }}noopener noreferrer" title="{{ .name }}" aria-label="{{ .name }}">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
-        </a>
-      {{ end }}
-      </li>
-      {{ end }}
-    </ul>
-  </nav>
-</section>
+{{ $media := hugo.Data.media }}
+{{ $photos := hugo.Data.photos }}
+{{ $articles := partial "site-articles.html" . }}
+{{ $rot := slice }}{{ range seq 8 }}{{ $rot = $rot | append (i18n (printf "hub_rot_%d" .)) }}{{ end }}
 
-<h2 class="hub-h2">{{ i18n "hub_explore" }}</h2>
-
-<div class="hub-grid">
-  {{- /* Guides lead: they are what nobody else has -- what a few hundred
-     architecture reviews taught me. English only, like the guides. */ -}}
-  {{ with hugo.Sites.Default.GetPage "/architecture" }}
-  <section class="hub-card hub-wide hub-feature" data-ic="i-layers" aria-labelledby="hub-guides">
-    <div class="hub-card-head">
-      {{ partial "icons/chip.html" (dict "id" "i-layers" "size" "lg") }}
-      <div class="hub-card-text">
-        <h3 id="hub-guides" class="hub-card-title"><a href="{{ $prefix }}architecture/">{{ i18n "hub_cta_guides" }}</a></h3>
-        <p class="hub-card-blurb">{{ i18n "hub_architecture_blurb" }}</p>
-      </div>
-      <span class="hub-count">{{ i18n "hub_architecture_count" (dict "count" (len .Pages)) }}</span>
-    </div>
-    <ol class="hub-latest hub-guides">
-      {{ range .Pages.ByWeight }}
-      <li>
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        <span class="hub-meta">{{ i18n "min_read" .ReadingTime }}</span>
-      </li>
-      {{ end }}
-    </ol>
-    <a class="hub-all" href="{{ $prefix }}architecture/">{{ i18n "hub_all_guides" }}
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
-  </section>
+<div class="bt-chips" id="bt-chips" role="group" aria-label="{{ i18n "hub_filter_label" }}" hidden>
+  {{ range $i, $f := slice "all" "out" "taste" "work" "make" }}
+  <button type="button" class="bt-chip" data-f="{{ $f }}" aria-pressed="{{ cond (eq $i 0) "true" "false" }}">{{ i18n (printf "hub_f_%s" $f) }}</button>
   {{ end }}
-
-  {{- /* Courses: the four with the most lessons -- the deepest ones. */ -}}
-  {{ with hugo.Data.courses }}{{ with .courses }}
-  <section class="hub-card hub-wide" data-ic="i-doc" aria-labelledby="hub-courses">
-    <div class="hub-card-head">
-      {{ partial "icons/chip.html" (dict "id" "i-doc" "size" "lg") }}
-      <div class="hub-card-text">
-        <h3 id="hub-courses" class="hub-card-title"><a href="{{ $prefix }}courses/">{{ i18n "hub_courses_title" }}</a></h3>
-        <p class="hub-card-blurb">{{ i18n "hub_courses_blurb" }}</p>
-      </div>
-      <span class="hub-count">{{ i18n "hub_courses_count" (dict "count" (len .)) }}</span>
-    </div>
-    <ul class="hub-latest">
-      {{ $deep := slice }}{{ range . }}{{ $deep = $deep | append (merge . (dict "n" (len .lessons))) }}{{ end }}
-      {{ range first 4 (sort $deep "n" "desc") }}
-      <li>
-        <a href="/courses/{{ .slug }}/">{{ .title }}</a>
-        <span class="hub-meta">{{ replace (i18n "courses_lessons") "{n}" (string .n) }}</span>
-      </li>
-      {{ end }}
-    </ul>
-    <a class="hub-all" href="{{ $prefix }}courses/">{{ i18n "hub_all_courses" }}
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
-  </section>
-  {{ end }}{{ end }}
-
-  {{- /* Articles: the hand-written posts only. Lab notes get their own card. */ -}}
-  {{ $articles := partial "site-articles.html" . }}
-  <section class="hub-card hub-wide" data-ic="i-pen" aria-labelledby="hub-posts">
-    <div class="hub-card-head">
-      {{ partial "icons/chip.html" (dict "id" "i-pen" "size" "lg") }}
-      <div class="hub-card-text">
-        <h3 id="hub-posts" class="hub-card-title"><a href="{{ $prefix }}post/">{{ i18n "hub_posts_title" }}</a></h3>
-        <p class="hub-card-blurb">{{ i18n "hub_posts_blurb" }}</p>
-      </div>
-      <span class="hub-count">{{ i18n "articles_count" (len $articles) }}</span>
-    </div>
-    <ul class="hub-latest">
-      {{ range first 4 $articles }}
-      <li>
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "fmt-date.html" (dict "t" .Date "f" "month_year") }}</time>
-      </li>
-      {{ end }}
-    </ul>
-    <a class="hub-all" href="{{ $prefix }}post/">{{ i18n "hub_all_posts" }}
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
-  </section>
-
-  {{- /* Learn: every goal on /learn/ as a link straight to its own page. */ -}}
-  {{ with hugo.Data.learn }}
-  {{ $n := 0 }}{{ range .paths }}{{ $n = add $n (len .items) }}{{ end }}
-  <section class="hub-card hub-wide" data-ic="i-cap" aria-labelledby="hub-learn">
-    <div class="hub-card-head">
-      {{ partial "icons/chip.html" (dict "id" "i-cap" "size" "lg") }}
-      <div class="hub-card-text">
-        <h3 id="hub-learn" class="hub-card-title"><a href="{{ $prefix }}learn/">{{ i18n "hub_learn_title" }}</a></h3>
-        <p class="hub-card-blurb">{{ i18n "hub_learn_blurb" }}</p>
-      </div>
-      <span class="hub-count">{{ i18n "hub_learn_count" (dict "count" $n) }}</span>
-    </div>
-    <ul class="hub-goals">
-      {{ range .paths }}
-      <li><a href="{{ $prefix }}learn/{{ .key }}/" data-ic="{{ .icon }}">
-        {{ partial "icons/chip.html" (dict "id" .icon "size" "sm") }}
-        <span>{{ i18n (printf "learn_path_%s" .key) }}</span>
-      </a></li>
-      {{ end }}
-    </ul>
-  </section>
-  {{ end }}
-  {{- /* Everything else: one card, one link. */ -}}
-  {{ range hugo.Data.home.sections }}
-  {{ $count := "" }}
-  {{ if eq .key "projects" }}
-    {{ with site.GetPage "/projects" }}{{ $count = i18n "hub_projects_count" (dict "count" (len .Pages)) }}{{ end }}
-  {{ else if eq .key "architecture" }}
-    {{ with hugo.Sites.Default.GetPage "/architecture" }}{{ $count = i18n "hub_architecture_count" (dict "count" (len .Pages)) }}{{ end }}
-  {{ else if eq .key "courses" }}
-    {{ with hugo.Data.courses }}{{ $count = i18n "hub_courses_count" (dict "count" (len .courses)) }}{{ end }}
-  {{ else if eq .key "apps" }}
-    {{ with hugo.Data.apps }}{{ $count = i18n "hub_apps_count" (dict "count" (len .apps)) }}{{ end }}
-  {{ else if eq .key "music" }}
-    {{ with hugo.Data.music }}{{ $count = i18n "hub_music_count" (dict "count" (add (len .mine) (len .saved))) }}{{ end }}
-  {{ else if eq .key "subscriptions" }}
-    {{ with hugo.Data.subscriptions }}{{ $count = i18n "hub_subscriptions_count" (dict "count" (add .total (default 0 hugo.Data.twitch.following_total))) }}{{ end }}
-  {{ else if eq .key "archive" }}
-    {{ with $posts }}{{ $count = printf "%d–%d" (index (last 1 .) 0).Date.Year (index . 0).Date.Year }}{{ end }}
-  {{ else if eq .key "notes" }}
-    {{ $count = i18n "notes_count" (len (partial "site-notes.html" $)) }}
-  {{ else if eq .key "github" }}
-    {{ with hugo.Data.github }}{{ $count = i18n "hub_github_count" (dict "count" (len .repos)) }}{{ end }}
-  {{ else if eq .key "tags" }}
-    {{ $count = i18n "hub_tags_count" (dict "count" (len hugo.Sites.Default.Taxonomies.tags)) }}
-  {{ end }}
-  {{- /* Tags only exist on the English site (posts are English-only). */ -}}
-  {{ $href := cond (eq .key "tags") "/tags/" (printf "%s%s/" $prefix .path) }}
-  <a class="hub-card hub-link" href="{{ $href }}" data-ic="{{ .icon }}">
-    {{ partial "icons/chip.html" (dict "id" .icon "size" "lg") }}
-    <span class="hub-card-text">
-      <span class="hub-card-title">{{ i18n (printf "hub_%s_title" .key) }}</span>
-      {{ $blurb := i18n (printf "hub_%s_blurb" .key) }}
-      {{- /* The AI card carries the day's briefing headline when there is one. */}}
-      {{ if eq .key "ai" }}{{ with hugo.Data.ai }}{{ with .digest }}{{ with index .lang $lang | default (index .lang "en") }}{{ with .headline }}{{ $blurb = . }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
-      <span class="hub-card-blurb">{{ $blurb }}</span>
-      {{ with $count }}<span class="hub-count">{{ . }}</span>{{ end }}
-    </span>
-    <svg class="hub-go" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg>
-  </a>
-  {{ end }}
-
-  {{- /* Off the clock: photos, films, music and channels share one card --
-     a strip of the newest Instagram tiles, then a link to each page. */ -}}
-  <section class="hub-card hub-wide" data-ic="i-camera" aria-labelledby="hub-offclock">
-    <div class="hub-card-head">
-      {{ partial "icons/chip.html" (dict "id" "i-camera" "size" "lg") }}
-      <div class="hub-card-text">
-        <h3 id="hub-offclock" class="hub-card-title"><a href="{{ $prefix }}off-the-clock/">{{ i18n "hub_offclock_title" }}</a></h3>
-        <p class="hub-card-blurb">{{ i18n "hub_offclock_blurb" }}</p>
-      </div>
-    </div>
-    {{ partial "offclock-strip.html" $prefix }}
-    <ul class="hub-offclock">
-      {{ range partial "offclock-items.html" . }}
-      <li><a href="{{ with .url }}{{ . }}{{ else }}{{ $prefix }}{{ .path }}/{{ end }}" data-ic="{{ .icon }}">{{ partial "icons/chip.html" (dict "id" .icon "size" "sm") }}<span>{{ i18n (printf "hub_%s_title" .key) }}</span><small>{{ .count }}</small></a></li>
-      {{ end }}
-    </ul>
-  </section>
 </div>
 
-{{ partial "newsletter.html" . }}
+<div class="bt-grid" id="bt-grid">
+  {{- /* Who I am. The headline's second line rotates through hub_rot_1..8
+     (whole sentences, so every language keeps its own word order). */}}
+  <section class="bt bt-hi c8 r5" data-f="all">
+    <div class="bt-who">
+      <img class="bt-avatar" src="/images/2026-11-07-profile-brian-pfeil-linkedin-avatar-240.webp"
+           srcset="/images/2026-11-07-profile-brian-pfeil-linkedin-avatar-176.webp 176w, /images/2026-11-07-profile-brian-pfeil-linkedin-avatar-240.webp 240w"
+           sizes="88px" alt="{{ .Site.Title }}" width="240" height="240" decoding="async" fetchpriority="high">
+      <h1 class="bt-h1"><span class="bt-k">{{ i18n "hub_hi" }}</span> <span class="bt-rot" id="bt-rot" data-rot="{{ $rot | jsonify }}">{{ index $rot 0 }}</span></h1>
+    </div>
+    <p class="hub-bio">{{ i18n "hub_bio" }}</p>
+    <a class="hub-more" href="{{ $prefix }}about/">{{ i18n "hub_more_about" }}
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-arrow"/></svg></a>
+    {{- /* Every profile, each in its network's colour (data/home.yaml `social`). */}}
+    <nav class="hub-socials" aria-labelledby="hub-socials-label">
+      <p id="hub-socials-label" class="hub-socials-label">{{ i18n "hub_social_label" }}</p>
+      <ul class="hub-socials-list">
+        {{ range hugo.Data.home.social }}
+        <li data-net="{{ .net }}">
+        {{ if .copy }}
+          {{ $t := i18n (printf "copy_%s" .key) .copy }}
+          <button type="button" class="social-copy" data-copy="{{ .copy }}" title="{{ $t }}" aria-label="{{ $t }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
+            <span class="social-copy-done" role="status" hidden>{{ i18n "copied" }}</span>
+          </button>
+        {{ else if .whatsapp }}
+          {{ with site.Params.author.phone }}
+          <a href="https://wa.me/{{ replaceRE `[^0-9]` "" . }}" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-whatsapp"/></svg>
+          </a>
+          {{ end }}
+        {{ else if .tel }}
+          {{ with site.Params.author.phone }}
+          {{ $t := i18n "call_me" . }}
+          <a href="tel:{{ replaceRE `[^+0-9]` "" . }}" title="{{ $t }}" aria-label="{{ $t }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#i-phone"/></svg>
+          </a>
+          {{ end }}
+        {{ else }}
+          <a href="{{ .url }}" target="_blank" rel="{{ if .me }}me {{ end }}noopener noreferrer" title="{{ .name }}" aria-label="{{ .name }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><use href="#{{ .icon }}"/></svg>
+          </a>
+        {{ end }}
+        </li>
+        {{ end }}
+      </ul>
+    </nav>
+  </section>
+
+  {{- /* The newest reel, playing muted once it is on screen (the script
+     below; not with reduced motion or Save-Data). */}}
+  {{ $reel := false }}
+  {{ if $media }}{{ range $media.items }}{{ if and (not $reel) (eq .kind "video") }}{{ $reel = . }}{{ end }}{{ end }}{{ end }}
+  {{ with $reel }}
+  {{ $m := index .media 0 }}
+  <article class="bt bt-photo c4 r5" data-f="out">
+    <video class="bt-vid" muted loop playsinline preload="none" poster="{{ $media.base_url }}{{ index $m.grid 1 }}" data-src="{{ $media.base_url }}{{ $m.src }}" aria-hidden="true" tabindex="-1"></video>
+    <div class="bt-cap">
+      {{ partial "hub/head.html" (dict "href" (printf "%smedia/#%s" $prefix .id) "k" (i18n "hub_reel") "t" (index (split .caption "\n") 0 | plainify | truncate 70)) }}
+    </div>
+  </article>
+  {{ end }}
+
+  {{- /* By day: the job, then the guides -- what nobody else has. */}}
+  {{ with hugo.Sites.Default.GetPage "/architecture" }}
+  <article class="bt c4 r4" data-f="work" id="hub-guides">
+    {{ partial "hub/head.html" (dict "href" (printf "%sarchitecture/" $prefix) "k" (i18n "hub_byday") "t" (i18n "hub_architecture_blurb")) }}
+    <p class="bt-p bt-role">
+      {{ $merck := `<a href="https://merck.com" target="_blank" rel="noopener noreferrer">Merck</a>` }}
+      {{ i18n "author_role" (dict "company" $merck) | safeHTML }} &middot; {{ i18n "aws_community_builder" }}
+    </p>
+    <ul class="bt-list">
+      {{ range first 3 .Pages.ByWeight }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+    </ul>
+    {{ partial "hub/foot.html" (i18n "hub_architecture_count" (dict "count" (len .Pages))) }}
+  </article>
+  {{ end }}
+
+  {{- /* Food: two dishes from each section of the newest gallery, labelled as on /food/. */}}
+  {{ with hugo.Data.food }}{{ $base := .base_url }}{{ with index .collections 0 }}
+  <article class="bt c4 r4" data-f="taste">
+    {{ partial "hub/head.html" (dict "href" (printf "%sfood/" $prefix) "k" (i18n "hub_food_title") "t" (i18n "hub_food_blurb")) }}
+    <div class="bt-mosaic">
+      {{ range first 3 .sections }}{{ range first 2 .items }}
+      <span><img src="{{ $base }}{{ index .g 0 }}" alt="" loading="lazy" decoding="async" width="360" height="640"><small>{{ .t }}</small></span>
+      {{ end }}{{ end }}
+    </div>
+    {{ partial "hub/foot.html" (i18n "hub_food_count" (dict "count" hugo.Data.food.photos)) }}
+  </article>
+  {{ end }}{{ end }}
+
+  {{ with hugo.Data.movies }}
+  <article class="bt c4 r4" data-f="taste">
+    {{ partial "hub/head.html" (dict "href" (printf "%smovies/" $prefix) "k" (i18n "hub_movies_title") "t" (i18n "hub_movies_blurb")) }}
+    <div class="bt-strip bt-posters">
+      {{ range first 5 .movies }}{{ with .poster }}<span><img src="{{ . }}" alt="" loading="lazy" decoding="async" width="200" height="300"></span>{{ end }}{{ end }}
+    </div>
+    {{ partial "hub/foot.html" (i18n "hub_movies_count" (dict "count" (len .movies))) }}
+  </article>
+  {{ end }}
+
+  {{- /* Outdoors: the first pick of each Google Photos activity, then a second of three. */}}
+  {{ if and $photos $photos.items }}
+  {{ $out := slice }}
+  {{ range $c := slice "mountain-biking" "kayaking" "beach" "hiking" }}{{ range first 1 (where $photos.items "category" $c) }}{{ $out = $out | append . }}{{ end }}{{ end }}
+  {{ range $c := slice "kayaking" "beach" "hiking" }}{{ range first 1 (after 1 (where $photos.items "category" $c)) }}{{ $out = $out | append . }}{{ end }}{{ end }}
+  <article class="bt c8 r3" data-f="out">
+    {{ partial "hub/head.html" (dict "href" (printf "%smedia/" $prefix) "k" (i18n "hub_outdoors_title") "t" (i18n "hub_outdoors_blurb")) }}
+    <div class="bt-strip bt-grow">
+      {{ range $out }}{{ $m := index .media 0 }}<span style="background-color:{{ $m.color | safeCSS }}"><img src="{{ $photos.base_url }}{{ index $m.grid 0 }}" alt="" loading="lazy" decoding="async" width="360" height="480"></span>{{ end }}
+    </div>
+  </article>
+  {{ end }}
+
+  {{ with hugo.Data.music }}
+  <article class="bt c4 r3" data-f="taste">
+    {{ partial "hub/head.html" (dict "href" (printf "%smusic/" $prefix) "k" (i18n "hub_music_title") "t" (i18n "hub_onrepeat")) }}
+    <div class="bt-eq" aria-hidden="true">{{ range seq 20 }}<i style="animation-delay:-{{ mod (mul . 137) 900 }}ms"></i>{{ end }}</div>
+    <p class="bt-tags">{{ range first 6 .top_artists }}<span>{{ .name }}</span>{{ end }}</p>
+    {{ partial "hub/foot.html" (i18n "hub_music_count" (dict "count" (add (len .mine) (len .saved)))) }}
+  </article>
+  {{ end }}
+
+  {{- /* The next six Instagram items after the reel, each opening on /media/. */}}
+  {{ if and $media $media.items }}
+  <article class="bt c6 r4" data-f="out">
+    {{ partial "hub/head.html" (dict "href" (printf "%smedia/" $prefix) "k" (i18n "hub_ig_title") "t" (i18n "hub_media_blurb")) }}
+    <div class="bt-strip bt-grow">
+      {{ range first 6 (after 1 $media.items) }}{{ $m := index .media 0 }}
+      <a href="{{ $prefix }}media/#{{ .id }}" aria-label="{{ cond (ne .caption "") (.caption | plainify | truncate 80) (i18n "media_untitled") }}"{{ if and $m.color (findRE `^#[0-9a-f]{6}$` $m.color) }} style="background-color:{{ $m.color | safeCSS }}"{{ end }}><img src="{{ $media.base_url }}{{ if $m.grid }}{{ index $m.grid 0 }}{{ else }}{{ $m.thumb }}{{ end }}" alt="" loading="lazy" decoding="async" width="360" height="450"></a>
+      {{ end }}
+    </div>
+    {{ partial "hub/foot.html" (i18n "media_count" (dict "count" $media.count)) }}
+  </article>
+  {{ end }}
+
+  {{ with hugo.Data.apps }}
+  <article class="bt c3 r4 bt-half" data-f="make">
+    {{ partial "hub/head.html" (dict "href" (printf "%sapps/" $prefix) "k" (i18n "hub_apps_title") "t" (i18n "hub_apps_blurb")) }}
+    <div class="bt-apps" aria-hidden="true">{{ range first 8 .apps }}<img src="{{ .icon }}" alt="" loading="lazy" decoding="async" width="96" height="96">{{ end }}</div>
+    {{ partial "hub/foot.html" (i18n "hub_apps_count" (dict "count" (len .apps))) }}
+  </article>
+  {{ end }}
+
+  {{ with site.GetPage "/projects" }}
+  <article class="bt c3 r4 bt-half" data-f="make">
+    {{ partial "hub/head.html" (dict "href" (printf "%sprojects/" $prefix) "k" (i18n "hub_projects_title") "t" (i18n "hub_projects_blurb")) }}
+    <ul class="bt-list">
+      {{ range first 3 .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+    </ul>
+    {{ partial "hub/foot.html" (i18n "hub_projects_count" (dict "count" (len .Pages))) }}
+  </article>
+  {{ end }}
+
+  {{- /* Courses: the ones with the most lessons first. */}}
+  {{ with hugo.Data.courses }}{{ with .courses }}
+  {{ $deep := slice }}{{ range . }}{{ $deep = $deep | append (merge . (dict "n" (len .lessons))) }}{{ end }}
+  <article class="bt c4 r4" data-f="work">
+    {{ partial "hub/head.html" (dict "href" (printf "%scourses/" $prefix) "k" (i18n "hub_courses_title") "t" (i18n "hub_courses_blurb")) }}
+    <p class="bt-tags">{{ range first 8 (sort $deep "n" "desc") }}<a href="/courses/{{ .slug }}/">{{ .title }}</a>{{ end }}</p>
+    {{ partial "hub/foot.html" (i18n "hub_courses_count" (dict "count" (len .))) }}
+  </article>
+  {{ end }}{{ end }}
+
+  <article class="bt c4 r4" data-f="work">
+    {{ partial "hub/head.html" (dict "href" (printf "%spost/" $prefix) "k" (i18n "hub_posts_title") "t" (i18n "hub_posts_blurb")) }}
+    <ul class="bt-list">
+      {{ range first 3 $articles }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+    </ul>
+    {{ partial "hub/foot.html" (i18n "articles_count" (len $articles)) }}
+  </article>
+
+  {{- /* Skiing has its own site; the photo is the first skiing pick. */}}
+  {{ $ski := false }}{{ if and $photos $photos.items }}{{ range first 1 (where $photos.items "category" "skiing") }}{{ $ski = . }}{{ end }}{{ end }}
+  <article class="bt{{ if $ski }} bt-photo{{ end }} c4 r4" data-f="out">
+    {{ with $ski }}{{ $m := index .media 0 }}<img class="bt-bg" src="{{ $photos.base_url }}{{ index $m.grid 1 }}" alt="" loading="lazy" decoding="async" width="720" height="960">{{ end }}
+    <div class="bt-cap">
+      {{ partial "hub/head.html" (dict "href" "https://skiing.brianpfeil.com/" "ext" true "k" (i18n "hub_skiing_title") "t" (i18n "hub_skiing_blurb")) }}
+    </div>
+  </article>
+
+  {{- /* The rest: one small tile each. */}}
+  {{ $ai := i18n "hub_ai_blurb" }}
+  {{ with hugo.Data.ai }}{{ with .digest }}{{ with index .lang $lang | default (index .lang "en") }}{{ with .headline }}{{ $ai = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{ $small := slice
+    (dict "key" "notes" "path" "notes" "f" "work" "count" (i18n "notes_count" (len (partial "site-notes.html" .))))
+    (dict "key" "github" "path" "github" "f" "make" "count" (i18n "hub_github_count" (dict "count" (len (default slice hugo.Data.github.repos)))))
+    (dict "key" "learn" "path" "learn" "f" "work")
+    (dict "key" "ai" "path" "ai" "f" "work" "t" $ai)
+    (dict "key" "subscriptions" "path" "subscriptions" "f" "taste" "count" (i18n "hub_subscriptions_count" (dict "count" (add (default 0 hugo.Data.subscriptions.total) (default 0 hugo.Data.twitch.following_total)))))
+    (dict "key" "techdigest" "path" "tech-digest" "f" "taste")
+    (dict "key" "resume" "path" "resume-full" "f" "work")
+    (dict "key" "offclock" "path" "off-the-clock" "f" "taste") }}
+  {{ range $small }}
+  <article class="bt c3 r2 bt-half bt-small" data-f="{{ .f }}">
+    {{ partial "hub/head.html" (dict "href" (printf "%s%s/" $prefix .path) "k" (i18n (printf "hub_%s_title" .key)) "t" (default (i18n (printf "hub_%s_blurb" .key)) .t)) }}
+    {{ partial "hub/foot.html" (default "" .count) }}
+  </article>
+  {{ end }}
+</div>
+
+<div class="hub-after">{{ partial "newsletter.html" . }}</div>
+
+<script>
+/* The home grid: the rotating headline, the side filter, and the reel that
+   plays only while it is on screen. Everything is readable without it. */
+(function () {
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rot = document.getElementById("bt-rot");
+  if (rot && !calm) {
+    var words = JSON.parse(rot.dataset.rot), i = 0;
+    setInterval(function () {
+      if (document.hidden) return;
+      i = (i + 1) % words.length;
+      rot.classList.add("is-out");
+      setTimeout(function () { rot.textContent = words[i]; rot.classList.remove("is-out"); }, 220);
+    }, 2200);
+  }
+  var chips = document.getElementById("bt-chips"), grid = document.getElementById("bt-grid");
+  if (chips && grid) {
+    chips.hidden = false;
+    chips.addEventListener("click", function (e) {
+      var b = e.target.closest(".bt-chip");
+      if (!b) return;
+      var f = b.dataset.f;
+      chips.querySelectorAll(".bt-chip").forEach(function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+      grid.querySelectorAll(".bt").forEach(function (t) {
+        t.classList.toggle("is-off", f !== "all" && t.dataset.f !== f && t.dataset.f !== "all");
+      });
+    });
+  }
+  var vid = document.querySelector(".bt-vid");
+  var saver = navigator.connection && navigator.connection.saveData;
+  if (vid && !calm && !saver && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) {
+          if (!vid.src) vid.src = vid.dataset.src;
+          var p = vid.play(); if (p && p.catch) p.catch(function () {});
+        } else if (vid.src) { vid.pause(); }
+      });
+    }, { threshold: 0.4 }).observe(vid);
+  }
+})();
+</script>
 {{ end }}

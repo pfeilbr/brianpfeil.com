@@ -1,0 +1,4 @@
+{{- /* A bento tile's heading: the section name as a small kicker, the pitch
+   as the title, both inside one link that covers the whole tile
+   (.bt-link::after). Takes href, k (kicker), t (title), ext (another site). */ -}}
+<h2 class="bt-h"><a class="bt-link" href="{{ .href }}"{{ if .ext }} target="_blank" rel="noopener noreferrer"{{ end }}><span class="bt-k">{{ .k }}</span> <span class="bt-t">{{ .t }}</span></a></h2>

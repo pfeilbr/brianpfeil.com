@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "About Brian Pfeil: 30 years of building things with technology, Principal Cloud Architect and AWS Community Builder, sharing what I learn so others can learn from it."
+description = "About Brian Pfeil: a cloud architect with 30 years of building things with technology, and a skier, cyclist and serious eater the rest of the time."
 draft = false
 slug = "about"
 title = "About"
@@ -16,11 +16,11 @@ I currently work at <a href="https://merck.com" target="_blank" rel="noopener no
 
 I'm an [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/community/community-builders/)
 
-Most of the writing started as a playground repo — a small, self-contained project for learning something by building with it, from AWS services and infrastructure tooling to language runtimes, machine learning and AI. Lately I've also been shipping small browser apps: a chess game with monster pieces, an FPS aim trainer, a Mandarin phrase prompter, a maths-powered creature battler. All client-side, all open source.
+That is one side. The other is outdoors: park laps on skis, long rides on the bike, a kayak when the water is flat, a beach or a trail the rest of the time. I eat with real commitment (see [everything I eat](/food/)), keep a list of [films](/movies/) I'll always rewatch and [playlists](/music/) for every mood. My [photos and video](/media/) are all here, no account needed, and the skiing has [its own site](https://skiing.brianpfeil.com/).
 
-The site has grown beyond the blog. [Learn](/learn/) gathers free courses and docs for code, cloud and AI, sorted by goal, and [GitHub](/github/) lists every public repo with learning paths through the playgrounds. There are also my [photos and video](/media/), [music](/music/) playlists, the YouTube and Twitch [channels I follow](/subscriptions/), favorite [movies](/movies/) and my [résumé](/resume-full/).
+On the work side there are [architecture guides](/architecture/) drawn from a few hundred cloud reviews, [free courses](/courses/) I wrote while learning each topic, [articles](/post/) and short [lab notes](/notes/) from building with a tool to learn it. I also make small browser apps and games for fun ([projects](/projects/), [apps](/apps/)), all open source on [GitHub](/github/).
 
-Start with the [posts](/post/) or [projects](/projects/), browse by [tag](/tags/), or see [everything by year](/archive/).
+There is more: [Learn](/learn/) gathers free resources sorted by goal, the [AI radar](/ai/) refreshes every morning, and the [channels I follow](/subscriptions/) and my [résumé](/resume-full/) are here too. Browse by [tag](/tags/) or see [everything by year](/archive/).
 
 
 {{< social-label >}}

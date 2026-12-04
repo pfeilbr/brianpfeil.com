@@ -1,7 +1,7 @@
 +++
 author = "Brian Pfeil"
 date = 2015-01-14T21:37:08Z
-description = "À propos de Brian Pfeil : 30 ans de technologie, architecte cloud principal et AWS Community Builder. Je partage ce que j'apprends pour que d'autres en profitent."
+description = "À propos de Brian Pfeil : architecte cloud, 30 ans passés à construire avec la technologie, et skieur, cycliste et grand gourmand le reste du temps."
 draft = false
 slug = "about"
 title = "À propos"
@@ -16,11 +16,11 @@ Je travaille actuellement chez <a href="https://merck.com" target="_blank" rel="
 
 Je suis [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/community/community-builders/)
 
-L'essentiel des articles a commencé comme un dépôt bac à sable — un petit projet autonome pour apprendre quelque chose en le construisant, des services AWS et des outils d'infrastructure jusqu'aux environnements d'exécution de langages, à l'apprentissage automatique et à l'IA. Ces derniers temps, je publie aussi de petites applications web : un jeu d'échecs dont les pièces sont des monstres, un entraîneur de visée FPS, un souffleur de phrases en mandarin, un combat de créatures propulsé par les maths. Tout côté client, tout en open source.
+Voilà pour un côté. L'autre se passe dehors : des tours de snowpark à skis, de longues sorties à vélo, le kayak quand l'eau est calme, et une plage ou un sentier le reste du temps. Je mange avec un vrai sérieux (voir [tout ce que je mange](/fr/food/)), je tiens une liste de [films](/fr/movies/) que je reverrai toujours et j'ai des [playlists](/fr/music/) pour chaque humeur. Mes [photos et vidéos](/fr/media/) sont toutes ici, sans compte, et le ski a [son propre site](https://skiing.brianpfeil.com/).
 
-Le site dépasse désormais le blog. [Apprendre](/fr/learn/) rassemble des cours et documentations gratuits sur le code, le cloud et l'IA, classés par objectif, et [GitHub](/fr/github/) liste tous mes dépôts publics avec des parcours d'apprentissage à travers les bacs à sable. On y trouve aussi mes [photos et vidéos](/fr/media/), mes playlists de [musique](/fr/music/), les [chaînes que je suis](/fr/subscriptions/) sur YouTube et Twitch, mes [films](/fr/movies/) préférés et mon [CV](/fr/resume-full/).
+Côté travail, il y a des [guides d'architecture](/fr/architecture/) tirés de quelques centaines de revues cloud, des [cours gratuits](/fr/courses/) écrits en apprenant chaque sujet, des [articles](/fr/post/) et de courtes [notes de labo](/fr/notes/) prises en apprenant un outil par la pratique. Je crée aussi de petites applis et de petits jeux pour navigateur, pour le plaisir ([projets](/fr/projects/), [applis](/fr/apps/)), tous open source sur [GitHub](/fr/github/).
 
-Commencez par les [articles](/fr/post/) ou les [projets](/fr/projects/), parcourez par [étiquette](/fr/tags/), ou voyez [tout, année par année](/fr/archive/).
+Et ce n'est pas tout : [Apprendre](/fr/learn/) rassemble des ressources gratuites classées par objectif, le [radar IA](/fr/ai/) est mis à jour chaque matin, et les [chaînes que je suis](/fr/subscriptions/) ainsi que mon [CV](/fr/resume-full/) sont ici aussi. Parcourez par [tag](/fr/tags/) ou voyez [tout par année](/fr/archive/).
 
 
 {{< social-label >}}

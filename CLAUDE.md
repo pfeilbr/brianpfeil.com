@@ -36,16 +36,20 @@ project page (matched by the bundle's `repo` param) and the old
 `index.md`. A new project = bundle with `repo` + alias, and the repo in
 `project_repos`. GitHub and /apps/ link the project page, not the README.
 
-**The home page is a pitch, then a table of contents.** `/` is a hero
-(the LinkedIn cover photo as a banner with the photo over its edge,
-positioning line, three calls to action: guides, courses, articles; then
-every profile in `data/home.yaml` `social` as a row of icons in each
-network's colour, B's call 2026-11-07), then wide cards for Architecture guides, Courses,
-Articles and Learn, plain cards listed in `data/home.yaml` (projects, apps,
-lab notes, AI, GitHub, résumé; titles/blurbs `hub_<key>_title` /
-`hub_<key>_blurb`), and one "Off the clock" card for media, movies, music, the tech digest
-and subscriptions, plus the skiing site skiing.brianpfeil.com (an item with a `url`, linked as is, B's call
-2026-12-02) (its title links `/off-the-clock/`, which is also in the nav). Archive and Tags are footer-only. The footer's site map
+**The home page is a bento grid** (B picked it from three mockups, 2026-12-04:
+"a true personal site showing all my sides", not solely tech). `/` is one
+intro tile (photo, a headline whose second line rotates through `hub_rot_1..8`,
+`hub_bio`, every profile in `data/home.yaml` `social` as a row of icons in each
+network's colour), then a tile for every section, work and life mixed, each
+drawn from that section's own data file: the newest reel (plays muted while on
+screen), guides ("By day"), food, movies, outdoors, music, Instagram, apps,
+projects, courses, articles, skiing (skiing.brianpfeil.com), then small tiles
+for lab notes, GitHub, Learn, AI radar, subscriptions, tech digest, résumé and
+`/off-the-clock/`. A tile's kicker is `hub_<key>_title`, its title
+`hub_<key>_blurb`; the whole tile is one link (`partials/hub/head.html`).
+Five chips (`hub_f_*`) dim every tile outside one side (`data-f`). The home
+page alone is 74rem wide (`.hub-main`); the CSS is the "Home: bento grid"
+block at the end of `main.css`. Archive and Tags are footer-only. The footer's site map
 (`partials/footer.html`) links every section not in the nav.
 `tools/site-check/check_structure.py` (verify and CI) holds all of this in
 place in every language.
