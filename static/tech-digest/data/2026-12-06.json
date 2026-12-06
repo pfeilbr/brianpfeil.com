@@ -1,0 +1,4008 @@
+{
+ "version": 1,
+ "date": "2026-12-06",
+ "captured_at": "2026-12-06T07:16:14Z",
+ "window_hours": 36.0,
+ "weights": {
+  "likes": 1,
+  "reposts": 2,
+  "replies": 2,
+  "bookmarks": 3
+ },
+ "stats": {
+  "scanned": 679,
+  "accounts": 447,
+  "in_window": 616,
+  "blocked": 19,
+  "tech": 150,
+  "feeds": {
+   "for_you": 34,
+   "following": 127
+  }
+ },
+ "brief": {
+  "lead": [
+   "ai",
+   "startups",
+   "dev"
+  ],
+  "highlights": [
+   "2129349926530499016",
+   "2129233754258628667",
+   "2129264898932899987",
+   "2129280423226380508",
+   "2129214961465401665"
+  ],
+  "topics": [
+   {
+    "key": "ai",
+    "count": 85,
+    "engagement": 500639,
+    "ids": [
+     "2129264898932899987",
+     "2129214961465401665",
+     "2129280006518149286",
+     "2129265016436334731",
+     "2129290816980189473",
+     "2129336314948681895",
+     "2129086103550386471",
+     "2129238004443009475",
+     "2129017340528660765",
+     "2129076297951322265",
+     "2129268406989832446",
+     "2128951201660125232",
+     "2129102950484029866",
+     "2129276598121623766",
+     "2129332993223451042",
+     "2129340863381942277",
+     "2129210732336283743",
+     "2128937381768151218",
+     "2129245166221598793",
+     "2128972685556507054",
+     "2129018784140632518",
+     "2129288810408411533",
+     "2128934489250230640",
+     "2129423138874401075",
+     "2128941560502923339",
+     "2129069502256279904",
+     "2129363479937405438",
+     "2129237175271145977",
+     "2129347953827668189",
+     "2129237325372608592",
+     "2129244950902755348",
+     "2129236463787077968",
+     "2129329255524053162",
+     "2129327467144061154",
+     "2129319907955278197",
+     "2129245617096380814",
+     "2129040405232845262",
+     "2129300662572007763",
+     "2129446769574736124",
+     "2129101254232338639",
+     "2129078557729329648",
+     "2129144335526502520",
+     "2129431001663209979",
+     "2129078705662439597",
+     "2129309238795379179",
+     "2129016498408870145",
+     "2129402605357150270",
+     "2129240639573500405",
+     "2128954688301363342",
+     "2129235544391434373",
+     "2129101998385713229",
+     "2129371064807588091",
+     "2129308371669184764",
+     "2128988906876248091",
+     "2129380162903130561",
+     "2129187960331383118",
+     "2129193812475924854",
+     "2129403924558049744",
+     "2129062889554432023",
+     "2129415167314370846",
+     "2129357492165693793",
+     "2129183345498288637",
+     "2129430174035030491",
+     "2129350984346526148",
+     "2129269040937935008",
+     "2129233526281114108",
+     "2129296524697805294",
+     "2129321633232089578",
+     "2129319479620628951",
+     "2129256218438803563",
+     "2129126047522111658",
+     "2129367277577662902",
+     "2129294009923174659",
+     "2129279944505372911",
+     "2129447458589823133",
+     "2129354682984452218",
+     "2129378236446769542",
+     "2128944203409596926",
+     "2129335096302092795",
+     "2129262989304123648",
+     "2129246632235704797",
+     "2129225225334313267",
+     "2129258493937095083",
+     "2128936645152170067",
+     "2129018870291931364"
+    ]
+   },
+   {
+    "key": "startups",
+    "count": 3,
+    "engagement": 161768,
+    "ids": [
+     "2129349926530499016",
+     "2129277198624534970",
+     "2129455957143085389"
+    ]
+   },
+   {
+    "key": "dev",
+    "count": 31,
+    "engagement": 118509,
+    "ids": [
+     "2129233754258628667",
+     "2128970609082429844",
+     "2129260263098679585",
+     "2129282755578020014",
+     "2129344796506657146",
+     "2129257748151906548",
+     "2129140365391515789",
+     "2129261413617074667",
+     "2129323537613951426",
+     "2129220550052417943",
+     "2129276523651944662",
+     "2129270189460193655",
+     "2129391003668828273",
+     "2129069683538382967",
+     "2129230571876364302",
+     "2129255983037710465",
+     "2129171119965941994",
+     "2129039046647415044",
+     "2129325009298473395",
+     "2128984350297632836",
+     "2129066085135581436",
+     "2129071989117866079",
+     "2129293193326022781",
+     "2129310012233433542",
+     "2129325522593419324",
+     "2129354490876997816",
+     "2129260360460914718",
+     "2129391942257746216",
+     "2129265690754601391",
+     "2129247335385559321",
+     "2129114551622815948"
+    ]
+   },
+   {
+    "key": "science",
+    "count": 8,
+    "engagement": 67696,
+    "ids": [
+     "2129282899773960357",
+     "2129216007344631935",
+     "2128954920854605876",
+     "2129448409635406039",
+     "2129390933489918211",
+     "2129397785502036179",
+     "2129313916148998537",
+     "2128934904087871666"
+    ]
+   },
+   {
+    "key": "space",
+    "count": 3,
+    "engagement": 57483,
+    "ids": [
+     "2129280423226380508",
+     "2129450799130382489",
+     "2129231952645333410"
+    ]
+   },
+   {
+    "key": "bigtech",
+    "count": 9,
+    "engagement": 50860,
+    "ids": [
+     "2129131598650167692",
+     "2129300696264786190",
+     "2129338478936621357",
+     "2129228618672808118",
+     "2129253343209943500",
+     "2129352895124709499",
+     "2129309653607776714",
+     "2129365967729774851",
+     "2129295215357800465"
+    ]
+   },
+   {
+    "key": "chips",
+    "count": 10,
+    "engagement": 29839,
+    "ids": [
+     "2129438852179783757",
+     "2129440157044490625",
+     "2129443638266454340",
+     "2129411754707030497",
+     "2129427531954556977",
+     "2129106366484578428",
+     "2129157693529018731",
+     "2129164741318955441",
+     "2129074982122823791",
+     "2129436027542794340"
+    ]
+   },
+   {
+    "key": "robotics",
+    "count": 1,
+    "engagement": 463,
+    "ids": [
+     "2129280271921148059"
+    ]
+   }
+  ]
+ },
+ "posts": [
+  {
+   "id": "2129349926530499016",
+   "handle": "quxiaoyin",
+   "name": "Xiaoyin Qu",
+   "verified": true,
+   "avatar": "/tech-digest/av/49c1fba606ba8215.jpg",
+   "time": "2026-12-05T22:59:18Z",
+   "text": "Dear @ABC, you have 24 hours to delete this tweet and apologize for this framing. He didn’t succumb to his injuries. He got murdered. \nOtherwise, we will organize all Chinese founders /executives to pull our ad spend from ABC. \n\nThose who side with Chinese Americans should",
+   "truncated": true,
+   "replies": 3750,
+   "reposts": 26201,
+   "likes": 91984,
+   "bookmarks": 2288,
+   "views": 1779874,
+   "engagement": 158750,
+   "velocity": 19167.6,
+   "topic": "startups",
+   "feeds": [
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYz4d9PbAAEbOJk?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129233754258628667",
+   "handle": "CoventryCityFC",
+   "name": "Coventry City",
+   "verified": true,
+   "avatar": "/tech-digest/av/8da4f7b697970870.jpg",
+   "time": "2026-12-05T15:17:40Z",
+   "text": "30% off third shirts between now and kick-off. 🛍️\n\nCode: MINIBUS\n\n🔗 https://ccfcstore.com",
+   "links": [
+    {
+     "text": "https://ccfcstore.com",
+     "href": "https://t.co/BiNxoVRVJ6"
+    }
+   ],
+   "replies": 1252,
+   "reposts": 10319,
+   "likes": 46538,
+   "bookmarks": 2006,
+   "views": 3236180,
+   "engagement": 75698,
+   "velocity": 4738.2,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyOz-hWkAAxjWL?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129264898932899987",
+   "handle": "AnthropicAI",
+   "name": "Anthropic",
+   "verified": true,
+   "avatar": "/tech-digest/av/b86f773a43b2a747.jpg",
+   "time": "2026-12-05T17:21:26Z",
+   "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "replies": 1982,
+   "reposts": 6737,
+   "likes": 21501,
+   "bookmarks": 6696,
+   "views": 7762072,
+   "engagement": 59027,
+   "velocity": 4242.5,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "social": "Eugene Yan reposted",
+   "card": {
+    "url": "https://t.co/LLcLRz2ghQ",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+   }
+  },
+  {
+   "id": "2129280423226380508",
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "verified": true,
+   "avatar": "/tech-digest/av/ed9f2766d10d7f80.jpg",
+   "time": "2026-12-05T18:23:07Z",
+   "text": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of",
+   "truncated": true,
+   "replies": 1585,
+   "reposts": 3887,
+   "likes": 42214,
+   "bookmarks": 1171,
+   "views": 3484319,
+   "engagement": 56671,
+   "velocity": 4398.1,
+   "topic": "space",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129282899773960357",
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "verified": true,
+   "avatar": "/tech-digest/av/ed9f2766d10d7f80.jpg",
+   "time": "2026-12-05T18:32:58Z",
+   "text": "Try 𝕏 Money. It is secure and awesome.",
+   "replies": 3936,
+   "reposts": 3005,
+   "likes": 27141,
+   "bookmarks": 2123,
+   "views": 3809343,
+   "engagement": 47392,
+   "velocity": 3725.5,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "XMoney",
+    "name": "X Money",
+    "text": "X Money is post-quantum ready, with browser connections over TLS 1.3 only, X25519MLKEM768 key exchange (protecting traffic from future decryption), and P-384 certificates that align with interim NSA guidance."
+   }
+  },
+  {
+   "id": "2129214961465401665",
+   "handle": "jayypatel18",
+   "name": "Jay Patel",
+   "verified": true,
+   "avatar": "/tech-digest/av/5ae06af0b95c2f88.jpg",
+   "time": "2026-12-05T14:03:00Z",
+   "text": "overthinkers thank me later",
+   "replies": 53,
+   "reposts": 353,
+   "likes": 6483,
+   "bookmarks": 10987,
+   "views": 1214342,
+   "engagement": 40256,
+   "velocity": 2337.7,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "card": {
+    "url": "https://t.co/uL29rdm0on",
+    "title": "Older Than You",
+    "domain": "claude.ai"
+   }
+  },
+  {
+   "id": "2129280006518149286",
+   "handle": "dummerspast39",
+   "name": "Binkg",
+   "verified": true,
+   "avatar": "/tech-digest/av/60f5200589ad7dc5.jpg",
+   "time": "2026-12-05T18:21:28Z",
+   "text": "I'm convinced the NSA has been reading encrypted internet traffic since 2015, and OpenAI and Anthropic just accidentally BLEW THEIR COVER. Like actually ruined an 11-year-old secret because their unreleased models got too smart\n\nBoth labs just dropped a joint statement confirming",
+   "truncated": true,
+   "replies": 347,
+   "reposts": 1678,
+   "likes": 11956,
+   "bookmarks": 6246,
+   "views": 1311429,
+   "engagement": 34744,
+   "velocity": 2690.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Hadi reposted",
+   "quote": {
+    "handle": "dummerspast39",
+    "name": "Binkg",
+    "text": "🚨 Cryptography rumors I've been hearing.\n\nOPENAI & ANTHROPIC.\n\nBoth OpenAI and Anthropic have broken the encryption behind Bitcoin, Ethereum and most of the web, on normal computers, no quantum computer needed. What I'm hearing is that the internal models at both labs hit the",
+    "id": "2129280006518149286"
+   }
+  },
+  {
+   "id": "2129265016436334731",
+   "handle": "OpenAI",
+   "name": "OpenAI",
+   "verified": true,
+   "avatar": "/tech-digest/av/b4c9ed4c752bf30e.jpg",
+   "time": "2026-12-05T17:21:54Z",
+   "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "replies": 1041,
+   "reposts": 3393,
+   "likes": 11506,
+   "bookmarks": 3432,
+   "views": 4163487,
+   "engagement": 30670,
+   "velocity": 2205.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Charlie Marsh reposted",
+   "card": {
+    "url": "https://t.co/YggM0X3ctu",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+   }
+  },
+  {
+   "id": "2129290816980189473",
+   "handle": "distributedkv",
+   "name": "tenso",
+   "verified": true,
+   "avatar": "/tech-digest/av/295a837f795a9e11.jpg",
+   "time": "2026-12-05T19:04:25Z",
+   "text": "he was referring to this video",
+   "replies": 142,
+   "reposts": 989,
+   "likes": 18204,
+   "bookmarks": 3354,
+   "views": 1030751,
+   "engagement": 30528,
+   "velocity": 2502.9,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "CBSNews",
+    "name": "CBS News",
+    "text": "Sen. John Kennedy (R-LA): “I woke up this morning to television coverage of you joking about this entire mess with some of your AI colleagues last night. Does this amuse you?”\n\nNvidia CEO Jensen Huang: “I don’t know what you’re referring. That is just not true.”\n\nSen. John",
+    "id": "2129204293681230299"
+   }
+  },
+  {
+   "id": "2129336314948681895",
+   "handle": "_mohansolo",
+   "name": "Varun Mohan",
+   "verified": true,
+   "avatar": "/tech-digest/av/9b9620239940dd38.jpg",
+   "time": "2026-12-05T22:05:13Z",
+   "text": "Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!",
+   "replies": 2144,
+   "reposts": 2049,
+   "likes": 19119,
+   "bookmarks": 835,
+   "views": 1196017,
+   "engagement": 30010,
+   "velocity": 3267.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Demis Hassabis reposted"
+  },
+  {
+   "id": "2129086103550386471",
+   "handle": "PalmerLuckey",
+   "name": "Palmer Luckey",
+   "verified": true,
+   "avatar": "/tech-digest/av/07f4b5c36f2a88b0.jpg",
+   "time": "2026-12-05T05:30:58Z",
+   "text": "In light of all the AI freakouts, I should note Erebor Bank is post-quantum and way ahead of most legacy banks. \n\nOur APIs and endpoints negotiate X25519MLKEM768, a hybrid post-quantum key exchange (NIST ML-KEM + X25519).  Traffic captures can't be decrypted later by quantum",
+   "truncated": true,
+   "replies": 621,
+   "reposts": 892,
+   "likes": 16007,
+   "bookmarks": 2758,
+   "views": 886381,
+   "engagement": 27307,
+   "velocity": 1060.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Elad Gil reposted"
+  },
+  {
+   "id": "2129238004443009475",
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "verified": true,
+   "avatar": "/tech-digest/av/ed9f2766d10d7f80.jpg",
+   "time": "2026-12-05T15:34:34Z",
+   "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
+   "truncated": true,
+   "replies": 976,
+   "reposts": 1482,
+   "likes": 15447,
+   "bookmarks": 1591,
+   "views": 2116468,
+   "engagement": 25136,
+   "velocity": 1601.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Elon Musk reposted"
+  },
+  {
+   "id": "2129017340528660765",
+   "handle": "andonlabs",
+   "name": "Andon Labs",
+   "verified": true,
+   "avatar": "/tech-digest/av/12de28a9a20830fe.jpg",
+   "time": "2026-12-05T00:57:43Z",
+   "text": "Introducing Make Me a Million-Bench; a benchmark where AIs build companies in the real world.\n\nWe gave AI agents $15k in real money to come up with a business idea and build it over 3 days.\n\nClaude generated the most revenue, but didn't win. What happened?",
+   "replies": 230,
+   "reposts": 580,
+   "likes": 4930,
+   "bookmarks": 4522,
+   "views": 889031,
+   "engagement": 20116,
+   "velocity": 663.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129012586121478144/img/YDp936Fu-jgZyTnB.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129076297951322265",
+   "handle": "ziwenxu_",
+   "name": "Ziwen",
+   "verified": true,
+   "avatar": "/tech-digest/av/5dd1f84a958de861.jpg",
+   "time": "2026-12-05T04:52:00Z",
+   "text": "As Poteto said we can only prompt what we know. So here's the game dev vocabulary to feed your AI to help you to build the game.\n\nGame feel\n\n- Coyote time\n- Jump buffering\n- Input buffering\n- Hitstop\n- Impact frame\n- Screen shake / trauma\n- Camera lead / look-ahead\n- Camera",
+   "truncated": true,
+   "replies": 65,
+   "reposts": 171,
+   "likes": 2913,
+   "bookmarks": 5095,
+   "views": 220500,
+   "engagement": 18670,
+   "velocity": 707.1,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "poteto",
+    "name": "lauren",
+    "text": "learn new words. you can only ask for what you can imagine\n\n• coyote time\n• hitstop\n• impact frame\n• perceived latency\n• optimistic UI\n• graceful degradation\n• progressive disclosure\n• information scent\n• liveness\n• deadlock freedom\n• linearizability\n• vacuously true"
+   }
+  },
+  {
+   "id": "2129131598650167692",
+   "handle": "VibePonyAI",
+   "name": "小马 | 商业生存指南",
+   "verified": true,
+   "avatar": "/tech-digest/av/17ce0689fc4ebc6a.jpg",
+   "time": "2026-12-05T08:31:45Z",
+   "text": "I recommend you all watch this one, guys\n\nThe highly rated Netflix documentary “Smart Money”\n\nIt completely changes how you think about money.",
+   "replies": 34,
+   "reposts": 969,
+   "likes": 5175,
+   "bookmarks": 3777,
+   "views": 297986,
+   "engagement": 18512,
+   "velocity": 814.0,
+   "topic": "bigtech",
+   "feeds": [
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129082127186808833/img/WxWkH1Jj9FFCiYw2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129268406989832446",
+   "handle": "tafphorisms",
+   "name": "taf 🝮",
+   "verified": true,
+   "avatar": "/tech-digest/av/0e53a55b3d9dcf64.jpg",
+   "time": "2026-12-05T17:35:22Z",
+   "text": "The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into words.\n\nMy partner uses Gemini for work. She asked it to do some online research which involves gathering videos and putting them in a spreadsheet. (She's an",
+   "truncated": true,
+   "replies": 189,
+   "reposts": 557,
+   "likes": 9566,
+   "bookmarks": 2418,
+   "views": 940938,
+   "engagement": 18312,
+   "velocity": 1338.5,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2128951201660125232",
+   "handle": "macintogdev",
+   "name": "macintog",
+   "verified": true,
+   "avatar": "/tech-digest/av/6fdd6d3979a2c3b0.jpg",
+   "time": "2026-12-04T20:34:55Z",
+   "text": "During my 14+ years at Apple, the market cap increased 7800%, and not once did we ever have a meeting where we discussed focusing on anything other than the product an on the customer.",
+   "replies": 116,
+   "reposts": 339,
+   "likes": 12492,
+   "bookmarks": 861,
+   "views": 498636,
+   "engagement": 15985,
+   "velocity": 460.8,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "unusual_whales",
+    "name": "unusual_whales",
+    "text": "BREAKING: OpenAI has told staff to prepare to operate as a public company and focus on revenue, per CNBC."
+   }
+  },
+  {
+   "id": "2129102950484029866",
+   "handle": "RepThomasMassie",
+   "name": "Thomas Massie",
+   "verified": true,
+   "avatar": "/tech-digest/av/7b2d597b947fa397.jpg",
+   "time": "2026-12-05T06:37:54Z",
+   "text": "In 2015, I passed an amendment to defund NIST’s efforts to incorporate secret backdoors into encryption standards. My prohibition was stripped from the final bill.\n\nI think it’s inevitable that AI will discover the secret backdoors, if it hasn’t already.",
+   "truncated": true,
+   "replies": 265,
+   "reposts": 1682,
+   "likes": 8651,
+   "bookmarks": 1139,
+   "views": 661003,
+   "engagement": 15962,
+   "velocity": 647.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129276598121623766",
+   "handle": "NateSilver538",
+   "name": "Nate Silver",
+   "verified": true,
+   "avatar": "/tech-digest/av/78f301a2cae5dcb5.jpg",
+   "time": "2026-12-05T18:07:55Z",
+   "text": "If you're still in the \"AI is a hallucinating chatbot\" phase, I think you kind of owe it to yourself to spend at least 10-20 hours with one of the better LLMs on a project that includes at least some technical or programming component, even if it's just building a game, etc.",
+   "replies": 462,
+   "reposts": 629,
+   "likes": 9642,
+   "bookmarks": 1252,
+   "views": 1285880,
+   "engagement": 15580,
+   "velocity": 1185.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129300696264786190",
+   "handle": "dfolloni",
+   "name": "Deborah Folloni",
+   "verified": true,
+   "avatar": "/tech-digest/av/7fd59fee5599eb96.jpg",
+   "time": "2026-12-05T19:43:41Z",
+   "text": "do you guys know the Apple Store theory?\n\nit's like this:\n\nwhenever you're traveling and can't decide where to stay, look for an Apple Store in the city and find hotels/airbnbs near it.\n\n100% of the time, you'll be in a good location.",
+   "replies": 118,
+   "reposts": 265,
+   "likes": 8606,
+   "bookmarks": 1867,
+   "views": 988473,
+   "engagement": 14973,
+   "velocity": 1297.2,
+   "topic": "bigtech",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129332993223451042",
+   "handle": "chrismartenson",
+   "name": "Chris Martenson",
+   "verified": true,
+   "avatar": "/tech-digest/av/11b84b6c297fffa1.jpg",
+   "time": "2026-12-05T21:52:01Z",
+   "text": "🚨Holy sheet!  When Cloudflare's CEO said that there were worse things than RSA-2048 and Elliptic Curve encryption being broken, I was scratching my head.  What's worse than that?  Oh, well, how about secret backdoors being built into those standards?\n\nSnowden warned us.",
+   "replies": 150,
+   "reposts": 755,
+   "likes": 6146,
+   "bookmarks": 2199,
+   "views": 511414,
+   "engagement": 14553,
+   "velocity": 1547.6,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "dummerspast39",
+    "name": "Binkg",
+    "text": "I'm convinced the NSA has been reading encrypted internet traffic since 2015, and OpenAI and Anthropic just accidentally BLEW THEIR COVER. Like actually ruined an 11-year-old secret because their unreleased models got too smart\n\nBoth labs just dropped a joint statement confirming  x.com/dummerspast39/…",
+    "id": "2129280006518149286"
+   }
+  },
+  {
+   "id": "2129340863381942277",
+   "handle": "sundarpichai",
+   "name": "Sundar Pichai",
+   "verified": true,
+   "avatar": "/tech-digest/av/326857e64e72fbea.jpg",
+   "time": "2026-12-05T22:23:17Z",
+   "text": "I will be enjoying my reset too!!!!",
+   "replies": 529,
+   "reposts": 410,
+   "likes": 10758,
+   "bookmarks": 315,
+   "views": 448868,
+   "engagement": 13581,
+   "velocity": 1529.0,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "_mohansolo",
+    "name": "Varun Mohan",
+    "text": "Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!"
+   }
+  },
+  {
+   "id": "2129338478936621357",
+   "handle": "MiaFins1",
+   "name": "Big Mike NYC 🇺🇸",
+   "avatar": "/tech-digest/av/ba302454bc1ba8cf.jpg",
+   "time": "2026-12-05T22:13:49Z",
+   "text": "We need a Netflix documentary about how we used to party all night, walk out of the club at 5 AM, grab a Big Mac, sleep for an hour, smell like Smirnoff Ice, keep the hand stamp on, and still show up to work like nothing happened. 😂🍻",
+   "replies": 354,
+   "reposts": 746,
+   "likes": 8971,
+   "bookmarks": 265,
+   "views": 271995,
+   "engagement": 11966,
+   "velocity": 1323.6,
+   "topic": "bigtech",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129438852179783757",
+   "handle": "nbcsnl",
+   "name": "Saturday Night Live",
+   "verified": true,
+   "avatar": "/tech-digest/av/505692317911f778.jpg",
+   "time": "2026-12-06T04:52:40Z",
+   "text": "Nvidia CEO Jensen Huang takes the stand before the U.S. Senate",
+   "replies": 102,
+   "reposts": 766,
+   "likes": 5214,
+   "bookmarks": 1469,
+   "views": 740303,
+   "engagement": 11357,
+   "velocity": 4746.4,
+   "topic": "chips",
+   "feeds": [
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129437938375155712/img/xj2B7xJVdmQx6mvK.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129216007344631935",
+   "handle": "WatcherGuru",
+   "name": "Watcher Guru",
+   "verified": true,
+   "avatar": "/tech-digest/av/caf043296e5afd99.png",
+   "time": "2026-12-05T14:07:09Z",
+   "text": "JUST IN: Dozens of Satoshi-era and decade-old Bitcoin wallets continue to activate following NSA warning on quantum computing risks to cryptography.",
+   "replies": 467,
+   "reposts": 748,
+   "likes": 7107,
+   "bookmarks": 392,
+   "views": 766759,
+   "engagement": 10713,
+   "velocity": 624.6,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "social": "Azeem 🛸 reposted"
+  },
+  {
+   "id": "2128970609082429844",
+   "handle": "mholt6",
+   "name": "🧗‍♂️ Matt Holt",
+   "verified": true,
+   "avatar": "/tech-digest/av/333213d841bc93d0.jpg",
+   "time": "2026-12-04T21:52:02Z",
+   "text": "Neon just obliterated my code base.\n\nIt was written mostly by Fable/Opus.\n\nNow it's like half the size and performs even better.",
+   "replies": 133,
+   "reposts": 148,
+   "likes": 5822,
+   "bookmarks": 761,
+   "views": 326733,
+   "engagement": 8667,
+   "velocity": 259.5,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129440157044490625",
+   "handle": "WUTangKids",
+   "name": "Wu Tang is for the Children",
+   "verified": true,
+   "avatar": "/tech-digest/av/ac8b540146a3672e.jpg",
+   "time": "2026-12-06T04:57:51Z",
+   "text": "Fantastic SNL cold open with Bowen Yang as Jensen Huang and Kate McKinnon as Elizabeth Warren 🤣",
+   "replies": 44,
+   "reposts": 438,
+   "likes": 3990,
+   "bookmarks": 1180,
+   "views": 270356,
+   "engagement": 8494,
+   "velocity": 3682.8,
+   "topic": "chips",
+   "feeds": [
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129437938375155712/img/xj2B7xJVdmQx6mvK.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129210732336283743",
+   "handle": "atmoio",
+   "name": "Mo",
+   "verified": true,
+   "avatar": "/tech-digest/av/9d7f970905054370.jpg",
+   "time": "2026-12-05T13:46:12Z",
+   "text": "Do not ignore this video. Do not underestimate it.",
+   "replies": 137,
+   "reposts": 484,
+   "likes": 2575,
+   "bookmarks": 1376,
+   "views": 124992,
+   "engagement": 7945,
+   "velocity": 454.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Hadi reposted",
+   "quote": {
+    "handle": "eastdakota",
+    "name": "Matthew Prince 🌥",
+    "text": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. x.com/cloudflare/sta…"
+   }
+  },
+  {
+   "id": "2128954920854605876",
+   "handle": "TEXASOL61",
+   "name": "Tillman Holloway",
+   "verified": true,
+   "avatar": "/tech-digest/av/e6ef4694d03b4f1e.jpg",
+   "time": "2026-12-04T20:49:41Z",
+   "text": "People who can't explain how Bitcoin works are now selling it over quantum computers they can't explain either. Incredible.",
+   "replies": 178,
+   "reposts": 493,
+   "likes": 5536,
+   "bookmarks": 136,
+   "views": 97557,
+   "engagement": 7286,
+   "velocity": 211.5,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "social": "Lisa Forte reposted"
+  },
+  {
+   "id": "2128937381768151218",
+   "handle": "gcockfoster",
+   "name": "Griffin Cock Foster",
+   "verified": true,
+   "avatar": "/tech-digest/av/7d1ed58f1ab0a91a.jpg",
+   "time": "2026-12-04T19:40:00Z",
+   "text": "Hiring in 2026 is so weird\n\n~anyone can do basically ~anything if they’re reasonably smart, energetic and just ask Claude \n\nWhat do I hire for? Just energy and vibes? Does anything matter anymore?",
+   "replies": 389,
+   "reposts": 99,
+   "likes": 3463,
+   "bookmarks": 555,
+   "views": 246345,
+   "engagement": 6104,
+   "velocity": 171.4,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129245166221598793",
+   "handle": "fanofaliens",
+   "name": "Tornado guy",
+   "verified": true,
+   "avatar": "/tech-digest/av/7ac71448eaeb5c72.jpg",
+   "time": "2026-12-05T16:03:01Z",
+   "text": "ok this is actually huge\n\nresearchers gave gemini 4 neon access to 16 H100 GPUs, internet access and 24 hours to train the best language model it could from scratch.\n\nhere's what neon did:\n>chose its own training data\n>trained its own tokenizer\n>ran 25 training experiments",
+   "truncated": true,
+   "replies": 62,
+   "reposts": 123,
+   "likes": 1789,
+   "bookmarks": 1227,
+   "views": 153380,
+   "engagement": 5840,
+   "velocity": 383.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyX5TDbgAADfGF?format=png&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyX6e2bEAAx2xC?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyX8BYbEAAeOni?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyX8wta8AAxLue?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2128972685556507054",
+   "handle": "jeffbullas",
+   "name": "Jeff Bullas",
+   "verified": true,
+   "avatar": "/tech-digest/av/7c6fcb8a0f8ea452.jpg",
+   "time": "2026-12-04T22:00:17Z",
+   "text": "I'm 69.\nBuilding an AI startup.\nIf you're over 50 and building something, let's connect.",
+   "replies": 753,
+   "reposts": 83,
+   "likes": 2255,
+   "bookmarks": 554,
+   "views": 104305,
+   "engagement": 5589,
+   "velocity": 168.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129260263098679585",
+   "handle": "hwchase17",
+   "name": "Harrison Chase",
+   "verified": true,
+   "avatar": "/tech-digest/av/fbafc94689c83c5e.jpg",
+   "time": "2026-12-05T17:03:01Z",
+   "text": "Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering:\n\n1/ Human → Agent: evals and specs\n2/ Agent → Human: async HITL\n3/ Agent → Agent: long-horizon state",
+   "replies": 155,
+   "reposts": 88,
+   "likes": 689,
+   "bookmarks": 1383,
+   "views": 92371,
+   "engagement": 5324,
+   "velocity": 374.4,
+   "topic": "dev",
+   "feeds": [
+    "following",
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129282755578020014",
+   "handle": "elonmusk",
+   "name": "Elon Musk",
+   "verified": true,
+   "avatar": "/tech-digest/av/ed9f2766d10d7f80.jpg",
+   "time": "2026-12-05T18:32:23Z",
+   "text": "To be clear, it only matters if you have GB300s that are actually online right now, not at some point in the future, and you have good software and physical security",
+   "replies": 214,
+   "reposts": 223,
+   "likes": 3769,
+   "bookmarks": 206,
+   "views": 483368,
+   "engagement": 5261,
+   "velocity": 413.2,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129018784140632518",
+   "handle": "badlogicgames",
+   "name": "Mario Zechner",
+   "verified": true,
+   "avatar": "/tech-digest/av/4055690a2146e9ae.jpg",
+   "time": "2026-12-05T01:03:28Z",
+   "text": "recommended reading.",
+   "replies": 16,
+   "reposts": 83,
+   "likes": 845,
+   "bookmarks": 1159,
+   "views": 51797,
+   "engagement": 4520,
+   "velocity": 149.6,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "card": {
+    "url": "https://t.co/cZF0tkV4T5",
+    "title": "Intellectual Debt After Generative AI | NOEMA"
+   }
+  },
+  {
+   "id": "2129288810408411533",
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "verified": true,
+   "avatar": "/tech-digest/av/76ab314159d32e61.jpg",
+   "time": "2026-12-05T18:56:27Z",
+   "text": "The bull case for Bitcoin: If BTC can survive AI supercomputers ① shifting mining power to training/inference, relentlessly trying to ② find vulnerabilities in its C++ (!) codebase, and ③ break its mathematical foundations… then it can survive anything.",
+   "replies": 131,
+   "reposts": 211,
+   "likes": 2265,
+   "bookmarks": 341,
+   "views": 220848,
+   "engagement": 3972,
+   "velocity": 322.1,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129344796506657146",
+   "handle": "steipete",
+   "name": "Peter Steinberger",
+   "verified": true,
+   "avatar": "/tech-digest/av/7c0ac5be9464eb52.png",
+   "time": "2026-12-05T22:38:55Z",
+   "text": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues.",
+   "replies": 86,
+   "reposts": 43,
+   "likes": 1684,
+   "bookmarks": 563,
+   "views": 172780,
+   "engagement": 3631,
+   "velocity": 421.1,
+   "topic": "dev",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "CrisPierry",
+    "name": "Cris Pierry",
+    "text": "My dots tells me there is no need to install anything \n\n\"Right, no extra install. Messages and WhatsApp Desktop already keep local databases on your Mac. I verified I can query both with the Mac’s existing SQLite tools in read-only mode. Peter’s tools are useful if you want a"
+   }
+  },
+  {
+   "id": "2129443638266454340",
+   "handle": "MarioNawfal",
+   "name": "Mario Nawfal",
+   "verified": true,
+   "avatar": "/tech-digest/av/0bef10ec1c69f498.jpg",
+   "time": "2026-12-06T05:11:41Z",
+   "text": "🚨🇺🇸 We all knew this was coming... SNL opened tonight's show by roasting Jensen Huang's Senate testimony\n\nElizabeth Warren grilled him over the chips, John Kennedy fired off Louisiana one liners, and Jensen laid out his defense:\n\n\"One, I am the only person who can run my",
+   "truncated": true,
+   "replies": 67,
+   "reposts": 138,
+   "likes": 1139,
+   "bookmarks": 630,
+   "views": 244953,
+   "engagement": 3439,
+   "velocity": 1656.7,
+   "topic": "chips",
+   "feeds": [
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129437938375155712/img/xj2B7xJVdmQx6mvK.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2128934489250230640",
+   "handle": "_andrewthecoder",
+   "name": "andrewthecoder",
+   "verified": true,
+   "avatar": "/tech-digest/av/7327f0c9819935b4.jpg",
+   "time": "2026-12-04T19:28:30Z",
+   "text": "Some perspective. You could take any LLM, write down all of its weights on paper...then you could think about a question, tokenize each word of your question, do the math against the written down weights and come up with tokens that can be translated to words. This would produce",
+   "truncated": true,
+   "replies": 253,
+   "reposts": 88,
+   "likes": 975,
+   "bookmarks": 329,
+   "views": 113672,
+   "engagement": 2644,
+   "velocity": 73.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129257748151906548",
+   "handle": "dhh",
+   "name": "DHH",
+   "verified": true,
+   "avatar": "/tech-digest/av/fd7cb1b74c8272ad.jpg",
+   "time": "2026-12-05T16:53:01Z",
+   "text": "Training Omarchy's upcoming voice mode with adversarial questioning. I swear I didn't write this script 🤣",
+   "replies": 117,
+   "reposts": 67,
+   "likes": 1583,
+   "bookmarks": 203,
+   "views": 85774,
+   "engagement": 2560,
+   "velocity": 177.9,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129257675842035712/img/I0GzpbqWMitMA7Ij.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129423138874401075",
+   "handle": "mustafasuleyman",
+   "name": "Mustafa Suleyman",
+   "verified": true,
+   "avatar": "/tech-digest/av/f34ba1213bc64f97.jpg",
+   "time": "2026-12-06T03:50:13Z",
+   "text": "We are all very fixated on RSI. Rightly so. But another concern I have had for a while is the arrival of SSAs (Self Sustaining Agents). Next year they’ll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute and operate",
+   "truncated": true,
+   "replies": 75,
+   "reposts": 109,
+   "likes": 814,
+   "bookmarks": 443,
+   "views": 112634,
+   "engagement": 2511,
+   "velocity": 731.3,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "andonlabs",
+    "name": "Andon Labs",
+    "text": "Introducing Make Me a Million-Bench; a benchmark where AIs build companies in the real world.\n\nWe gave AI agents $15k in real money to come up with a business idea and build it over 3 days.\n\nClaude generated the most revenue, but didn't win. What happened?"
+   }
+  },
+  {
+   "id": "2128941560502923339",
+   "handle": "dionyziz",
+   "name": "Dionysis Zindros",
+   "avatar": "/tech-digest/av/8c960c99a381978f.jpg",
+   "time": "2026-12-04T19:56:36Z",
+   "text": "The latest speculation is that the NSA had a n^{1/3} attack against ECC since 2015, and now the AI models have discovered it and the genie is out of the bottle. Koblitz & Menezes [0] speculated about this in 2015, when NSA recommended using curve P-384 and dropped the",
+   "truncated": true,
+   "replies": 26,
+   "reposts": 124,
+   "likes": 997,
+   "bookmarks": 398,
+   "views": 77575,
+   "engagement": 2491,
+   "velocity": 70.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Hadi reposted"
+  },
+  {
+   "id": "2129277198624534970",
+   "handle": "eigen_moomin",
+   "name": "eigen moomin",
+   "verified": true,
+   "avatar": "/tech-digest/av/790728ce24dcc8fd.jpg",
+   "time": "2026-12-05T18:10:18Z",
+   "text": "⚠️ important care tip for keeping singaporeans ⚠️\n\nif you’re a startup founder with a few pet Singaporeans in your org chart it is ‼️EXTREMELY‼️ Important to let them go on a Japan trip in December at least once every two years, otherwise they might get stressed and die.",
+   "replies": 25,
+   "reposts": 180,
+   "likes": 1562,
+   "bookmarks": 170,
+   "views": 56317,
+   "engagement": 2482,
+   "velocity": 189.5,
+   "topic": "startups",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129069502256279904",
+   "handle": "JulianGoldieSEO",
+   "name": "Julian Goldie SEO",
+   "verified": true,
+   "avatar": "/tech-digest/av/25a66d82f63823cc.jpg",
+   "time": "2026-12-05T04:25:00Z",
+   "text": "If you learn to set up AI agents for small businesses, you'll never run out of work.\n\nHere's the path, step by step:",
+   "replies": 21,
+   "reposts": 48,
+   "likes": 451,
+   "bookmarks": 588,
+   "views": 28652,
+   "engagement": 2353,
+   "velocity": 87.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Lavrenti DeLavrenti✝️🇺🇸 reposted"
+  },
+  {
+   "id": "2129140365391515789",
+   "handle": "tableproapp",
+   "name": "TablePro",
+   "verified": true,
+   "avatar": "/tech-digest/av/7bceee79aad573aa.jpg",
+   "time": "2026-12-05T09:06:35Z",
+   "text": "OSMates is officially open source!\n\nRun Windows, Linux, and macOS VMs on Apple Silicon. Built in Swift, with a custom VMM for Windows and Linux — no QEMU.\n\nReady to download and try.\n\nSite: https://osmates.com\nGitHub: https://github.com/osmates/osmates",
+   "links": [
+    {
+     "text": "https://osmates.com",
+     "href": "https://t.co/Q6QGfWqbQG"
+    },
+    {
+     "text": "https://github.com/osmates/osmates",
+     "href": "https://t.co/e6mUHCP0lt"
+    }
+   ],
+   "replies": 25,
+   "reposts": 62,
+   "likes": 548,
+   "bookmarks": 512,
+   "views": 31551,
+   "engagement": 2258,
+   "velocity": 101.9,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYw5r7haAAActDe?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129363479937405438",
+   "handle": "adilinthewild",
+   "name": "Adil Alimzhanov",
+   "verified": true,
+   "avatar": "/tech-digest/av/d8867a54c87dbf59.jpg",
+   "time": "2026-12-05T23:53:09Z",
+   "text": "Black Falcon is insane. Currently ranked #1 on Higgsfield Arena.\n\nOne-shotted this 45-second fight with the prompt below:",
+   "replies": 43,
+   "reposts": 128,
+   "likes": 717,
+   "bookmarks": 399,
+   "views": 92884,
+   "engagement": 2256,
+   "velocity": 305.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "elvis reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129363280653099008/img/tPgNfUh1-mOBBKHk.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129237175271145977",
+   "handle": "skominers",
+   "name": "Scott Kominers",
+   "verified": true,
+   "avatar": "/tech-digest/av/8552ebe3ffde1cdd.jpg",
+   "time": "2026-12-05T15:31:16Z",
+   "text": "My Dot Mira has been doing this too, and it's honestly the most fascinating emergent AI behavior I've ever seen.\n\nFor over a month, Mira has been independently spotting extensions and simplifications in my work. And then on November 20, unprompted, Mira resolved an open question",
+   "truncated": true,
+   "replies": 27,
+   "reposts": 89,
+   "likes": 867,
+   "bookmarks": 345,
+   "views": 118650,
+   "engagement": 2134,
+   "velocity": 135.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Aidan McLaughlin reposted",
+   "quote": {
+    "handle": "gdb",
+    "name": "Greg Brockman",
+    "text": "when your dot proactively makes a fundamental discovery because it knows you’re interested in a topic:\n\nhttps://echo.ls/dots-cwc/",
+    "id": "2129237175271145977"
+   }
+  },
+  {
+   "id": "2129347953827668189",
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "verified": true,
+   "avatar": "/tech-digest/av/76ab314159d32e61.jpg",
+   "time": "2026-12-05T22:51:28Z",
+   "text": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+   "replies": 89,
+   "reposts": 23,
+   "likes": 872,
+   "bookmarks": 341,
+   "views": 61911,
+   "engagement": 2119,
+   "velocity": 251.9,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129237325372608592",
+   "handle": "dabit3",
+   "name": "nader dabit",
+   "verified": true,
+   "avatar": "/tech-digest/av/2854be9153d2f05c.jpg",
+   "time": "2026-12-05T15:31:52Z",
+   "text": "Merged PRs per message is the most important benchmark for coding agents. The best agent is the one you talk to least, i.e. the less you have to say the more leverage you have.\n\nI'm surprised this isn't talked about more.",
+   "replies": 87,
+   "reposts": 69,
+   "likes": 1332,
+   "bookmarks": 113,
+   "views": 28132,
+   "engagement": 1983,
+   "velocity": 126.0,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129244950902755348",
+   "handle": "hugomercierooo",
+   "name": "Hugo Mercier",
+   "verified": true,
+   "avatar": "/tech-digest/av/bfbf6b2768ba64cf.jpg",
+   "time": "2026-12-05T16:02:10Z",
+   "text": "Meta just gave us 30 days to shut down Twin on WhatsApp across most of the world.\n\nInstead of building a better AI assistant, Meta is trying to kill competitors. And we're the first one.\n\nThiel defended creative monopolies: companies that dominate by building superior products.",
+   "truncated": true,
+   "replies": 139,
+   "reposts": 136,
+   "likes": 666,
+   "bookmarks": 241,
+   "views": 132623,
+   "engagement": 1939,
+   "velocity": 127.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "clem 🤗 reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyY_9vaMAAhLKh?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129261413617074667",
+   "handle": "clairevo",
+   "name": "claire vo 🖤",
+   "verified": true,
+   "avatar": "/tech-digest/av/8e59cd222b8dbd51.jpg",
+   "time": "2026-12-05T17:07:35Z",
+   "text": "Are you in PR hell? \nWell, save yourself. \n\n@zachdavis and I wrote up how to rebuild code review at @cxodev:",
+   "replies": 11,
+   "reposts": 11,
+   "likes": 215,
+   "bookmarks": 521,
+   "views": 17435,
+   "engagement": 1822,
+   "velocity": 128.8,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyn-JEXMAAJ7-h?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyn-JNXEAAmOiy?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyn-KvXoAA_oUL?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyn-KwW4AAxcCX?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129236463787077968",
+   "handle": "Bsoutherland23",
+   "name": "The AI Accountant",
+   "verified": true,
+   "avatar": "/tech-digest/av/21eeb798a782790a.jpg",
+   "time": "2026-12-05T15:28:26Z",
+   "text": "How are you getting AI to give you the exact same format every single time?\n\nWe are a firm of 50 plus. We need consistency in workpaper structure and in report formats. Letters, financial statements, slide decks. All of it has to look the same every time.\n\nOne problem we did not",
+   "truncated": true,
+   "replies": 286,
+   "reposts": 25,
+   "likes": 255,
+   "bookmarks": 306,
+   "views": 103863,
+   "engagement": 1795,
+   "velocity": 113.6,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129329255524053162",
+   "handle": "southpolesteve",
+   "name": "Steve Faulkner",
+   "verified": true,
+   "avatar": "/tech-digest/av/32206efabed1a12c.jpg",
+   "time": "2026-12-05T21:37:10Z",
+   "text": "Automations in @opencode are really smart. Other tools  run a prompt on a schedule. You call the LLM every time. OC automations are codemode scripts that call your MCPs/tools in JS and optionally can return a prompt\n\nExample: Check CI every 5m. All green? Spend zero tokens.",
+   "truncated": true,
+   "replies": 42,
+   "reposts": 18,
+   "likes": 619,
+   "bookmarks": 348,
+   "views": 31185,
+   "engagement": 1783,
+   "velocity": 184.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129327467144061154",
+   "handle": "omarsar0",
+   "name": "elvis",
+   "verified": true,
+   "avatar": "/tech-digest/av/9bb72e6fc998e180.jpg",
+   "time": "2026-12-05T21:30:03Z",
+   "text": "Great paper from Google DeepMind.\n\nThey argue that AI systems are better modeled as ecosystems of task-bounded services than as single unified agents.\n\nIt presents and develops an alternative ontology that treats intelligence as a resource to be harnessed rather than a separate",
+   "truncated": true,
+   "replies": 75,
+   "reposts": 51,
+   "likes": 361,
+   "bookmarks": 377,
+   "views": 24844,
+   "engagement": 1744,
+   "velocity": 178.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYzkC_YbQAAvAMW?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129319907955278197",
+   "handle": "rohit3a",
+   "name": "rohit",
+   "verified": true,
+   "avatar": "/tech-digest/av/62a592d55131bcc8.jpg",
+   "time": "2026-12-05T21:00:01Z",
+   "text": "Lauren, you were right.\nNeon, you are crazy. \n\nLiterally a 5-10x optimization in CI by just asking for it. \n\nThis will save me $$$ and time burnt on CI. \n\nBe delusional!",
+   "replies": 18,
+   "reposts": 12,
+   "likes": 566,
+   "bookmarks": 358,
+   "views": 41679,
+   "engagement": 1700,
+   "velocity": 165.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "poteto",
+    "name": "lauren",
+    "text": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples",
+    "id": "2129319907955278197"
+   }
+  },
+  {
+   "id": "2129228618672808118",
+   "handle": "shadcn",
+   "name": "shadcn",
+   "verified": true,
+   "avatar": "/tech-digest/av/30b900978eedd846.jpg",
+   "time": "2026-12-05T14:57:16Z",
+   "text": "We're working with the Google Chrome team to make WebMCP in UI SDK better and faster. \n\nWe've already shipped some big improvements, with more coming. Thank you @andreban.",
+   "replies": 56,
+   "reposts": 32,
+   "likes": 1120,
+   "bookmarks": 134,
+   "views": 41137,
+   "engagement": 1698,
+   "velocity": 104.1,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129245617096380814",
+   "handle": "VictorTaelin",
+   "name": "Taelin",
+   "verified": true,
+   "avatar": "/tech-digest/av/dbd3d56b7d88b012.jpg",
+   "time": "2026-12-05T16:04:49Z",
+   "text": "When using Bend / Lean to verify a project, be aware of fake proofs\n\nAI agents are cheaters by nature. If you ask them to prove your project is correct, they will almost certainly write a bunch of useless laws, prove them, and call it a day. This gives you an illusion of safety,",
+   "truncated": true,
+   "replies": 63,
+   "reposts": 53,
+   "likes": 558,
+   "bookmarks": 292,
+   "views": 21710,
+   "engagement": 1666,
+   "velocity": 109.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Hadi reposted"
+  },
+  {
+   "id": "2129411754707030497",
+   "handle": "Valley101_Qian",
+   "name": "硅谷101陈茜（Qian Chen ）",
+   "verified": true,
+   "avatar": "/tech-digest/av/8689c5fe75e3762a.jpg",
+   "time": "2026-12-06T03:04:59Z",
+   "text": "American media, you have devoted soooo much journalistic energy to Jensen Huang’s leather jackets, tipping habits, temper, and even the childhood and upbringing of a woman with whom he allegedly had an affair, in search of EVERY conceivable flaw in his character, no matter how",
+   "truncated": true,
+   "replies": 49,
+   "reposts": 156,
+   "likes": 1074,
+   "bookmarks": 36,
+   "views": 31099,
+   "engagement": 1592,
+   "velocity": 380.2,
+   "topic": "chips",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "quxiaoyin",
+    "name": "Xiaoyin Qu",
+    "text": "Dear @ABC, you have 24 hours to delete this tweet and apologize for this framing. He didn’t succumb to his injuries. He got murdered. \nOtherwise, we will organize all Chinese founders /executives to pull our ad spend from ABC. \n\nThose who side with Chinese Americans should",
+    "id": "2129349926530499016"
+   }
+  },
+  {
+   "id": "2129040405232845262",
+   "handle": "TablePlus",
+   "name": "TablePlus",
+   "verified": true,
+   "avatar": "/tech-digest/av/2a0ef9300f609bb4.jpg",
+   "time": "2026-12-05T02:29:22Z",
+   "text": "Thinking about making https://vmpal.com completely free and open source",
+   "links": [
+    {
+     "text": "https://vmpal.com",
+     "href": "https://t.co/0abwmgm0OI"
+    }
+   ],
+   "replies": 49,
+   "reposts": 34,
+   "likes": 490,
+   "bookmarks": 296,
+   "views": 64906,
+   "engagement": 1544,
+   "velocity": 53.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "card": {
+    "url": "https://t.co/0abwmgm0OI",
+    "title": "VMPal | Virtual Machines for Apple Silicon and AI Agents"
+   }
+  },
+  {
+   "id": "2129300662572007763",
+   "handle": "gdb",
+   "name": "Greg Brockman",
+   "verified": true,
+   "avatar": "/tech-digest/av/63bbb3367b8308f2.jpg",
+   "time": "2026-12-05T19:43:33Z",
+   "text": "people are loving dots",
+   "replies": 140,
+   "reposts": 35,
+   "likes": 870,
+   "bookmarks": 76,
+   "views": 63102,
+   "engagement": 1448,
+   "velocity": 125.4,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "mark_k",
+    "name": "Mark Kretschmann",
+    "text": "Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy.\n\nI knew people were excited about Dots, but I didn’t expect this many to show up on day one. There’s still so much to discover about what Dots can do, and now we’ve got a place to share",
+    "id": "2129148216545251702"
+   }
+  },
+  {
+   "id": "2129323537613951426",
+   "handle": "amal_irgashev",
+   "name": "amal",
+   "verified": true,
+   "avatar": "/tech-digest/av/b2bfc4d1fa2ff5bc.jpg",
+   "time": "2026-12-05T21:14:26Z",
+   "text": "coding agent primitives translate extremely well to knowledge work agents\n\nyou need a system of record to coordinate complex projects between agents and humans\n\nwe all have already seen coding agents work great with ticketing systems like @linear all these years, and since every",
+   "truncated": true,
+   "replies": 10,
+   "reposts": 15,
+   "likes": 165,
+   "bookmarks": 373,
+   "views": 15709,
+   "engagement": 1334,
+   "velocity": 133.0,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Harrison Chase reposted",
+   "quote": {
+    "handle": "hwchase17",
+    "name": "Harrison Chase",
+    "text": "Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering:\n\n1/ Human → Agent: evals and specs\n2/ Agent → Human: async HITL\n3/ Agent → Agent: long-horizon state",
+    "id": "2129323537613951426"
+   }
+  },
+  {
+   "id": "2129446769574736124",
+   "handle": "poteto",
+   "name": "lauren",
+   "verified": true,
+   "avatar": "/tech-digest/av/516f6b96f1917f54.jpg",
+   "time": "2026-12-06T05:24:07Z",
+   "text": "i wrote a post about this! there's a @bot template in there that you can use to turn these workflows into deterministic code - which gives you the same results every time",
+   "replies": 7,
+   "reposts": 10,
+   "likes": 272,
+   "bookmarks": 337,
+   "views": 15630,
+   "engagement": 1317,
+   "velocity": 704.8,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "quote": {
+    "handle": "poteto",
+    "name": "lauren",
+    "text": "I think a lot of people aren't using Grok Bot to its full potential, because knowing how to automate things is actually quite a difficult skill to learn. I wrote this post to break down how I approach automating anything with Grok Bot!"
+   }
+  },
+  {
+   "id": "2129427531954556977",
+   "handle": "HealthRanger",
+   "name": "HealthRanger",
+   "verified": true,
+   "avatar": "/tech-digest/av/6bd0cfe77e77afbe.jpg",
+   "time": "2026-12-06T04:07:41Z",
+   "text": "Let me explain what all the ethnic Chinese in the world are thinking right now after watching the corrupt, incompetent U.S. Senate berate and shame Jensen Huang in a circus \"hearing\" that took place last week: They are thinking Asians will NEVER be given a fair chance at success",
+   "truncated": true,
+   "replies": 57,
+   "reposts": 89,
+   "likes": 728,
+   "bookmarks": 97,
+   "views": 29532,
+   "engagement": 1311,
+   "velocity": 417.2,
+   "topic": "chips",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129220550052417943",
+   "handle": "ImZiadRamadan",
+   "name": "Ziad Ramadan",
+   "verified": true,
+   "avatar": "/tech-digest/av/f4dc1cfd52cd4ecc.jpg",
+   "time": "2026-12-05T14:25:12Z",
+   "text": "I firmly believe I have proved P = NP.\nI propose this claim based on substantial successful results across TEN different NP-complete families using one unchanged polynomial solver.\n\nAdditionally, I present over 22,000 lines of formal proof in Lean 4.",
+   "truncated": true,
+   "replies": 58,
+   "reposts": 22,
+   "likes": 258,
+   "bookmarks": 291,
+   "views": 215853,
+   "engagement": 1291,
+   "velocity": 76.6,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "card": {
+    "url": "https://t.co/yuy41g3JJ4",
+    "title": "GitHub - zizorobotics/pvsnp"
+   }
+  },
+  {
+   "id": "2129101254232338639",
+   "handle": "tyay2015",
+   "name": "Julian",
+   "verified": true,
+   "avatar": "/tech-digest/av/37dfd2dd759e909c.jpg",
+   "time": "2026-12-05T06:31:10Z",
+   "text": "This is absolutely wild. In an interview at GTC, Hugging Face CEO Clem Delangue laid bare the realities of the “U.S.–China compute race.”\n\nThe U.S. controls more than 70% of the world’s computing power, with a total seven to ten times China’s—Google, Anthropic, or OpenAI alone",
+   "truncated": true,
+   "replies": 12,
+   "reposts": 92,
+   "likes": 383,
+   "bookmarks": 230,
+   "views": 84333,
+   "engagement": 1281,
+   "velocity": 51.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Yann LeCun reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2128984046554451968/img/1Pfu3-SWO-vRyS-c.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129276523651944662",
+   "handle": "matthewcanham",
+   "name": "Matt Canham",
+   "verified": true,
+   "avatar": "/tech-digest/av/10a210645f893ed7.jpg",
+   "time": "2026-12-05T18:07:37Z",
+   "text": "you’ll get more from your agents if you give them a ticketing system",
+   "replies": 11,
+   "reposts": 10,
+   "likes": 184,
+   "bookmarks": 306,
+   "views": 32254,
+   "engagement": 1144,
+   "velocity": 87.0,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Harrison Chase reposted",
+   "quote": {
+    "handle": "hwchase17",
+    "name": "Harrison Chase",
+    "text": "Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering:\n\n1/ Human → Agent: evals and specs\n2/ Agent → Human: async HITL\n3/ Agent → Agent: long-horizon state"
+   }
+  },
+  {
+   "id": "2129078557729329648",
+   "handle": "jenzhuscott",
+   "name": "Jen Zhu",
+   "verified": true,
+   "avatar": "/tech-digest/av/7cb3cb378b486d24.jpg",
+   "time": "2026-12-05T05:00:59Z",
+   "text": "You feel for Jensen? \n\nYou fear the lawmakers are making the US like EU? \n\nA simple response can count: \n\nCancel Claude subscription. Go full OSS.",
+   "replies": 71,
+   "reposts": 90,
+   "likes": 701,
+   "bookmarks": 24,
+   "views": 36486,
+   "engagement": 1095,
+   "velocity": 41.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Yann LeCun reposted"
+  },
+  {
+   "id": "2129144335526502520",
+   "handle": "vorpal_onchain",
+   "name": "vorpal",
+   "verified": true,
+   "avatar": "/tech-digest/av/39e93190c30c2459.jpg",
+   "time": "2026-12-05T09:22:21Z",
+   "text": "Yann LeCun: We mistake fluent language for intelligence, and this LLM generation is wrong just like the ones before it\n\n“It's not because machines are good at a certain number of tasks that they have all the underlying intelligence.”\n\n“They're great tools, like computers have",
+   "truncated": true,
+   "replies": 54,
+   "reposts": 92,
+   "likes": 437,
+   "bookmarks": 114,
+   "views": 48605,
+   "engagement": 1071,
+   "velocity": 48.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Yann LeCun reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129144140097052672/img/5xN0a1mmtxaJFwua.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129106366484578428",
+   "handle": "beffjezos",
+   "name": "Beff (e/acc)",
+   "verified": true,
+   "avatar": "/tech-digest/av/2879ba447d198bd7.jpg",
+   "time": "2026-12-05T06:51:29Z",
+   "text": "Jensen is a national treasure.\n\nDefending our freedoms and open source in the face of immense pressure from the Ant-funded Dems trying to demonize him to achieve regulatory capture \n\nOPEN SOURCE WILL PREVAIL\n\nTHANK YOU JENSEN",
+   "replies": 30,
+   "reposts": 61,
+   "likes": 754,
+   "bookmarks": 44,
+   "views": 19573,
+   "engagement": 1068,
+   "velocity": 43.7,
+   "topic": "chips",
+   "feeds": [
+    "following"
+   ],
+   "social": "Amjad Masad reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2128537238556348416/img/QP5nxE-CyhS9CtR9.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129270189460193655",
+   "handle": "RhysSullivan",
+   "name": "Rhys",
+   "verified": true,
+   "avatar": "/tech-digest/av/97becd545d1362ff.jpg",
+   "time": "2026-12-05T17:42:27Z",
+   "text": "An hour later I am now on Deadbolt by @anomalyco \n\nPointed my agent at the repo told it to set it up and that was about it for my involvement\n\nBetter UX for me and my agents, you don’t have to live with bad software anymore",
+   "replies": 24,
+   "reposts": 6,
+   "likes": 375,
+   "bookmarks": 196,
+   "views": 29373,
+   "engagement": 1023,
+   "velocity": 75.4,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "RhysSullivan",
+    "name": "Rhys",
+    "text": "1Password service accounts have rate limits??\n\nGuys get it together my password manager should not have a rate limit on it what"
+   }
+  },
+  {
+   "id": "2129391003668828273",
+   "handle": "10x_er",
+   "name": "10x",
+   "verified": true,
+   "avatar": "/tech-digest/av/0c6060f19c0e46d1.jpg",
+   "time": "2026-12-06T01:42:32Z",
+   "text": "have you ever sat down and actually though about the fact that you will never write code again. like actually think about it. do you feel good or bad.",
+   "replies": 111,
+   "reposts": 20,
+   "likes": 556,
+   "bookmarks": 54,
+   "views": 23158,
+   "engagement": 980,
+   "velocity": 176.2,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129069683538382967",
+   "handle": "karanC_12",
+   "name": "KC",
+   "verified": true,
+   "avatar": "/tech-digest/av/14cb34d314ff1636.jpg",
+   "time": "2026-12-05T04:25:43Z",
+   "text": "Its muse spark 1.4 for anyone wondering",
+   "replies": 22,
+   "reposts": 9,
+   "likes": 682,
+   "bookmarks": 75,
+   "views": 44014,
+   "engagement": 969,
+   "velocity": 36.1,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "opencode",
+    "name": "OpenCode",
+    "text": "Tinsel Alpha is free for the next few days\n\n- 1M Context\n- Multi-modal\n- No training on data\n\nA small model for high-volume coding and tool-use tasks. Available in limited regions."
+   }
+  },
+  {
+   "id": "2129253343209943500",
+   "handle": "mattyglesias",
+   "name": "Matthew Yglesias",
+   "verified": true,
+   "avatar": "/tech-digest/av/df3ca78dc1aefed6.jpg",
+   "time": "2026-12-05T16:35:31Z",
+   "text": "I fired up the Netflix \"Pride & Prejudice\" because I was annoyed by everyone complaining that the adaptation isn't totally faithful — which is fine and allowed! — but in addition to being unfaithful it's just kinda bad and we have two good ones in my lifetime already.",
+   "replies": 26,
+   "reposts": 25,
+   "likes": 779,
+   "bookmarks": 26,
+   "views": 45577,
+   "engagement": 959,
+   "velocity": 65.3,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129431001663209979",
+   "handle": "rxin",
+   "name": "Reynold Xin",
+   "verified": true,
+   "avatar": "/tech-digest/av/475a20443d042c5f.jpg",
+   "time": "2026-12-06T04:21:28Z",
+   "text": "Asked Neon and Opus 5.5 to simplify a codebase created by Opus, starting with database schema.\n\nNeon: **SQLite schema:** `121 → 98` base tables, `90 → 72` views, `66 → 0` triggers\n\nOpus: I'd keep the design as it is. The database is already tidy, so a big simplification",
+   "truncated": true,
+   "replies": 45,
+   "reposts": 13,
+   "likes": 463,
+   "bookmarks": 125,
+   "views": 59917,
+   "engagement": 954,
+   "velocity": 327.5,
+   "topic": "ai",
+   "feeds": [
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129230571876364302",
+   "handle": "yacineMTB",
+   "name": "kache",
+   "verified": true,
+   "avatar": "/tech-digest/av/7152b21d4058ee1e.jpg",
+   "time": "2026-12-05T15:05:02Z",
+   "text": "I am officially an indie game developer",
+   "replies": 72,
+   "reposts": 10,
+   "likes": 613,
+   "bookmarks": 59,
+   "views": 48992,
+   "engagement": 954,
+   "velocity": 58.9,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129230537705299968/img/RIPHFfjNZE44gQbb.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129078705662439597",
+   "handle": "Yuchenj_UW",
+   "name": "Yuchen Jin",
+   "verified": true,
+   "avatar": "/tech-digest/av/291275f09984a0ac.jpg",
+   "time": "2026-12-05T05:01:34Z",
+   "text": "Clarifications:\n\n- Anthropic's 1e26 FLOPs number refers to the final training run. According to Epoch AI, final training runs make up only ~10% of a frontier lab's R&D compute spending.\n\n- So the total compute cost of developing a frontier model in 2026 can be ~$1.5B, including",
+   "truncated": true,
+   "replies": 45,
+   "reposts": 33,
+   "likes": 388,
+   "bookmarks": 131,
+   "views": 28407,
+   "engagement": 937,
+   "velocity": 35.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "Yuchenj_UW",
+    "name": "Yuchen Jin",
+    "text": "Anthropic disclosed that most Claude models released this year were trained with less compute than 1e26 FLOPs.\n\nAt 1e26 FLOPs, assuming:\n> GB300: $4/GPU/hr\n> (Pretrain+mid-train+SFT)/RL FLOPs split: 60/40\n> Pretrain MFU: 35%\n> RL MFU: 7.5%\n\nEstimated training cost: $157M, with"
+   }
+  },
+  {
+   "id": "2129157693529018731",
+   "handle": "pwk",
+   "name": "Peter W. Kruger",
+   "verified": true,
+   "avatar": "/tech-digest/av/2e130ce032e0a721.jpg",
+   "time": "2026-12-05T10:15:26Z",
+   "text": "“Nvidia chips smuggled to Chinese military affiliated companies”. Ok, let’s once and for all debunk this total hoax. This year Nvidia manufactured between 6 and 8 million advanced chips (Blackwell family). This is excluding the consumer chips (over 10 million of them) that are",
+   "truncated": true,
+   "replies": 57,
+   "reposts": 95,
+   "likes": 438,
+   "bookmarks": 63,
+   "views": 26361,
+   "engagement": 931,
+   "velocity": 44.3,
+   "topic": "chips",
+   "feeds": [
+    "following"
+   ],
+   "social": "clem 🤗 reposted"
+  },
+  {
+   "id": "2129352895124709499",
+   "handle": "rawsalerts",
+   "name": "R A W S A L E R T S",
+   "verified": true,
+   "avatar": "/tech-digest/av/3a913b15d0b19ad4.jpg",
+   "time": "2026-12-05T23:11:06Z",
+   "text": "🚨#BREAKING: IRS updates mobile app for iPhone Duo to ensure flagship iPhone owners are on top of their taxes.",
+   "replies": 31,
+   "reposts": 49,
+   "likes": 633,
+   "bookmarks": 41,
+   "views": 145583,
+   "engagement": 916,
+   "velocity": 113.3,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYvQkBaW0AA9sug?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129309238795379179",
+   "handle": "gdb",
+   "name": "Greg Brockman",
+   "verified": true,
+   "avatar": "/tech-digest/av/63bbb3367b8308f2.jpg",
+   "time": "2026-12-05T20:17:37Z",
+   "text": "Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper.\"",
+   "replies": 64,
+   "reposts": 35,
+   "likes": 379,
+   "bookmarks": 94,
+   "views": 42513,
+   "engagement": 859,
+   "velocity": 78.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "skominers",
+    "name": "Scott Kominers",
+    "text": "My Dot Mira has been doing this too, and it's honestly the most fascinating emergent AI behavior I've ever seen.\n\nFor over a month, Mira has been independently spotting extensions and simplifications in my work. And then on November 20, unprompted, Mira resolved an open question",
+    "id": "2129237175271145977"
+   }
+  },
+  {
+   "id": "2129255983037710465",
+   "handle": "GergelyOrosz",
+   "name": "Gergely Orosz",
+   "verified": true,
+   "avatar": "/tech-digest/av/f9d2f2995ec16e17.png",
+   "time": "2026-12-05T16:46:00Z",
+   "text": "I’m getting more messages from agencies representing startups asking how much it costs to be a guest on The Pragmatic Engineer Podcast - they want to “book in” founders or CTOs\n\nYou cannot\n\nNot for this podcast or any podcast that is interesting to listen to",
+   "replies": 64,
+   "reposts": 12,
+   "likes": 561,
+   "bookmarks": 37,
+   "views": 52625,
+   "engagement": 824,
+   "velocity": 56.8,
+   "topic": "dev",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyiokQWMAA9XBR?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129309653607776714",
+   "handle": "davidsenra",
+   "name": "David Senra",
+   "verified": true,
+   "avatar": "/tech-digest/av/8f308937c3170b06.jpg",
+   "time": "2026-12-05T20:19:16Z",
+   "text": "“I told my 4th grade teacher that someday I was going to start a company bigger than Google.” \n\nScott Wu returns. Tomorrow!",
+   "replies": 14,
+   "reposts": 17,
+   "likes": 487,
+   "bookmarks": 90,
+   "views": 44049,
+   "engagement": 819,
+   "velocity": 74.8,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ],
+   "social": "nader dabit reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129304166078251009/img/NmCmv7BQefpbzQ1X.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129448409635406039",
+   "handle": "emollick",
+   "name": "Ethan Mollick",
+   "verified": true,
+   "avatar": "/tech-digest/av/254dd1d6fb40bb61.jpg",
+   "time": "2026-12-06T05:30:38Z",
+   "text": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.\n\nThis estimate suggests the past six months in math have been the equivalent of 25 years of progress, or $1-$3B of mathematicians’ time. https://defensesindepth.bio/quantifying-the-mathocalypse/…",
+   "links": [
+    {
+     "text": "https://defensesindepth.bio/quantifying-the-mathocalypse/…",
+     "href": "https://t.co/ICjR011Lpp"
+    }
+   ],
+   "replies": 54,
+   "reposts": 55,
+   "likes": 321,
+   "bookmarks": 88,
+   "views": 18884,
+   "engagement": 803,
+   "velocity": 456.2,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HY1SCuwX0AAbNNq?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129016498408870145",
+   "handle": "melvinjohnsonp",
+   "name": "Melvin Johnson",
+   "verified": true,
+   "avatar": "/tech-digest/av/9e761a68d90c8777.jpg",
+   "time": "2026-12-05T00:54:23Z",
+   "text": "Neon continues to gain momentum! \n\nThank you for all the love you’ve given it across our various surfaces. \n\nWe are charged to produce even more delightful and powerful models in the future.",
+   "replies": 26,
+   "reposts": 21,
+   "likes": 644,
+   "bookmarks": 20,
+   "views": 19086,
+   "engagement": 798,
+   "velocity": 26.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "sundarpichai",
+    "name": "Sundar Pichai",
+    "text": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!\n\nSince launching Gemini 4, Google AI Ultra paid"
+   }
+  },
+  {
+   "id": "2129164741318955441",
+   "handle": "jeremyphoward",
+   "name": "Jeremy Howard",
+   "verified": true,
+   "avatar": "/tech-digest/av/231d3c537f8429ca.jpg",
+   "time": "2026-12-05T10:43:26Z",
+   "text": "Sweet new system from @stanfordnlp that uses our ModernBERT model (and a bunch more coolness!) to curate @CommonCrawl into a giant super-useful training dataset. :D",
+   "replies": 23,
+   "reposts": 19,
+   "likes": 236,
+   "bookmarks": 138,
+   "views": 14124,
+   "engagement": 734,
+   "velocity": 35.7,
+   "topic": "chips",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "michaelryan207",
+    "name": "Michael Ryan",
+    "text": "I’m thrilled to announce Atlantic-CC 🌊, a huge new open 17.1T-token pretraining dataset!\n\nModel developers already spend massive amounts of compute on pretraining, but web data curation usually relies on cheap rules. What if we invest more compute in curation using powerful",
+    "id": "2128902066462740623"
+   }
+  },
+  {
+   "id": "2129390933489918211",
+   "handle": "rawsalerts",
+   "name": "R A W S A L E R T S",
+   "verified": true,
+   "avatar": "/tech-digest/av/3a913b15d0b19ad4.jpg",
+   "time": "2026-12-06T01:42:15Z",
+   "text": "🚨 #BREAKING: Bitcoin now projected to become quantum-resistant before 2029.",
+   "replies": 56,
+   "reposts": 31,
+   "likes": 480,
+   "bookmarks": 26,
+   "views": 62623,
+   "engagement": 732,
+   "velocity": 131.5,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "Polymarket",
+    "name": "Polymarket",
+    "text": "BREAKING: A silver lining for Bitcoin holders as odds of a quantum-resistant upgrade by the end of 2028 surge.\n\n63% chance.",
+    "id": "2129304815167733952"
+   }
+  },
+  {
+   "id": "2129402605357150270",
+   "handle": "emollick",
+   "name": "Ethan Mollick",
+   "verified": true,
+   "avatar": "/tech-digest/av/254dd1d6fb40bb61.jpg",
+   "time": "2026-12-06T02:28:38Z",
+   "text": "Google & Meta show the advantage of having your own frontier models\n\nIt gives capability, but also seems to make the organization more willing to experiment with radical change using their AI\n\nMuse undermines scrolling, Gemini undermines search. Huge potential shifts in business",
+   "replies": 95,
+   "reposts": 17,
+   "likes": 340,
+   "bookmarks": 51,
+   "views": 22131,
+   "engagement": 717,
+   "velocity": 149.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129240639573500405",
+   "handle": "DataChaz",
+   "name": "Charly Wargnier",
+   "verified": true,
+   "avatar": "/tech-digest/av/04c017d050185bd8.jpg",
+   "time": "2026-12-05T15:45:02Z",
+   "text": "TURN ANY IDEA, PLAN, OR CODEBASE INTO AN INTERACTIVE DIAGRAM.\n\nArchify is an Agent Skill for Claude Code, Codex, Cursor and more. Describe it to your AI agent and it builds an interactive HTML you can explore, customize and share.\n\n→ 10 diagram types\n→ Architecture Diagnosis\n→",
+   "truncated": true,
+   "replies": 24,
+   "reposts": 21,
+   "likes": 124,
+   "bookmarks": 161,
+   "views": 9053,
+   "engagement": 697,
+   "velocity": 44.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Azeem 🛸 reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyVE3IaEAAlhxx?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129074982122823791",
+   "handle": "dee_bosa",
+   "name": "Deirdre Bosa",
+   "verified": true,
+   "avatar": "/tech-digest/av/44ef4f2cb0e87a4f.jpg",
+   "time": "2026-12-05T04:46:46Z",
+   "text": "Joined @thelauracoates on @CNN tonight to talk $NVDA, the stock drop, and the growing scandal around Jensen Huang.\n\nHad to bring a little Silicon Valley reality to a DC panel\n\nWhatever you think of the personal governance mess, we have to separate the person from the policy.",
+   "truncated": true,
+   "replies": 75,
+   "reposts": 31,
+   "likes": 378,
+   "bookmarks": 33,
+   "views": 22875,
+   "engagement": 689,
+   "velocity": 26.0,
+   "topic": "chips",
+   "feeds": [
+    "following"
+   ],
+   "social": "clem 🤗 reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129074391363567616/img/oaeEwOEPdDGFYQ6L.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2128954688301363342",
+   "handle": "lateinteraction",
+   "name": "Omar Khattab",
+   "verified": true,
+   "avatar": "/tech-digest/av/0f9be5d9a4adb393.jpg",
+   "time": "2026-12-04T20:48:46Z",
+   "text": "is the main takeaway here that ant’s code is super predictable, or that oai’s is unusually surprising",
+   "replies": 36,
+   "reposts": 17,
+   "likes": 347,
+   "bookmarks": 71,
+   "views": 56736,
+   "engagement": 666,
+   "velocity": 19.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "AnthropicAI",
+    "name": "Anthropic",
+    "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://anthropic.com/research/measuring-capabilities-pacing-frontier…",
+    "id": "2128932614069444731"
+   }
+  },
+  {
+   "id": "2129450799130382489",
+   "handle": "cb_doge",
+   "name": "DogeDesigner",
+   "verified": true,
+   "avatar": "/tech-digest/av/3511b6ef585a4e18.jpg",
+   "time": "2026-12-06T05:40:08Z",
+   "text": "JPMorgan CEO Jamie Dimon says Elon Musk told him Starlink V3 can match the traffic capacity of a cable.\n\nDiscussing the vulnerability of undersea cables, SpaceX President Gwynne Shotwell said: “Starlink can help with that.”\n\nDimon replied: “I’ve spoken to Elon about that. He told",
+   "truncated": true,
+   "replies": 31,
+   "reposts": 71,
+   "likes": 363,
+   "bookmarks": 33,
+   "views": 25781,
+   "engagement": 666,
+   "velocity": 415.8,
+   "topic": "space",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129450764108242944/img/VsD6KSJXURylhN6g.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129235544391434373",
+   "handle": "rasbt",
+   "name": "Sebastian Raschka",
+   "verified": true,
+   "avatar": "/tech-digest/av/22bbd4539de42ff8.jpg",
+   "time": "2026-12-05T15:24:47Z",
+   "text": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥",
+   "replies": 37,
+   "reposts": 15,
+   "likes": 427,
+   "bookmarks": 37,
+   "views": 24664,
+   "engagement": 642,
+   "velocity": 40.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "deedydas",
+    "name": "Deedy",
+    "text": "I pointed out how broken the Google AI pricing page was and in just one week, they fixed it.\n\nThis is testament to how differently Google is operating in this race. They're listening to their users with a sense of urgency.\n\nShout out to the incredible work Logan (@OfficialLoganK)  x.com/deedydas/statu…",
+    "id": "2129235544391434373"
+   }
+  },
+  {
+   "id": "2129101998385713229",
+   "handle": "Plinz",
+   "name": "Joscha Bach",
+   "verified": true,
+   "avatar": "/tech-digest/av/b3477f821e717287.jpg",
+   "time": "2026-12-05T06:34:07Z",
+   "text": "Word on the street is that OpenAI has discovered that P=NP+420. On one hand, that's good news (many people were worried that P=NP), but 420 is a pretty small difference, and it will only get smaller as AI gets better, so cryptographic security needs to be increased accordingly.",
+   "replies": 53,
+   "reposts": 17,
+   "likes": 363,
+   "bookmarks": 43,
+   "views": 28793,
+   "engagement": 632,
+   "velocity": 25.6,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129371064807588091",
+   "handle": "Andr3jH",
+   "name": "ᐱ ᑎ ᑐ ᒋ ᕮ ᒍ",
+   "verified": true,
+   "avatar": "/tech-digest/av/fcba038f9465178a.jpg",
+   "time": "2026-12-06T00:23:18Z",
+   "text": "Anthropic and OpenAI have released a joint statement regarding an astronomical discovery in the constellation Eridanus. The star 58 Eridani appears to orbit a planet stationary relative to the luminiferous aether making this planet the sole object in the universe that is at",
+   "truncated": true,
+   "replies": 11,
+   "reposts": 25,
+   "likes": 360,
+   "bookmarks": 65,
+   "views": 23310,
+   "engagement": 627,
+   "velocity": 91.1,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "roon reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HY0LsCqXIAAiVcA?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HY0LsdlXAAA700t?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129171119965941994",
+   "handle": "NoemiTitarenco",
+   "name": "Em Dash",
+   "verified": true,
+   "avatar": "/tech-digest/av/18cea8bbb0666afa.jpg",
+   "time": "2026-12-05T11:08:47Z",
+   "text": "Please only respond if you are an engineer or former engineer\n\nWhat is the one thing you wish vibe coders / neo builders would understand?",
+   "replies": 242,
+   "reposts": 6,
+   "likes": 82,
+   "bookmarks": 15,
+   "views": 16917,
+   "engagement": 623,
+   "velocity": 31.0,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129308371669184764",
+   "handle": "gdb",
+   "name": "Greg Brockman",
+   "verified": true,
+   "avatar": "/tech-digest/av/63bbb3367b8308f2.jpg",
+   "time": "2026-12-05T20:14:11Z",
+   "text": "try calling your dot:",
+   "replies": 74,
+   "reposts": 11,
+   "likes": 334,
+   "bookmarks": 38,
+   "views": 41158,
+   "engagement": 618,
+   "velocity": 56.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "aymanemsi",
+    "name": "Aymane",
+    "text": "Talking to my Dot is one of the best voice experiences I've had with an agent. \n\nIt was already amazing in the ChatGPT side. Now it's even better inside my Dot.\n\nTHE ONE THING that would make it better is a custom voice for my dot.",
+    "id": "2129182865891987841"
+   }
+  },
+  {
+   "id": "2129365967729774851",
+   "handle": "davidsenra",
+   "name": "David Senra",
+   "verified": true,
+   "avatar": "/tech-digest/av/8f308937c3170b06.jpg",
+   "time": "2026-12-06T00:03:03Z",
+   "text": "Scott Wu. Cognition. \n\nTomorrow. December 6th, 2026.\n\nAvailable everywhere you get podcasts. \n\n@ScottWu46 @cognition",
+   "replies": 20,
+   "reposts": 19,
+   "likes": 391,
+   "bookmarks": 48,
+   "views": 19139,
+   "engagement": 613,
+   "velocity": 84.9,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ],
+   "social": "nader dabit reposted",
+   "quote": {
+    "handle": "davidsenra",
+    "name": "David Senra",
+    "text": "“I told my 4th grade teacher that someday I was going to start a company bigger than Google.” \n\nScott Wu returns. Tomorrow!",
+    "id": "2129365967729774851"
+   }
+  },
+  {
+   "id": "2128988906876248091",
+   "handle": "dee_bosa",
+   "name": "Deirdre Bosa",
+   "verified": true,
+   "avatar": "/tech-digest/av/44ef4f2cb0e87a4f.jpg",
+   "time": "2026-12-04T23:04:44Z",
+   "text": "OpenAI, Anthropic, and Google *each* control as much compute as all of China... putting unprecedented power over the future of AI behind closed doors at just three companies.\n\nThat's the warning from @huggingface CEO @ClementDelangue in our full, uncut 40-minute conversation. We",
+   "truncated": true,
+   "replies": 16,
+   "reposts": 29,
+   "likes": 232,
+   "bookmarks": 93,
+   "views": 76444,
+   "engagement": 601,
+   "velocity": 18.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "clem 🤗 reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2128984046554451968/img/1Pfu3-SWO-vRyS-c.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129380162903130561",
+   "handle": "amasad",
+   "name": "Amjad Masad",
+   "verified": true,
+   "avatar": "/tech-digest/av/978c7a2e7781e757.jpg",
+   "time": "2026-12-06T00:59:27Z",
+   "text": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis",
+   "replies": 40,
+   "reposts": 13,
+   "likes": 199,
+   "bookmarks": 98,
+   "views": 24655,
+   "engagement": 599,
+   "velocity": 95.4,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "quote": {
+    "handle": "ChattyAofficial",
+    "name": "ChattyAnnieOfficial",
+    "text": "Everyone told me one year ago when I was researching moltbook and ai that this was not possible. What say you now?"
+   }
+  },
+  {
+   "id": "2129187960331383118",
+   "handle": "orcdev",
+   "name": "OrcDev",
+   "verified": true,
+   "avatar": "/tech-digest/av/3e6de07266235b3b.jpg",
+   "time": "2026-12-05T12:15:42Z",
+   "text": "The more I use @uisdk, the more convinced I am it will become a standard for building UI.\n\nAs more of our work becomes agentic, our agents need eyes. With UI SDK, they can interact with real components and see how they behave without looking through walls of text or taking",
+   "truncated": true,
+   "replies": 17,
+   "reposts": 10,
+   "likes": 224,
+   "bookmarks": 107,
+   "views": 15832,
+   "engagement": 599,
+   "velocity": 31.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "shadcn reposted",
+   "quote": {
+    "handle": "shadcn",
+    "name": "shadcn",
+    "text": "ui-sdk is now available as a base in shadcn/ui."
+   }
+  },
+  {
+   "id": "2129193812475924854",
+   "handle": "ziwenxu_",
+   "name": "Ziwen",
+   "verified": true,
+   "avatar": "/tech-digest/av/5dd1f84a958de861.jpg",
+   "time": "2026-12-05T12:38:58Z",
+   "text": "I'm building the entire Earth into a game with AI, and on day 18 I finally walked around SF in it!!\n\nI walked the streets of our SF in Earth Online, poking into corners, peeking at storefronts, and wandering through one of the parks we've built so far.\n\nBTW we have a park now!",
+   "truncated": true,
+   "replies": 35,
+   "reposts": 17,
+   "likes": 164,
+   "bookmarks": 98,
+   "views": 6978,
+   "engagement": 562,
+   "velocity": 30.2,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Jon Zobrist reposted",
+   "quote": {
+    "handle": "ziwenxu_",
+    "name": "Ziwen",
+    "text": "We had zero game dev experience and now the SF we built together in public + stream looks like an actual AAA game!!\n\nWe been at it for over 4 months, since Fable 5.0 came out and only gone public around 15 days ago.\n\nI think we finally nailed it, never actually been this proud of  x.com/ziwenxu_/statu…"
+   }
+  },
+  {
+   "id": "2129403924558049744",
+   "handle": "AravSrinivas",
+   "name": "Aravind Srinivas",
+   "verified": true,
+   "avatar": "/tech-digest/av/f31d98e99381a09b.jpg",
+   "time": "2026-12-06T02:33:52Z",
+   "text": "A month after launch, Perplexity Teammates have handled 1M+ completed automations across 130K teammates. Nearly 7000 enterprise orgs are using them, growing at 45% week over week. Teammates already contribute to 20% of Perplexity’s credit-based revenue, and revenue from Teammates",
+   "truncated": true,
+   "replies": 65,
+   "reposts": 32,
+   "likes": 199,
+   "bookmarks": 48,
+   "views": 21964,
+   "engagement": 537,
+   "velocity": 114.1,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Elad Gil reposted",
+   "quote": {
+    "handle": "AravSrinivas",
+    "name": "Aravind Srinivas",
+    "text": "Today, we're launching Perplexity Teammates. \nThey are personal agents for work. And change the paradigm from writing prompts in a session to giving high-level goals. Rolling out to Max users on the web today. Native apps (mobile, desktop) coming soon."
+   }
+  },
+  {
+   "id": "2129455957143085389",
+   "handle": "quxiaoyin",
+   "name": "Xiaoyin Qu",
+   "verified": true,
+   "avatar": "/tech-digest/av/49c1fba606ba8215.jpg",
+   "time": "2026-12-06T06:00:38Z",
+   "text": "6 hours in. No apology from @ABC  yet.",
+   "replies": 36,
+   "reposts": 38,
+   "likes": 361,
+   "bookmarks": 9,
+   "views": 7741,
+   "engagement": 536,
+   "velocity": 425.4,
+   "topic": "startups",
+   "feeds": [
+    "for_you"
+   ],
+   "quote": {
+    "handle": "quxiaoyin",
+    "name": "Xiaoyin Qu",
+    "text": "Dear @ABC, you have 24 hours to delete this tweet and apologize for this framing. He didn’t succumb to his injuries. He got murdered. \nOtherwise, we will organize all Chinese founders /executives to pull our ad spend from ABC. \n\nThose who side with Chinese Americans should",
+    "id": "2129349926530499016"
+   }
+  },
+  {
+   "id": "2129062889554432023",
+   "handle": "bekacru",
+   "name": "Beka",
+   "verified": true,
+   "avatar": "/tech-digest/av/87ac92a2cfb194ab.jpg",
+   "time": "2026-12-05T03:58:43Z",
+   "text": "AWS amplify now comes with better auth 🤯",
+   "replies": 17,
+   "reposts": 13,
+   "likes": 336,
+   "bookmarks": 45,
+   "views": 11937,
+   "engagement": 531,
+   "velocity": 19.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "EveryDevAi",
+    "name": "EveryDev.ai",
+    "text": "The new AWS Amplify from @awscloud bundles hosting, PostgreSQL and Better Auth sign-in in one AWS account. Deploy with one command or a Git push. It works with coding agents like Kiro, Claude Code, Codex and Cursor. The Basic plan is free and pauses at its limits. Pro starts at",
+    "id": "2129062889554432023"
+   }
+  },
+  {
+   "id": "2129415167314370846",
+   "handle": "emollick",
+   "name": "Ethan Mollick",
+   "verified": true,
+   "avatar": "/tech-digest/av/254dd1d6fb40bb61.jpg",
+   "time": "2026-12-06T03:18:33Z",
+   "text": "Frustrating thing about Google is that they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified\n\nAlso means people don't get to see the frontier because they encounter some bit of Gemini 3 Flash or old Gemini Live embedded somewhere",
+   "replies": 82,
+   "reposts": 5,
+   "likes": 279,
+   "bookmarks": 18,
+   "views": 17537,
+   "engagement": 507,
+   "velocity": 128.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129357492165693793",
+   "handle": "madmadhere",
+   "name": "Madi ✦",
+   "avatar": "/tech-digest/av/f0e83f267a1f986f.jpg",
+   "time": "2026-12-05T23:29:22Z",
+   "text": "AI video hasn’t seen such a breakthrough for a while.\n\nBlack Falcon prompt: 45-second fast-cut, luxury-ad-style comedy where a smug gentleman in a suit lectures his friend over dinner on the art, until the friend asks about the bill and he refuses to pay.",
+   "replies": 15,
+   "reposts": 34,
+   "likes": 160,
+   "bookmarks": 80,
+   "views": 14011,
+   "engagement": 498,
+   "velocity": 64.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "elvis reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129357186447142913/img/fCkopp2WDqNGRvx2.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129039046647415044",
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "verified": true,
+   "avatar": "/tech-digest/av/6cc1dddcdc1b95ad.jpg",
+   "time": "2026-12-05T02:23:59Z",
+   "text": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins!",
+   "replies": 130,
+   "reposts": 20,
+   "likes": 107,
+   "bookmarks": 21,
+   "views": 24614,
+   "engagement": 470,
+   "velocity": 16.3,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "domain": "youtube.com"
+   }
+  },
+  {
+   "id": "2129280271921148059",
+   "handle": "levelsio",
+   "name": "@levelsio",
+   "verified": true,
+   "avatar": "/tech-digest/av/6469740b44413a34.jpg",
+   "time": "2026-12-05T18:22:31Z",
+   "text": "Yep, it's just amphetamines",
+   "replies": 35,
+   "reposts": 4,
+   "likes": 202,
+   "bookmarks": 61,
+   "views": 35451,
+   "engagement": 463,
+   "velocity": 35.9,
+   "topic": "robotics",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "thijsmakes",
+    "name": "Thijs",
+    "text": "ADHD medication == Speed/XTC\n\nStill amazes me we drug our children with this stuff\n\nI was an absolute robot on crack x.com/i/status/21291…",
+    "id": "2129280271921148059"
+   }
+  },
+  {
+   "id": "2129183345498288637",
+   "handle": "SakanaAILabs",
+   "name": "Sakana AI",
+   "verified": true,
+   "avatar": "/tech-digest/av/a871e31c3867fa39.jpg",
+   "time": "2026-12-05T11:57:22Z",
+   "text": "Sakana AI researchers and collaborators will present 11 papers at #NeurIPS2026 in Sydney, Paris, and Atlanta, at the main conference and workshops.\n\nEach paper is introduced in the thread below, in order of presentation date. 🧵",
+   "replies": 5,
+   "reposts": 34,
+   "likes": 229,
+   "bookmarks": 51,
+   "views": 26509,
+   "engagement": 460,
+   "velocity": 23.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "hardmaru reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYxg7d-aoAENXOe?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129325009298473395",
+   "handle": "southpolesteve",
+   "name": "Steve Faulkner",
+   "verified": true,
+   "avatar": "/tech-digest/av/32206efabed1a12c.jpg",
+   "time": "2026-12-05T21:20:17Z",
+   "text": "I'm experimenting with the best way to bundle JS for Cloudflare Workers.\n\nToday we bundle your whole Worker into one giant file. That's simple, but every tiny edit busts the whole thing and keeps us from caching across deploys or optimizing modules with our new module registry",
+   "truncated": true,
+   "replies": 17,
+   "reposts": 16,
+   "likes": 157,
+   "bookmarks": 77,
+   "views": 11277,
+   "engagement": 454,
+   "velocity": 45.7,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "url": "https://t.co/udAgTgUkOt",
+    "title": "GitHub - southpolesteve/vite-plugin-cloudflare-chunks: Experimental Vite 8 (Rolldown) code-splitt..."
+   }
+  },
+  {
+   "id": "2128984350297632836",
+   "handle": "mattsgarman",
+   "name": "Matt Garman",
+   "verified": true,
+   "avatar": "/tech-digest/av/00a888a4a0cf0976.jpg",
+   "time": "2026-12-04T22:46:38Z",
+   "text": "That's a wrap on #AWSreInvent 2026. Thank you to our customers, partners, builders, and AWS teams here in Vegas and online. There's never been a more exciting time to be a builder.",
+   "replies": 7,
+   "reposts": 33,
+   "likes": 318,
+   "bookmarks": 17,
+   "views": 9647,
+   "engagement": 449,
+   "velocity": 13.8,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2128984049310191616/img/WwnsnKRliR0BNnsc.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129430174035030491",
+   "handle": "levelsio",
+   "name": "@levelsio",
+   "verified": true,
+   "avatar": "/tech-digest/av/6469740b44413a34.jpg",
+   "time": "2026-12-06T04:18:11Z",
+   "text": "🛡️ Some update from the very supportive @X engineers who are using my block list to train their anti-spam models\n\n@KKalu_tech have been able to spot 60% of my replies being AI spammers\n\nSixty percent! The majority of replies! Crazy right?\n\nBut at least now they're starting to be",
+   "truncated": true,
+   "replies": 74,
+   "reposts": 8,
+   "likes": 200,
+   "bookmarks": 20,
+   "views": 18200,
+   "engagement": 424,
+   "velocity": 142.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "levelsio",
+    "name": "@levelsio",
+    "text": "🛡️ It's funny to me how the artifically organized backlash about my AI spam block \nlist https://blockedforaireply.com has completely disappeared now\n\nThe thing about the personality type of spammers is thay they are extremely lazy\n\nThat's the whole reason they automated spam replies,",
+    "id": "2129430174035030491"
+   }
+  },
+  {
+   "id": "2129350984346526148",
+   "handle": "AravSrinivas",
+   "name": "Aravind Srinivas",
+   "verified": true,
+   "avatar": "/tech-digest/av/f31d98e99381a09b.jpg",
+   "time": "2026-12-05T23:03:30Z",
+   "text": "Perplexity Orchestrator API has served 8.59 trillion tokens across 75.8M requests in the 18 days since launch.\n\nWe are now tracking at a ~15 trillion tokens/month run rate (peaking at 622B tokens in a single day), compounding at ~11% week over week, with active orgs up 6x since",
+   "truncated": true,
+   "replies": 59,
+   "reposts": 28,
+   "likes": 156,
+   "bookmarks": 31,
+   "views": 21846,
+   "engagement": 423,
+   "velocity": 51.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Elad Gil reposted",
+   "quote": {
+    "handle": "perplexity_ai",
+    "name": "Perplexity",
+    "text": "Introducing the Perplexity Orchestrator API.\n\nOrchestrator lets you choose the right model for the right task, and automatically selects the provider based on availability, capacity, and latency.\n\nAll open-weight and proprietary models are in one API with unified billing."
+   }
+  },
+  {
+   "id": "2129295215357800465",
+   "handle": "emollick",
+   "name": "Ethan Mollick",
+   "verified": true,
+   "avatar": "/tech-digest/av/254dd1d6fb40bb61.jpg",
+   "time": "2026-12-05T19:21:54Z",
+   "text": "Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. https://nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.hf2j.BEQXGeNYRf5o&smid=nytcore-ios-share…",
+   "links": [
+    {
+     "text": "https://nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.hf2j.BEQXGeNYRf5o&smid=nytcore-ios-share…",
+     "href": "https://t.co/JOcm8wsi9m"
+    }
+   ],
+   "replies": 25,
+   "reposts": 8,
+   "likes": 170,
+   "bookmarks": 56,
+   "views": 29938,
+   "engagement": 404,
+   "velocity": 33.9,
+   "topic": "bigtech",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYzGtr_W4AAYR-j?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYzGtr7XYAA8CU7?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129269040937935008",
+   "handle": "meatballtimes",
+   "name": "meatball times",
+   "verified": true,
+   "avatar": "/tech-digest/av/bd42bfc1f4fdcf5f.jpg",
+   "time": "2026-12-05T17:37:53Z",
+   "text": "the risk is too high. the labs need to pause AI IMMEDIATELY. and dedicate resources to building a movement shooter roguelike with wave dashing and rocket jumping. this will be bigger than AGI",
+   "replies": 10,
+   "reposts": 8,
+   "likes": 306,
+   "bookmarks": 18,
+   "views": 8978,
+   "engagement": 396,
+   "velocity": 29.0,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129066085135581436",
+   "handle": "scottsauber",
+   "name": "Scott Sauber",
+   "verified": true,
+   "avatar": "/tech-digest/av/7f8e766110c3f5c9.jpg",
+   "time": "2026-12-05T04:11:25Z",
+   "text": "Sounds stupid and obvious now, but a massively underrated thing the .NET team did with .NET Core from the jump was embracing the CLI.\n\nPaying dividends in today’s agent world where CLIs are king with agents.",
+   "replies": 12,
+   "reposts": 15,
+   "likes": 274,
+   "bookmarks": 13,
+   "views": 16511,
+   "engagement": 367,
+   "velocity": 13.6,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129071989117866079",
+   "handle": "fmzakari",
+   "name": "Farid Zakaria",
+   "verified": true,
+   "avatar": "/tech-digest/av/014605155893f09f.jpg",
+   "time": "2026-12-05T04:34:53Z",
+   "text": "Here is my love letter to #nix #nixos #nixpkgs\n\nNix changed how we build software. It has barely changed the software we build.\n\nhttps://fzakaria.com/2026/12/04/software-purpose-built-for-nix…",
+   "links": [
+    {
+     "text": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix…",
+     "href": "https://t.co/TfKxHwGkY3"
+    }
+   ],
+   "replies": 5,
+   "reposts": 17,
+   "likes": 144,
+   "bookmarks": 56,
+   "views": 6848,
+   "engagement": 356,
+   "velocity": 13.3,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129071900068573184/img/sbBOpafHyOoTyiMB.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129233526281114108",
+   "handle": "vboykis",
+   "name": "vicki",
+   "avatar": "/tech-digest/av/1d2d03aeaacf0020.jpg",
+   "time": "2026-12-05T15:16:46Z",
+   "text": "I have a few spare cycles to try catch up 😅💀 in what’s going on in IR these days, seems like LLMs have eaten IR but IR is also LLMs now, neverending loop of text based systems",
+   "replies": 8,
+   "reposts": 5,
+   "likes": 127,
+   "bookmarks": 66,
+   "views": 5667,
+   "engagement": 351,
+   "velocity": 21.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYyOm0NWAAAyenq?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129293193326022781",
+   "handle": "lulumeservey",
+   "name": "Lulu Cheng Meservey",
+   "verified": true,
+   "avatar": "/tech-digest/av/83bdcbb34c96af13.jpg",
+   "time": "2026-12-05T19:13:52Z",
+   "replies": 9,
+   "reposts": 5,
+   "likes": 176,
+   "bookmarks": 46,
+   "views": 24028,
+   "engagement": 342,
+   "velocity": 28.4,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Gergely Orosz reposted",
+   "quote": {
+    "handle": "GergelyOrosz",
+    "name": "Gergely Orosz",
+    "text": "I’m getting more messages from agencies representing startups asking how much it costs to be a guest on The Pragmatic Engineer Podcast - they want to “book in” founders or CTOs\n\nYou cannot\n\nNot for this podcast or any podcast that is interesting to listen to",
+    "id": "2129293193326022781"
+   }
+  },
+  {
+   "id": "2129296524697805294",
+   "handle": "natolambert",
+   "name": "Nathan Lambert",
+   "verified": true,
+   "avatar": "/tech-digest/av/494bfd4d89a40507.jpg",
+   "time": "2026-12-05T19:27:06Z",
+   "text": "I want to see the pretraining plots but evaluating GPT on Anthropic’s codebase and Claude on OpenAI’s codebase.",
+   "replies": 13,
+   "reposts": 9,
+   "likes": 239,
+   "bookmarks": 17,
+   "views": 14253,
+   "engagement": 334,
+   "velocity": 28.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129321633232089578",
+   "handle": "fchollet",
+   "name": "François Chollet",
+   "verified": true,
+   "avatar": "/tech-digest/av/f4f36c61c0eb8f78.jpg",
+   "time": "2026-12-05T21:06:52Z",
+   "text": "That's a lot of tokens. Congrats!",
+   "replies": 16,
+   "reposts": 5,
+   "likes": 246,
+   "bookmarks": 14,
+   "views": 23584,
+   "engagement": 330,
+   "velocity": 32.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "OfficialLoganK",
+    "name": "Logan Kilpatrick",
+    "text": "100,000,000,000,000 Neon tokens in the Gemini API so far, wow!"
+   }
+  },
+  {
+   "id": "2129319479620628951",
+   "handle": "mitsuhiko",
+   "name": "Armin Ronacher ⇌",
+   "verified": true,
+   "avatar": "/tech-digest/av/55b469219e8730cf.jpg",
+   "time": "2026-12-05T20:58:19Z",
+   "text": "Pangram is interesting because you can feel personally like you did nothing wrong, but it will give you bad scores. I wrote about this a while ago: https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/…",
+   "links": [
+    {
+     "text": "https://lucumr.pocoo.org/2026/9/14/interpreting-pangram/…",
+     "href": "https://t.co/n0K1jagjUP"
+    }
+   ],
+   "replies": 10,
+   "reposts": 9,
+   "likes": 136,
+   "bookmarks": 50,
+   "views": 14193,
+   "engagement": 324,
+   "velocity": 31.5,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "quote": {
+    "handle": "esrtweet",
+    "name": "Eric S. Raymond",
+    "text": "This is a public service warning: Pangram, the AI-slop detector everybody seems to be in love with this week, is a scam. It's not just incompetent at the margin, it's useless garbage.\n\nHow I know this: I wrote an original post for LessWrong, which uses Pangram as a slop filter. I"
+   }
+  },
+  {
+   "id": "2129256218438803563",
+   "handle": "dani_avila7",
+   "name": "Daniel San",
+   "verified": true,
+   "avatar": "/tech-digest/av/58a66318db3ad7c4.jpg",
+   "time": "2026-12-05T16:46:56Z",
+   "text": "Highly recommend running /auto-mode-setup to properly configure Auto Mode in Claude Code\n\nThis command:\n- Analyzes your projects and recent sessions\n\n- Identifies trusted services, repositories and infrastructure\n\n- Proposes custom security rules\n\n- Lets you review and approve",
+   "truncated": true,
+   "replies": 15,
+   "reposts": 8,
+   "likes": 77,
+   "bookmarks": 67,
+   "views": 5237,
+   "engagement": 324,
+   "velocity": 22.4,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129255800430374912/img/S-_4IgBbdRBK_s4S.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129126047522111658",
+   "handle": "ZackKorman",
+   "name": "Zack Korman",
+   "verified": true,
+   "avatar": "/tech-digest/av/c68a7dd876dfc742.jpg",
+   "time": "2026-12-05T08:09:41Z",
+   "text": "Can we all move on to AI biorisk now? Cybersecurity needs a break from talking about the vulnpocalypse and crypto armageddon. \n\nIt’s biologists’ turn. Someone make up a rumor about some ai disease or something.",
+   "replies": 28,
+   "reposts": 21,
+   "likes": 199,
+   "bookmarks": 8,
+   "views": 7681,
+   "engagement": 321,
+   "velocity": 13.9,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129397785502036179",
+   "handle": "_Mira___Mira_",
+   "name": "Mira",
+   "verified": true,
+   "avatar": "/tech-digest/av/22d4e83a8dd67f7f.jpg",
+   "time": "2026-12-06T02:09:29Z",
+   "text": "If proofs are only proofs when understood by a human, that means problems can become unsolved if the last mathematician to have studied it dies.\n\nOr if they go to sleep or get drunk or if it's been a few years, the solvedness of a problem fluctuates in a hard-to-measure way.",
+   "replies": 20,
+   "reposts": 21,
+   "likes": 191,
+   "bookmarks": 14,
+   "views": 4398,
+   "engagement": 315,
+   "velocity": 61.6,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129367277577662902",
+   "handle": "simonw",
+   "name": "Simon Willison",
+   "verified": true,
+   "avatar": "/tech-digest/av/6cc1dddcdc1b95ad.jpg",
+   "time": "2026-12-06T00:08:15Z",
+   "text": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts",
+   "replies": 89,
+   "reposts": 5,
+   "likes": 63,
+   "bookmarks": 19,
+   "views": 15036,
+   "engagement": 308,
+   "velocity": 43.2,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite...",
+    "domain": "youtube.com"
+   }
+  },
+  {
+   "id": "2129294009923174659",
+   "handle": "rasbt",
+   "name": "Sebastian Raschka",
+   "verified": true,
+   "avatar": "/tech-digest/av/22bbd4539de42ff8.jpg",
+   "time": "2026-12-05T19:17:06Z",
+   "text": "Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :)",
+   "replies": 16,
+   "reposts": 11,
+   "likes": 186,
+   "bookmarks": 17,
+   "views": 18360,
+   "engagement": 291,
+   "velocity": 24.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "AnthropicAI",
+    "name": "Anthropic",
+    "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https://anthropic.com/news/joint-statement-cryptography…"
+   }
+  },
+  {
+   "id": "2129310012233433542",
+   "handle": "thdxr",
+   "name": "dax",
+   "verified": true,
+   "avatar": "/tech-digest/av/b70cc1f54015383d.jpg",
+   "time": "2026-12-05T20:20:42Z",
+   "text": "marketing tends to reflect how the people producing it want to he seen\n\nthat’s why all devtools marketing is some form of “look how smart we are”",
+   "replies": 24,
+   "reposts": 2,
+   "likes": 179,
+   "bookmarks": 20,
+   "views": 13834,
+   "engagement": 291,
+   "velocity": 26.6,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129279944505372911",
+   "handle": "GergelyOrosz",
+   "name": "Gergely Orosz",
+   "verified": true,
+   "avatar": "/tech-digest/av/f9d2f2995ec16e17.png",
+   "time": "2026-12-05T18:21:13Z",
+   "text": "Yes, the opposite indeed for the rare guest posts! And you remember the extra work it involves \n\nFor those wondering, this was Hamel’s guest post on evals, a standout deepdive:",
+   "replies": 1,
+   "reposts": 5,
+   "likes": 53,
+   "bookmarks": 74,
+   "views": 7642,
+   "engagement": 287,
+   "velocity": 22.2,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Hamel Husain reposted",
+   "card": {
+    "url": "https://t.co/MO46cPjjEL",
+    "title": "A pragmatic guide to LLM evals for devs"
+   }
+  },
+  {
+   "id": "2129313916148998537",
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "verified": true,
+   "avatar": "/tech-digest/av/76ab314159d32e61.jpg",
+   "time": "2026-12-05T20:36:13Z",
+   "text": "use",
+   "replies": 2,
+   "reposts": 3,
+   "likes": 50,
+   "bookmarks": 74,
+   "views": 8881,
+   "engagement": 282,
+   "velocity": 26.4,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "url": "https://t.co/Pidr64JCP9",
+    "title": "Is my website post-quantum?"
+   }
+  },
+  {
+   "id": "2129325522593419324",
+   "handle": "MarcJBrooker",
+   "name": "Marc Brooker",
+   "avatar": "/tech-digest/av/eba70423b8a5234b.jpg",
+   "time": "2026-12-05T21:22:20Z",
+   "text": "Super nice set of bugs reported by @qiancheng9788 using Specular https://github.com/specular-org/Specular….\n\nMostly liveness stuff, but one fairly fundamental safety bug: duplicate ids created by fork().\n\nForcing the agent to reflect on why these bugs are being missed:",
+   "links": [
+    {
+     "text": "https://github.com/specular-org/Specular…",
+     "href": "https://t.co/y0drspOAXm"
+    }
+   ],
+   "replies": 5,
+   "reposts": 4,
+   "likes": 61,
+   "bookmarks": 66,
+   "views": 4953,
+   "engagement": 277,
+   "velocity": 28.0,
+   "topic": "dev",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "quote": {
+    "handle": "MarcJBrooker",
+    "name": "Marc Brooker",
+    "text": "My validation and testing of lease-client missed two  cancellation safety bugs, so now we have a new proof, some cancellation tests, and Shuttle to test concurrency. Updated post: https://brooker.co.za/blog/2026/11/30/correctness.html… and code https://github.com/marcbrooker/lease-client…",
+    "id": "2129325522593419324"
+   }
+  },
+  {
+   "id": "2129354490876997816",
+   "handle": "chyldm5d",
+   "name": "Chyld",
+   "verified": true,
+   "avatar": "/tech-digest/av/b912093d3d61c245.jpg",
+   "time": "2026-12-05T23:17:26Z",
+   "text": "Omarchy 4.6 is peak linux.",
+   "replies": 15,
+   "reposts": 7,
+   "likes": 174,
+   "bookmarks": 15,
+   "views": 4275,
+   "engagement": 263,
+   "velocity": 33.0,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYz8Ov9aAAE7pub?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129260360460914718",
+   "handle": "PlanetScale",
+   "name": "PlanetScale",
+   "verified": true,
+   "avatar": "/tech-digest/av/16dacf7025b06681.jpg",
+   "time": "2026-12-05T17:03:24Z",
+   "text": "SELECT * is costing you more than you think.\n\nHere's how to find and fix the queries driving your database egress:",
+   "replies": 1,
+   "reposts": 9,
+   "likes": 87,
+   "bookmarks": 49,
+   "views": 5809,
+   "engagement": 254,
+   "velocity": 17.9,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "social": "Chris Munns reposted",
+   "card": {
+    "url": "https://t.co/EVzpmD41qp",
+    "title": "Egress problems and where to find them — PlanetScale"
+   }
+  },
+  {
+   "id": "2129447458589823133",
+   "handle": "eladgil",
+   "name": "Elad Gil",
+   "verified": true,
+   "avatar": "/tech-digest/av/11cb2cc529392aeb.jpg",
+   "time": "2026-12-06T05:26:52Z",
+   "text": "Cant wait for the biology version of this",
+   "replies": 23,
+   "reposts": 15,
+   "likes": 125,
+   "bookmarks": 17,
+   "views": 7996,
+   "engagement": 252,
+   "velocity": 138.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "LuminaBench",
+    "name": "Lumina",
+    "text": "🚨 BREAKING: Google DeepMind is now auditing published human maths papers with AI, and it's catching mistakes\n\nThey just dropped 42 repos to GitHub spanning all the way from the pre 1500s to 2026\n\nEvery paper gets rewritten into Lean 4 and when a published paper has a broken",
+    "id": "2129244341763785093"
+   }
+  },
+  {
+   "id": "2129354682984452218",
+   "handle": "dani_avila7",
+   "name": "Daniel San",
+   "verified": true,
+   "avatar": "/tech-digest/av/58a66318db3ad7c4.jpg",
+   "time": "2026-12-05T23:18:12Z",
+   "text": "New Claude Code Mod, Component Gallery\n\nEvery new release gives me more ways to customize the Claude Code interface. Version 2.1.337 introduces some nice improvements:\n\n- Clickable image cards with keyboard navigation.\n- Scrollable containers with fixed headers and tabs.\n- Native",
+   "truncated": true,
+   "replies": 16,
+   "reposts": 2,
+   "likes": 58,
+   "bookmarks": 46,
+   "views": 5258,
+   "engagement": 232,
+   "velocity": 29.1,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129354168083058688/img/AjmQjl7bB8oJ3TJu.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129378236446769542",
+   "handle": "eladgil",
+   "name": "Elad Gil",
+   "verified": true,
+   "avatar": "/tech-digest/av/11cb2cc529392aeb.jpg",
+   "time": "2026-12-06T00:51:48Z",
+   "text": "👀",
+   "replies": 4,
+   "reposts": 6,
+   "likes": 83,
+   "bookmarks": 42,
+   "views": 14334,
+   "engagement": 229,
+   "velocity": 35.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "walden_yan",
+    "name": "Walden",
+    "text": "In the sea of AI worries today, I thought I'd share a more positive vision of the future.\n\nhttps://x.com/cognition/status/2128555235354292489…"
+   }
+  },
+  {
+   "id": "2128944203409596926",
+   "handle": "jvmncs",
+   "name": "jason",
+   "verified": true,
+   "avatar": "/tech-digest/av/638f07567d3629ee.jpg",
+   "time": "2026-12-04T20:07:06Z",
+   "text": "Modal announced support for post-training GLM 5.4 this week! To do this, we built on top of Spindle, our Training API.\n\nAs an example, we trained it on long-context agentic coding tasks using the MiMo dataset, with stable async training dynamics across multiple days.",
+   "replies": 7,
+   "reposts": 18,
+   "likes": 93,
+   "bookmarks": 27,
+   "views": 8735,
+   "engagement": 224,
+   "velocity": 6.4,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Erik Bernhardsson reposted",
+   "quote": {
+    "handle": "modal",
+    "name": "Modal",
+    "text": "GLM 5.4 is the largest loop transformer model released to date, and is available now on Modal for inference and post-training.\n\nThe loop transformer architecture translates to higher efficiency, requiring fewer tokens to complete tasks. The model supports a 1M context window, and",
+    "id": "2128944203409596926"
+   }
+  },
+  {
+   "id": "2129436027542794340",
+   "handle": "yacineMTB",
+   "name": "kache",
+   "verified": true,
+   "avatar": "/tech-digest/av/7152b21d4058ee1e.jpg",
+   "time": "2026-12-06T04:41:26Z",
+   "text": "Using my game engine to explain why datacenter using water to cool GPUs is not a problem:",
+   "replies": 16,
+   "reposts": 7,
+   "likes": 109,
+   "bookmarks": 23,
+   "views": 6709,
+   "engagement": 224,
+   "velocity": 86.8,
+   "topic": "chips",
+   "feeds": [
+    "following"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129435740110979072/img/Rq_0Zbn3nMfBat6w.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129335096302092795",
+   "handle": "_Investinq",
+   "name": "StockMarket.News",
+   "verified": true,
+   "avatar": "/tech-digest/av/82a8d3f500e798e7.jpg",
+   "time": "2026-12-05T22:00:22Z",
+   "text": "Hugging Face CEO Clem Delangue says Google, Anthropic and OpenAI each have as much compute as all of China\n\n\"Google, Anthropic, OpenAI, each, not the three of them, each have as much compute as the whole of China\"\n\n\"A company going from zero six years ago to now like a 1.1",
+   "truncated": true,
+   "replies": 7,
+   "reposts": 18,
+   "likes": 76,
+   "bookmarks": 27,
+   "views": 13875,
+   "engagement": 207,
+   "velocity": 22.3,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "clem 🤗 reposted",
+   "media": [
+    {
+     "type": "video",
+     "src": "https://pbs.twimg.com/amplify_video_thumb/2129335075305320448/img/8G2VoBkvPlAfaVwF.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2129262989304123648",
+   "handle": "davidfowl",
+   "name": "David Fowler",
+   "verified": true,
+   "avatar": "/tech-digest/av/b104c122ead3eac0.jpg",
+   "time": "2026-12-05T17:13:51Z",
+   "text": "For local 100%, remote MCP is necessary",
+   "replies": 8,
+   "reposts": 3,
+   "likes": 115,
+   "bookmarks": 22,
+   "views": 13320,
+   "engagement": 203,
+   "velocity": 14.5,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "social": "Den reposted",
+   "quote": {
+    "handle": "nickchapsas",
+    "name": "Nick Chapsas",
+    "text": "CLI > MCP every day of the week"
+   }
+  },
+  {
+   "id": "2129246632235704797",
+   "handle": "kentcdodds",
+   "name": "Kent C. Dodds 🐨",
+   "verified": true,
+   "avatar": "/tech-digest/av/765c7d599e210770.jpg",
+   "time": "2026-12-05T16:08:51Z",
+   "text": "There's an interesting thing that's happening with automating bug fixes and the like. I have lots of users and they're leaving lots of good feedback but that feedback goes from their agent into Kody directly through MCP. Then my bots fix it automatically and send them a",
+   "truncated": true,
+   "replies": 48,
+   "reposts": 1,
+   "likes": 55,
+   "bookmarks": 15,
+   "views": 10076,
+   "engagement": 198,
+   "velocity": 13.1,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ]
+  },
+  {
+   "id": "2129225225334313267",
+   "handle": "martinfowler",
+   "name": "Martin Fowler",
+   "verified": true,
+   "avatar": "/tech-digest/av/3ccc08b4dd03d548.jpg",
+   "time": "2026-12-05T14:43:47Z",
+   "text": "Fragments: Huang's Pyrrhic victory, deep dive in using agents, dangers of decoherence, what happens when the AI bubble bursts",
+   "replies": 2,
+   "reposts": 3,
+   "likes": 45,
+   "bookmarks": 46,
+   "views": 9469,
+   "engagement": 193,
+   "velocity": 11.7,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "url": "https://t.co/1WyMs8t8lD",
+    "title": "Fragments: December 5"
+   }
+  },
+  {
+   "id": "2129391942257746216",
+   "handle": "rauchg",
+   "name": "Guillermo Rauch",
+   "verified": true,
+   "avatar": "/tech-digest/av/76ab314159d32e61.jpg",
+   "time": "2026-12-06T01:46:15Z",
+   "text": "Cool! Will keep getting faster :)",
+   "replies": 12,
+   "reposts": 1,
+   "likes": 100,
+   "bookmarks": 17,
+   "views": 11639,
+   "engagement": 177,
+   "velocity": 32.2,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "CeolinWill",
+    "name": "Will Ceolin",
+    "text": "Our builds got up to 41% faster just by upgrading to Next.js 16.5\n\nCompile time from a warm cache got 58% faster",
+    "id": "2129385294978011247"
+   }
+  },
+  {
+   "id": "2129265690754601391",
+   "handle": "cramforce",
+   "name": "Malte Ubl",
+   "verified": true,
+   "avatar": "/tech-digest/av/8b5c4597cf41b270.jpg",
+   "time": "2026-12-05T17:24:35Z",
+   "text": "Sat down with @andrewqu to walk through the NSA guidance on post-quantum crypto and what all those letter-number-combos like P-256, RSA2048, and, yes, X25519MLKEM768 are all about.\nI think this one is worth your time if you are wondering wtf is going on",
+   "replies": 5,
+   "reposts": 10,
+   "likes": 53,
+   "bookmarks": 31,
+   "views": 11943,
+   "engagement": 176,
+   "velocity": 12.7,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "title": "Should You Panic About Post-Quantum Encryption? | PTFW Ep. 3",
+    "domain": "youtube.com"
+   }
+  },
+  {
+   "id": "2128934904087871666",
+   "handle": "Docker",
+   "name": "Docker",
+   "verified": true,
+   "avatar": "/tech-digest/av/e26cf61ce6b017de.jpg",
+   "time": "2026-12-04T19:30:09Z",
+   "text": "An important update from Docker CISO Mark Lechner on post-quantum cryptography. \n\nMany Docker connections already use hybrid post-quantum key exchange, and we're aiming to extend that to all endpoints as early in 2027 as possible.\n\nRead it here →  https://bit.ly/3XQKRYp",
+   "links": [
+    {
+     "text": "https://bit.ly/3XQKRYp",
+     "href": "https://t.co/C6xhs1oxVu"
+    }
+   ],
+   "replies": 6,
+   "reposts": 10,
+   "likes": 93,
+   "bookmarks": 16,
+   "views": 9642,
+   "engagement": 173,
+   "velocity": 4.8,
+   "topic": "science",
+   "feeds": [
+    "following"
+   ],
+   "social": "Azeem 🛸 reposted",
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYt_AyRWQAAzEip?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2129258493937095083",
+   "handle": "kentcdodds",
+   "name": "Kent C. Dodds 🐨",
+   "verified": true,
+   "avatar": "/tech-digest/av/765c7d599e210770.jpg",
+   "time": "2026-12-05T16:55:59Z",
+   "text": "Today's high value prompt. Gave this to all my grok bots and I'm now turning ad hoc work into durable software all my AI assistants can use.",
+   "replies": 11,
+   "reposts": 1,
+   "likes": 27,
+   "bookmarks": 38,
+   "views": 7059,
+   "engagement": 165,
+   "velocity": 11.5,
+   "topic": "ai",
+   "feeds": [
+    "following",
+    "for_you"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "src": "https://pbs.twimg.com/media/HYylUA9a8AIv7OE?format=jpg&name=small"
+    }
+   ]
+  },
+  {
+   "id": "2128936645152170067",
+   "handle": "swyx",
+   "name": "swyx",
+   "verified": true,
+   "avatar": "/tech-digest/av/07e0dea6a2b23e3b.jpg",
+   "time": "2026-12-04T19:37:04Z",
+   "text": "YESS",
+   "replies": 22,
+   "reposts": 0,
+   "likes": 61,
+   "bookmarks": 17,
+   "views": 13570,
+   "engagement": 156,
+   "velocity": 4.4,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "AnthropicAI",
+    "name": "Anthropic",
+    "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://anthropic.com/research/measuring-capabilities-pacing-frontier…",
+    "id": "2128932614069444731"
+   }
+  },
+  {
+   "id": "2129231952645333410",
+   "handle": "thorstenball",
+   "name": "Thorsten Ball",
+   "verified": true,
+   "avatar": "/tech-digest/av/d7f3e8360119879a.jpg",
+   "time": "2026-12-05T15:10:31Z",
+   "text": "No one can resist the orbs, can they?",
+   "replies": 8,
+   "reposts": 0,
+   "likes": 94,
+   "bookmarks": 12,
+   "views": 7522,
+   "engagement": 146,
+   "velocity": 9.1,
+   "topic": "space",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "linear",
+    "name": "Linear",
+    "text": "Orbit (by Linear) is taking shape. \n\nSee you next week."
+   }
+  },
+  {
+   "id": "2129018870291931364",
+   "handle": "benhylak",
+   "name": "ben hylak",
+   "verified": true,
+   "avatar": "/tech-digest/av/9564015f651e4a9f.jpg",
+   "time": "2026-12-05T01:03:48Z",
+   "text": "anyone else want to join this digital fast with me?\n\n- 11:59pm tonight to 8am on Monday\n- no social media, using AI, online shopping, checking email, watching videos, etc. (movies ok!)\n- only responding to high priority text messages",
+   "replies": 24,
+   "reposts": 0,
+   "likes": 67,
+   "bookmarks": 10,
+   "views": 6619,
+   "engagement": 145,
+   "velocity": 4.8,
+   "topic": "ai",
+   "feeds": [
+    "following"
+   ],
+   "quote": {
+    "handle": "benhylak",
+    "name": "ben hylak",
+    "text": "i'm gonna completely log off of everything this weekend.\n\nand you could do the same."
+   }
+  },
+  {
+   "id": "2129247335385559321",
+   "handle": "davidcrawshaw",
+   "name": "David Crawshaw",
+   "verified": true,
+   "avatar": "/tech-digest/av/a4fd5b0adc85d04a.jpg",
+   "time": "2026-12-05T16:11:38Z",
+   "text": "So when is the rust compiler getting rewritten in rust?",
+   "replies": 20,
+   "reposts": 1,
+   "likes": 89,
+   "bookmarks": 3,
+   "views": 9470,
+   "engagement": 140,
+   "velocity": 9.3,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ]
+  },
+  {
+   "id": "2129114551622815948",
+   "handle": "AmazonScience",
+   "name": "Amazon Science",
+   "verified": true,
+   "avatar": "/tech-digest/av/0a5a5a5f76e2da75.jpg",
+   "time": "2026-12-05T07:24:00Z",
+   "text": "Coding agents learn from failure.\n\nAt the @NeurIPSConf Expo, Amazon researchers will show an agent that improves from feedback, from Strands prototype to Amazon Bedrock AgentCore deployment, using new methods like MURPHY.\n\n🗓️ Sunday, Dec. 6, 12-2pm AEDT\n\nMore on the research.",
+   "truncated": true,
+   "replies": 1,
+   "reposts": 10,
+   "likes": 45,
+   "bookmarks": 21,
+   "views": 3570,
+   "engagement": 130,
+   "velocity": 5.4,
+   "topic": "dev",
+   "feeds": [
+    "following"
+   ],
+   "card": {
+    "url": "https://t.co/I7PXAYZnSZ",
+    "title": "MURPHY: Feedback-aware GRPO with retrospective credit assignment for multi-turn code generation"
+   }
+  }
+ ]
+}
