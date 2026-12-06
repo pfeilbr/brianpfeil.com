@@ -120,8 +120,16 @@ def get(url):
 
 def channel_info(cid):
     """Name, handle, subscriber count and avatar URL from the public channel page."""
-    page = get(f"https://www.youtube.com/channel/{cid}").decode("utf-8", "replace")
-    return parse_channel_page(page, cid)
+    # YouTube now and then serves a page without the header's subscriber row
+    # (a different layout or a soft throttle); a fresh fetch usually has it.
+    for attempt in range(4):
+        page = get(f"https://www.youtube.com/channel/{cid}").decode("utf-8", "replace")
+        try:
+            return parse_channel_page(page, cid)
+        except ValueError:
+            if attempt == 3:
+                raise
+            time.sleep(3 * (attempt + 1))
 
 
 def parse_channel_page(page, cid):
@@ -130,13 +138,20 @@ def parse_channel_page(page, cid):
     # The header's metadata row ("4.29M subscribers"); other subscriberCountText
     # values on the page belong to featured channels.
     subs = re.search(r'"content":"([\d.]+[KMB]?) subscribers?"', page)
+    if subs:
+        subs = subs.group(1)
+    else:
+        # Newer header (seen 2026-12): the row's text is "92.7K155" and only its
+        # accessibilityLabel spells it out: "92.7 thousand subscribers, 155 videos".
+        m = re.search(r'"accessibilityLabel":"([\d.]+)(?: (thousand|million|billion))? subscribers?', page)
+        subs = m and m.group(1) + {"thousand": "K", "million": "M", "billion": "B"}.get(m.group(2), "")
     avatar = re.search(r'<meta property="og:image" content="([^"]*)"', page)
     if not (name and subs and avatar):
         raise ValueError(f"{cid}: could not read the channel page")
     return {
         "name": html.unescape(name.group(1)).strip(),
         "handle": handle.group(1) if handle else "",
-        "subs": subs.group(1),
+        "subs": subs,
         "avatar_url": re.sub(r"=s\d+.*$", "=s96-c-k-c0x00ffffff-no-rj", avatar.group(1)),
     }
 

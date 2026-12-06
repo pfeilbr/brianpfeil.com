@@ -63,6 +63,18 @@ class YoutubeTest(unittest.TestCase):
         self.assertEqual(info["subs"], "4.29M")
         self.assertTrue(info["avatar_url"].endswith("=s96-c-k-c0x00ffffff-no-rj"))
 
+    def test_parse_channel_page_new_header_layout(self):
+        page = (
+            '<meta property="og:title" content="TheVimeagen">'
+            '<meta property="og:image" content="https://yt3.example/abc=s900-c-k-c0x00ffffff-no-rj">'
+            '"subscriberCountText":{"accessibility":{"accessibilityData":{"label":"1.17 million subscribers"}},'
+            '"simpleText":"1.17M subscribers"}'
+            '{"text":{"content":"92.7K155"},"accessibilityLabel":"92.7 thousand subscribers, 155 videos"}'
+        )
+        self.assertEqual(youtube.parse_channel_page(page, "UCx")["subs"], "92.7K")
+        small = page.replace("92.7 thousand subscribers", "950 subscribers")
+        self.assertEqual(youtube.parse_channel_page(small, "UCx")["subs"], "950")
+
     def test_slug(self):
         self.assertEqual(youtube.slug("Adam Marczak - Azure for Everyone"), "adam-marczak-azure-for-everyone")
         self.assertEqual(youtube.slug("李子柒 Liziqi"), "liziqi")
