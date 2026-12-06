@@ -11,30 +11,39 @@
       "rating": "R",
       "genres": {
         "en": [
+          "Crime",
           "Drama"
         ],
         "zh": [
+          "Crime",
           "Drama"
         ],
         "es": [
+          "Crimen",
           "Drama"
         ],
         "pt": [
+          "Crime",
           "Drama"
         ],
         "fr": [
+          "Crime & Thriller",
           "Drame"
         ],
         "de": [
+          "Krimi",
           "Drama"
         ],
         "it": [
+          "Giallo",
           "Drammatico"
         ],
         "ja": [
+          "犯罪",
           "ドラマ"
         ],
         "ko": [
+          "범죄",
           "드라마"
         ]
       },
@@ -82,26 +91,18 @@
       "trailer": "NmzuHjWmXOc",
       "offers": [
         {
-          "type": "stream",
-          "service": "AMC",
-          "icon": "/movies/services/amc.webp",
-          "url": "https://www.amc.com/movies/the-shawshank-redemption--1060531",
+          "type": "free",
+          "service": "Tubi TV",
+          "icon": "/movies/services/tubitv.webp",
+          "url": "https://tubitv.com/movies/602430",
           "price": null,
-          "quality": "HD"
+          "quality": "SD"
         },
         {
-          "type": "stream",
-          "service": "AMC+ Roku Premium Channel",
-          "icon": "/movies/services/rokuchannelamcplus.webp",
-          "url": "https://app.roku.com/details/f1afea9cbac9535f8c7723a30b2a4d5c/the-shawshank-redemption?source=bing",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDIyNzE",
+          "type": "free",
+          "service": "YouTube Free",
+          "icon": "/movies/services/youtubefree.webp",
+          "url": "https://www.youtube.com/watch?v=VrRr3sUmC18",
           "price": null,
           "quality": "HD"
         },
@@ -133,7 +134,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-shawshank-redemption-1994?utm_content=5d7768248a7581001f12bc77&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-shawshank-redemption-1994?catalog=1&utm_content=5d7768248a7581001f12bc77&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -149,8 +150,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0C2WL7QMW?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$13.70",
+          "url": "https://www.amazon.com/dp/B01MYZTLIY?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$9.70",
           "quality": "DVD"
         },
         {
@@ -166,7 +167,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-shawshank-redemption/umc.cmc.459n4f98t82t8ommdoa7ebnny?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A282875479",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -182,11 +183,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Shawshank-Redemption/9089",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Fight Club",
@@ -322,8 +323,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B002M2T1RM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$15.70",
+          "url": "https://www.amazon.com/dp/B002LE87R6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$18.93",
           "quality": "BLURAY"
         },
         {
@@ -339,7 +340,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/fight-club/umc.cmc.70dbl3043tb6ealg0u12k1pih?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A290531770",
-          "price": "$19.99",
+          "price": "$4.99",
           "quality": "4K"
         },
         {
@@ -355,11 +356,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Fight-Club/7955",
-          "price": "$19.99",
+          "price": "$5.00",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Breakfast Club",
@@ -451,38 +452,6 @@
       "trailer": "BSXBvor47Zs",
       "offers": [
         {
-          "type": "free",
-          "service": "YouTube Free",
-          "icon": "/movies/services/youtubefree.webp",
-          "url": "https://www.youtube.com/watch?v=__P7OBLo9NI",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com/us/movie/the-breakfast-club/umc.cmc.1gjwhsujjtm7lpbghuwru7l6m?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/the-breakfast-club--1055114",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Amazon Channel",
-          "icon": "/movies/services/amazonamcplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.29d2463c-29d4-4bdd-b2bf-8c0f4cb9fb8d",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "stream",
           "service": "YouTube TV",
           "icon": "/movies/services/youtubetv.webp",
@@ -526,9 +495,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00TF7KZ90?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.99",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B0027G7PVC?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$5.19",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -563,7 +532,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Inception",
@@ -673,6 +642,14 @@
       "trailer": "YoHD9XEInc0",
       "offers": [
         {
+          "type": "free",
+          "service": "VIX ",
+          "icon": "/movies/services/vixtv.webp",
+          "url": "https://vix.com/es-es/detail/video-4943327",
+          "price": null,
+          "quality": "HD"
+        },
+        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -700,7 +677,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/inception-2010?utm_content=5d77685333f255001e852e11&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/inception-2010?catalog=1&utm_content=5d77685333f255001e852e11&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -716,9 +693,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B015S4DRK2?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$4.25",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B0050ICLCM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$22.22",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -733,7 +710,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/inception/umc.cmc.6loas01ow0w4lkatxxloz7a6e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A400763833",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -749,19 +726,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Inception/182168",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
-        },
-        {
-          "type": "buy",
-          "service": "GRUV",
-          "icon": "/movies/services/gruv.webp",
-          "url": "https://gruv.com/products/inception-blu-ray-_1000584510",
-          "price": "$11.99",
-          "quality": "BLURAY"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Gladiator",
@@ -835,7 +804,7 @@
         "es": "En el año 180, el Imperio Romano domina todo el mundo conocido. Tras una gran victoria sobre los bárbaros del norte, el anciano emperador Marco Aurelio decide transferir el poder a Máximo, bravo general de sus ejércitos y hombre de inquebrantable lealtad al imperio. Pero su hijo Cómodo, que aspiraba al trono, no lo acepta y trata de asesinar a Máximo.",
         "pt": "Maximo, um general das legiões romanas, é querido por todos e o favorito do imperador Marco Aurélio, que o elege como sucessor, pondo de lado o próprio filho, o invejoso e cruel Cómodo. Movido pelo ódio, ele mata o pai, toma o poder e decide banir Maximo, condenando-o à morte e matando a sua família. Mas a vida dá voltas e Máximo voltará a Roma como gladiador em busca de vingança.",
         "fr": "Le général romain Maximus est le plus fidèle soutien de l'empereur Marc Aurèle, qu'il a conduit de victoire en victoire avec une bravoure et un dévouement exemplaires. Jaloux du prestige de Maximus, et plus encore de l'amour que lui voue l'empereur, le fils de Marc Aurèle, Commode, s'arroge brutalement le pouvoir, puis ordonne l'arrestation du général et son exécution. Maximus échappe à ses assassins mais ne peut empêcher le massacre de sa famille. Capturé par un marchand d'esclaves, il devient gladiateur et prépare sa vengeance.",
-        "de": "Der gefeierte römische Feldherr Maximus wird vom sterbenden Kaiser Marcus Aurelius gebeten, seine Nachfolge anzutreten. Um dies zu verhindern, tötet Aurelius’ Sohn seinen Vater und ordnet die Exekution von Maximus und seiner Familie an. Maximus gelingt die Flucht. Verwundet wird er von einem Sklavenhändler gefangen genommen und muss sich fortan als Gladiator beweisen. Als Kampfmaschine hat er schließlich nur noch ein Ziel: Rache an seinem Peiniger zu nehmen …",
+        "de": "Er sollte dem Kaiser auf den Thron folgen, doch stattdessen wird der römische General vom machthungrigen Sohn des verstorbenen Herrschers zum Tode verdammt.",
         "it": "Dopo una vittoria contro i Britanni l'imperatore Marco Aurelio, che disprezza il figlio Commodo, decide che il suo successore sarà il generale Massimo, uomo straordinario, amato da tutti. Ma Commodo uccide il padre e ordina la morte del generale e della sua famiglia. Massimo fugge in Africa, diventa gladiatore, torna a Roma dove si fa riconoscere. Diventa l'eroe del Colosseo, idolatrato dal popolo. Tanto che lo stesso Commodo non può farlo uccidere. Lo sfida a un duello nell'arena, dopo averlo vigliaccamente ferito. Massimo uccide finalmente l'orrendo imperatore.",
         "ja": "リドリー・スコット監督が放つスペクタクル活劇。古代ローマ帝国を舞台に、陰謀に陥れられた英雄騎士の死闘をダイナミックに描く。西暦180年、皇帝に絶大な信頼を置かれていた歴戦の勇者マキシマスは、次期皇帝の任を依頼される。しかしその晩、皇帝は息子によって暗殺。罠にはまったマキシマスは、処刑の危機に陥る。",
         "ko": "죽을 날이 머지않은 황제 마르쿠스 아우렐리우스는 막시무스를 총애하여 아들이 아닌 그에게 권력을 넘겨주기로 한다. 황제의 아들 코모두스는 이에 질투와 분노를 느껴 황제를 살해한다. 왕좌를 이어받은 코모두스는 막시무스와 그의 가족을 죽이라고 명령한다. 가족을 모두 잃고 겨우 살아남은 막시무스는 노예로 전락하고, 투기장의 검투사가 된다. 그에게 남은 건 오직 황제 코모두스에 대한 복수 뿐. 검투사로서 매 경기마다 승리로 이끌면서 살아남자 그의 명성은 날로 높아 간다. 그러던 어느 날 오래 전 사랑했던 황제의 누이 루실라를 다시 만나게 되는데..."
@@ -852,22 +821,6 @@
       },
       "trailer": "P5ieIbInFpg",
       "offers": [
-        {
-          "type": "free",
-          "service": "Fandango at Home Free",
-          "icon": "/movies/services/vudufree.webp",
-          "url": "https://athome.fandango.com/content/browse/details/Gladiator/17075",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "free",
-          "service": "Kanopy",
-          "icon": "/movies/services/kanopy.webp",
-          "url": "https://www.kanopy.com/product/justwatch-15049372",
-          "price": null,
-          "quality": "HD"
-        },
         {
           "type": "stream",
           "service": "Kanopy",
@@ -918,6 +871,22 @@
         },
         {
           "type": "stream",
+          "service": "Peacock Premium",
+          "icon": "/movies/services/peacocktv.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/gladiator/ee0889ae-2fd9-39d5-89c4-141d46a7bf70",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Peacock Premium Plus",
+          "icon": "/movies/services/peacocktvpremium.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/gladiator/ee0889ae-2fd9-39d5-89c4-141d46a7bf70",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "YouTube TV",
           "icon": "/movies/services/youtubetv.webp",
           "url": "https://tv.youtube.com/browse/UCq1-MD8ttC6_jtzKBehcK6w",
@@ -928,8 +897,8 @@
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ddc039e3-a01f-4530-b91e-014a7846926b",
-          "price": "$4.99",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e3127a26-c4a9-4dd0-9491-afdae2effd54",
+          "price": "$5.66",
           "quality": "4K"
         },
         {
@@ -960,7 +929,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/gladiator-2000?utm_content=5d7768257228e5001f1dcccb&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/gladiator-2000?catalog=1&utm_content=5d7768257228e5001f1dcccb&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -976,16 +945,16 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B01M7SPZGG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.59",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B079ZS9M3T?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$16.95",
+          "quality": "BLURAY_4K"
         },
         {
           "type": "buy",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e3127a26-c4a9-4dd0-9491-afdae2effd54",
-          "price": "$4.99",
+          "price": "$5.99",
           "quality": "4K"
         },
         {
@@ -993,7 +962,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A397380075",
-          "price": "$4.99",
+          "price": "$16.99",
           "quality": "4K"
         },
         {
@@ -1009,11 +978,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Gladiator-Extended-Edition-/662439",
-          "price": "$5.00",
+          "price": "$16.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -1165,7 +1134,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-2001?utm_content=5d7768248a7581001f12bc70&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-fellowship-of-the-ring-2001?catalog=1&utm_content=5d7768248a7581001f12bc70&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -1181,8 +1150,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B003VD2QAU?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$11.25",
+          "url": "https://www.amazon.com/dp/B00FWPI1E0?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$9.89",
           "quality": "BLURAY"
         },
         {
@@ -1198,7 +1167,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-lord-of-the-rings-the-fellowship-of-the-ring/umc.cmc.29au6l8rcr4g5zhuwcx0euri1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A291360661",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -1214,11 +1183,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Lord-of-the-Rings-The-Fellowship-of-the-Ring/26084",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Lord of the Rings: The Two Towers",
@@ -1226,7 +1195,7 @@
       "imdb": "tt0167261",
       "justwatch_id": "tm115982",
       "poster": "/movies/posters/the-lord-of-the-rings-the-two-towers-2002.webp",
-      "runtime": 180,
+      "runtime": 179,
       "rating": "PG-13",
       "genres": {
         "en": [
@@ -1370,7 +1339,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-two-towers-2002?utm_content=5d776824f59e580021897860&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-two-towers-2002?catalog=1&utm_content=5d776824f59e580021897860&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -1395,7 +1364,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-lord-of-the-rings-the-two-towers/umc.cmc.6vre5k3uptb2mrfml73kd9veg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A297473704",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -1411,11 +1380,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Lord-of-the-Rings-The-Two-Towers-Extended-Edition-/201681",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Lord of the Rings: The Return of the King",
@@ -1567,7 +1536,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-return-of-the-king-2003?utm_content=5d7768248a7581001f12bc73&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-lord-of-the-rings-the-return-of-the-king-2003?catalog=1&utm_content=5d7768248a7581001f12bc73&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -1584,7 +1553,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B0000D9BF6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.98",
+          "price": "$9.99",
           "quality": "DVD"
         },
         {
@@ -1600,7 +1569,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-lord-of-the-rings-return-of-the-king/umc.cmc.57s6i23z9ry0zsgwwc2mxjqi6?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A297709333",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -1616,11 +1585,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Lord-of-the-Rings-The-Return-of-the-King-Extended-Edition-/201683",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Titanic",
@@ -1721,11 +1690,35 @@
         },
         {
           "type": "free",
+          "service": "Tubi TV",
+          "icon": "/movies/services/tubitv.webp",
+          "url": "https://tubitv.com/movies/457982",
+          "price": null,
+          "quality": "SD"
+        },
+        {
+          "type": "free",
           "service": "YouTube Free",
           "icon": "/movies/services/youtubefree.webp",
           "url": "https://www.youtube.com/watch?v=QnmMjj9e2Dc",
           "price": null,
           "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Apple TV",
+          "icon": "/movies/services/appletvplus.webp",
+          "url": "https://tv.apple.com/us/movie/titanic/umc.cmc.2xfg89gkgo2469x0985e0eqq7?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+          "price": null,
+          "quality": "4K"
+        },
+        {
+          "type": "stream",
+          "service": "Apple TV Amazon Channel",
+          "icon": "/movies/services/amazonappletvplus.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.cc3a9e85-fc62-4afb-9803-3752d9a7f6c7",
+          "price": null,
+          "quality": "4K"
         },
         {
           "type": "stream",
@@ -1795,7 +1788,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/titanic-1997?utm_content=5d776d10ad5437001f7cc065&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/titanic-1997?catalog=1&utm_content=5d776d10ad5437001f7cc065&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -1820,7 +1813,7 @@
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.07ae3b06-c5b1-4fef-8bc7-e41f5b5742b9",
-          "price": "$4.99",
+          "price": "$16.99",
           "quality": "HD"
         },
         {
@@ -1828,7 +1821,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/titanic/umc.cmc.2xfg89gkgo2469x0985e0eqq7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A545892907",
-          "price": "$4.99",
+          "price": "$16.99",
           "quality": "4K"
         },
         {
@@ -1844,11 +1837,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Titanic/14430",
-          "price": "$5.00",
+          "price": "$16.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Forrest Gump",
@@ -1927,7 +1920,7 @@
       },
       "synopsis": {
         "en": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
-        "zh": "阿甘出生在美国南方阿拉巴马州一个闭塞的小镇，智商只有75，然而他的妈妈是一位性格坚强的女性，她常常鼓励阿甘要自强不息。阿甘像普通孩子一样上学，并认识了一生的朋友和挚爱珍妮。在珍妮和妈妈的爱护下，阿甘凭着自己出众的奔跑能力，开始了一生不停的奔跑。他先后成为橄榄球明星、越战英雄、乒乓球外交使者和亿万富翁，但始终忘不了珍妮。一次次匆匆的相聚与离别，更加深了阿甘对她的思念。有一天，阿甘收到珍妮的来信，他们终于又要见面……",
+        "zh": "一名温柔友善的男子经历了一系列不同寻常的事件，并总是积极乐观地鼓舞着身边的人。",
         "es": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
         "pt": "Através de três turbulentas décadas, Forrest cavalga numa cadeia de eventos que o levam da incapacidade física até ao estrelato no futebol, de herói do Vietnam a empresário de pesca de camarão, de honras na Casa Branca aos braços do seu verdadeiro amor. Forrest é o símbolo de uma era, um inocente à solta numa América que está a perder a sua inocência. O seu coração sabe o que o seu limitado QI não consegue saber. O seu compasso moral nunca balança. Os seus triunfos tornam-se numa inspiração para todos. Forrest Gump, é a história de uma vida.",
         "fr": "À Savannah, État de Géorgie, Forrest Gump, assis sur un banc public, livre à qui veut l’entendre, l’étrange récit de sa vie mouvementée sur trois décennies. Il naît dans un bourg de l’Alabama, affecté d’un quotient intellectuel inférieur à la moyenne et d’une paralysie partielle des jambes. Souvent raillé à l’école, le jeune Forrest se lie d’amitié avec Jenny. Propulsé de l'état d'handicapé physique à celui de vedette du football, de héros du Vietnam au roi de la crevette, des honneurs de la Maison Blanche au bonheur d'une histoire d'amour, Forrest est le symbole d'une époque, un candide dans une Amérique qui a perdu son innocence.",
@@ -1950,59 +1943,19 @@
       "offers": [
         {
           "type": "free",
-          "service": "YouTube Free",
-          "icon": "/movies/services/youtubefree.webp",
-          "url": "https://www.youtube.com/watch?v=22W83FgIX54",
+          "service": "Kanopy",
+          "icon": "/movies/services/kanopy.webp",
+          "url": "https://www.kanopy.com/product/justwatch-15187571",
           "price": null,
           "quality": "HD"
         },
         {
           "type": "stream",
-          "service": "AMC",
-          "icon": "/movies/services/amc.webp",
-          "url": "https://www.amc.com/movies/forrest-gump--1010507",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV000398520000?irmp=1206980&irad=599309",
           "price": null,
           "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/forrest-gump--1010507",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Amazon Channel",
-          "icon": "/movies/services/amazonamcplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Apple TV",
-          "icon": "/movies/services/appletvplus.webp",
-          "url": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "4K"
-        },
-        {
-          "type": "stream",
-          "service": "Apple TV Amazon Channel",
-          "icon": "/movies/services/amazonappletvplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a75bbfef-d811-4fcc-9b4c-192e2fc43b28",
-          "price": null,
-          "quality": "4K"
         },
         {
           "type": "stream",
@@ -2088,7 +2041,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/forrest-gump-1994?utm_content=5d7768294de0ee001fcc9261&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/forrest-gump-1994?catalog=1&utm_content=5d7768294de0ee001fcc9261&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -2104,9 +2057,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00UGPI9YS?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$5.99",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B07NRLKDRQ?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$19.95",
+          "quality": "BLURAY_4K"
         },
         {
           "type": "buy",
@@ -2121,7 +2074,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A314029341",
-          "price": "$4.99",
+          "price": "$16.99",
           "quality": "4K"
         },
         {
@@ -2137,11 +2090,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Forrest-Gump/22436",
-          "price": "$5.00",
+          "price": "$16.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-30"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Sixteen Candles",
@@ -2308,7 +2261,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-hughes/3620992",
+          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-john-hughes/3620992",
           "price": "$31.99",
           "quality": "DVD"
         },
@@ -2321,7 +2274,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Weird Science",
@@ -2449,7 +2402,7 @@
           "type": "stream",
           "service": "AMC+ Roku Premium Channel",
           "icon": "/movies/services/rokuchannelamcplus.webp",
-          "url": "https://app.roku.com/details/70a25fdf79775023995aeaad0e514425/weird-science?source=bing",
+          "url": "https://app.roku.com/details/70a25fdf79775023995aeaad0e514425/weird-science-1985?source=bing",
           "price": null,
           "quality": "HD"
         },
@@ -2550,7 +2503,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Real Genius",
@@ -2558,7 +2511,7 @@
       "imdb": "tt0089886",
       "justwatch_id": "tm122993",
       "poster": "/movies/posters/real-genius-1985.webp",
-      "runtime": 108,
+      "runtime": 106,
       "rating": "PG",
       "genres": {
         "en": [
@@ -2668,14 +2621,6 @@
         },
         {
           "type": "stream",
-          "service": "fuboTV",
-          "icon": "/movies/services/fubotv.webp",
-          "url": "https://www.fubo.tv/welcome/program/MV000183490000?irmp=1206980&irad=599309",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "Philo",
           "icon": "/movies/services/philo.webp",
           "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDY3Njg",
@@ -2726,7 +2671,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/real-genius-1985?utm_content=5d77683b4de0ee001fcccc05&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/real-genius-1985?catalog=1&utm_content=5d77683b4de0ee001fcccc05&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -2751,7 +2696,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/real-genius/umc.cmc.4lnk8xi4mxsbca5rb5jjhp1ok?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A263719250",
-          "price": "$7.99",
+          "price": "$12.99",
           "quality": "4K"
         },
         {
@@ -2771,7 +2716,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Road House",
@@ -2887,14 +2832,6 @@
           "quality": "HD"
         },
         {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDM3OTY",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -2922,7 +2859,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/road-house-1989?utm_content=5d776d17f617c90020185e57&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/road-house-1989?catalog=1&utm_content=5d776d17f617c90020185e57&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -2947,7 +2884,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/road-house/umc.cmc.2ha4cqzcxv4s5ovlbfamqfy33?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A610767486",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "HD"
         },
         {
@@ -2967,7 +2904,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Notebook",
@@ -3091,22 +3028,6 @@
           "quality": "HD"
         },
         {
-          "type": "stream",
-          "service": "fuboTV",
-          "icon": "/movies/services/fubotv.webp",
-          "url": "https://www.fubo.tv/welcome/program/MV001426430000?irmp=1206980&irad=599309",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDIxMTg",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -3134,7 +3055,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-notebook-2004?utm_content=5d776836999c64001ec2f707&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-notebook-2004?catalog=1&utm_content=5d776836999c64001ec2f707&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -3142,9 +3063,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000683VI4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$5.00",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B001N4KBA6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$9.04",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -3159,7 +3080,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-notebook/umc.cmc.2c4fe2l41ytc6uz845wyzxyb8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A595178029",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "HD"
         },
         {
@@ -3179,7 +3100,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "A River Runs Through It",
@@ -3262,14 +3183,6 @@
       "trailer": "OsIolBViUmc",
       "offers": [
         {
-          "type": "free",
-          "service": "Fawesome",
-          "icon": "/movies/services/fawesometv.webp",
-          "url": "https://fawesome.tv/movies/10862258/a-river-runs-through-it?utm_source=justwatch&utm_medium=feed",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "stream",
           "service": "Sony Pictures Core Amazon Channel",
           "icon": "/movies/services/amazonspcore.webp",
@@ -3305,7 +3218,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/a-river-runs-through-it-1992?utm_content=5d776824f54112001f5bbdda&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/a-river-runs-through-it-1992?catalog=1&utm_content=5d776824f54112001f5bbdda&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -3338,7 +3251,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/a-river-runs-through-it/umc.cmc.3l3gbb2mtw7hrpx0utejzf9p1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A263873023",
-          "price": "$7.99",
+          "price": "$12.99",
           "quality": "HD"
         },
         {
@@ -3358,7 +3271,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Wedding Crashers",
@@ -3518,7 +3431,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B000BKVQS4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$5.29",
+          "price": "$5.30",
           "quality": "DVD"
         },
         {
@@ -3541,8 +3454,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-wedding-crashers-david-dobkin/8490072",
-          "price": "$8.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-hall-pass-wedding-crashers-hall-pass-wedding-crashers/32125024",
+          "price": "$14.99",
           "quality": "DVD"
         },
         {
@@ -3554,7 +3467,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Evil Dead II",
@@ -3743,7 +3656,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Teen Wolf",
@@ -3860,14 +3773,6 @@
           "quality": "HD"
         },
         {
-          "type": "free",
-          "service": "YouTube Free",
-          "icon": "/movies/services/youtubefree.webp",
-          "url": "https://www.youtube.com/watch?v=RwJBWuCbxEA",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "stream",
           "service": "fuboTV",
           "icon": "/movies/services/fubotv.webp",
@@ -3887,7 +3792,7 @@
           "type": "stream",
           "service": "MGM Plus Roku Premium Channel",
           "icon": "/movies/services/rokuchannelepix.webp",
-          "url": "https://app.roku.com/details/5ac75f88471a511aa1aa8b14824ab27b/teen-wolf-1985?source=bing",
+          "url": "https://app.roku.com/details/5ac75f88471a511aa1aa8b14824ab27b/teen-wolf?source=bing",
           "price": null,
           "quality": "HD"
         },
@@ -3943,7 +3848,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/teen-wolf-1985?utm_content=5d776837961905001eb949b4&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/teen-wolf-1985?catalog=1&utm_content=5d776837961905001eb949b4&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -3975,7 +3880,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-teen-wolf-rod-daniel/3943869",
+          "url": "https://www.barnesandnoble.com/w/dvd-teen-wolf-daniel/3943869",
           "price": "$14.99",
           "quality": "DVD"
         },
@@ -3988,7 +3893,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Wolf of Wall Street",
@@ -4172,7 +4077,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-wolf-of-wall-street-2013?utm_content=5d77691c9ab54400214efcc8&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-wolf-of-wall-street-2013?catalog=1&utm_content=5d77691c9ab54400214efcc8&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -4181,7 +4086,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B00DGWRX90?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$7.84",
+          "price": "$7.74",
           "quality": "DVD"
         },
         {
@@ -4217,7 +4122,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-02"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Air",
@@ -4398,7 +4303,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Godfather",
@@ -4581,8 +4486,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0001NBNB6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$7.92",
+          "url": "https://www.amazon.com/dp/B005NWT0S8?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$29.22",
           "quality": "DVD"
         },
         {
@@ -4618,7 +4523,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Pulp Fiction",
@@ -4819,9 +4724,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B001AQT0Z4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$3.49",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B00005LKI2?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$19.50",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -4856,7 +4761,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Matrix",
@@ -5025,7 +4930,7 @@
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
           "url": "https://www.barnesandnoble.com/w/dvd-the-matrix-lilly-wachowski/3558310",
-          "price": "$11.89",
+          "price": "$24.49",
           "quality": "DVD"
         },
         {
@@ -5037,7 +4942,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Se7en",
@@ -5234,7 +5139,7 @@
           "quality": "BLURAY_4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "GoodFellas",
@@ -5308,7 +5213,7 @@
         "es": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
         "pt": "A história verídica da vida do gangster Henry Hill, desde os tempos da sua adolescência nas ruas de Nova Iorque até à sua terrível ascensão ao poder e consequente queda nos anos setenta.",
         "fr": "Brooklyn, dans les années 50. Depuis l'enfance, le jeune Henry Hill rêve de devenir gangster. À 16 ans, il se met en selle auprès de Paul Cicero, un caïd local, et commet ses premiers délits. Arrêté et interrogé, il refuse de parler et gagne ainsi le respect du milieu. À sa sortie de prison, il fait la connaissance de James Conway et de Tommy DeVito, deux truands d'une extrême violence, et se lance avec eux dans des trafics de grande envergure. Karen, une jeune bourgeoise qu'il courtise et finit par épouser, ne devine sa profession qu'après être passée devant l'officier d'état-civil. Grisé par le succès, Henry multiplie les coups les plus audacieux…",
-        "de": "Das ergreifende Mafia-Opus begleitet den Gangster Henry Hill, der davon träumte, es in der Familie weit zu bringen, und stattdessen im Zeugenschutzprogramm landete.",
+        "de": "Jimmy und Tommy können machen, was sie wollen. Sie sind Mitglieder der New Yorker Quartier-Mafia, brauchen auf niemanden Rücksicht zu nehmen und verdienen eine Menge Geld. Henry Hill ist von diesem Leben fasziniert und arbeitet daran, es ebenfalls führen zu können. Er wird in die Mafia aufgenommen und macht Karriere - schon bald organisiert er selbst Banküberfälle. Wer dabei im Weg steht, wird \"weggeräumt\", umgebracht. Dabei sind Jimmy und vor allem Tommy nicht zimperlich. Sie verstehen ihr Handwerk, einschließlich Mord, und kennen weder Pardon noch Gewissen...",
         "it": "Henry Hill, figlio di emigranti italo-irlandesi, fin da giovane entra a far parte della piccola mafia dei quartieri poveri di New York. Ma ben presto scopre la ferocia dei boss locali che usano chiamarsi fra di loro \"bravi ragazzi\"...",
         "ja": "ヘンリー・ヒル、1943年ブルックリン生まれ。大物ギャング、ポーリーのアジトで育った彼は、物心ついた頃からマフィアに憧れていた。やがて念願の\"グッドフェローズ\"の仲間となり、\"強奪\"専門のジミー、野心旺盛なチンピラ、トミーと共に犯罪に犯罪を重ねていく。が、麻薬に手を出したことから育ての親、ポーリーに見放され、さらにジミーたちが起こした600万ドル強奪事件を追うCIAの捜査の手もヘンリーに迫る。",
         "ko": "브루클린의 소년 헨리 힐은 동네를 장악한 마피아들의 돈과 위세에 매료되어, 평범한 직업 대신 그들의 심부름을 하며 자란다. 조직의 보호 아래 범죄를 배우는 그는 노련한 지미와 성미가 급한 토미를 만나 화물을 훔치고 장물을 거래하는 일에 깊이 빠져든다. 두려움보다 존경을 받는다고 믿게 된 헨리에게 특별 대접과 손쉬운 돈은 일상의 당연한 몫이 된다. 그가 만난 캐런도 처음에는 낯설어하던 세계의 화려함에 이끌려 결혼하고, 두 사람은 조직과 연결된 삶을 꾸린다. 그러나 친구들의 충성심이 모든 일을 해결해 주지는 않고, 순간적인 모욕과 분노가 감당하기 어려운 폭력으로 이어진다. 더 큰 돈을 향해 움직이는 헨리는 서로를 지켜준다는 약속이 욕심과 공포 앞에서도 유효한지 시험받는다."
@@ -5362,7 +5267,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B000LPS4BG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$4.49",
+          "price": "$11.99",
           "quality": "BLURAY"
         },
         {
@@ -5390,7 +5295,7 @@
           "quality": "DVD"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Silence of the Lambs",
@@ -5583,9 +5488,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00I3YZLKO?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$23.99",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B00005KISH?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$10.49",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -5607,7 +5512,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-the-silence-of-the-lambs-jonathan-demme/3620929",
+          "url": "https://www.barnesandnoble.com/w/dvd-the-silence-of-the-lambs-demme/3620929",
           "price": "$19.99",
           "quality": "DVD"
         },
@@ -5620,7 +5525,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Green Mile",
@@ -5764,9 +5669,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B09P46CRK3?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.00",
-          "quality": "BLURAY_4K"
+          "url": "https://www.amazon.com/dp/B0D23QSQ6D?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$19.99",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -5801,7 +5706,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Back to the Future",
@@ -5966,7 +5871,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Django Unchained",
@@ -6134,9 +6039,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B005LAIIJY?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$6.99",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B00OJ0WVCW?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$8.99",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -6163,7 +6068,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-04"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Memento",
@@ -6171,7 +6076,7 @@
       "imdb": "tt0209144",
       "justwatch_id": "tm19313",
       "poster": "/movies/posters/memento-2000.webp",
-      "runtime": 106,
+      "runtime": 113,
       "rating": "R",
       "genres": {
         "en": [
@@ -6371,7 +6276,7 @@
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.096901e2-eea9-42c9-9c61-53165a65fd54",
-          "price": "$5.99",
+          "price": "$3.99",
           "quality": "HD"
         },
         {
@@ -6431,7 +6336,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Raiders of the Lost Ark",
@@ -6565,7 +6470,7 @@
           "type": "stream",
           "service": "Paramount+ Roku Premium Channel",
           "icon": "/movies/services/rokuchannelparamountplus.webp",
-          "url": "https://app.roku.com/details/1fc271e16325539ea149fe77b9f2930a/raiders-of-the-lost-ark?source=bing",
+          "url": "https://app.roku.com/details/1fc271e16325539ea149fe77b9f2930a/indiana-jones-and-the-raiders-of-the-lost-ark?source=bing",
           "price": null,
           "quality": "HD"
         },
@@ -6661,7 +6566,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-indiana-jones-and-the-raiders-of-the-lost-ark-spielberg/3633639",
+          "url": "https://www.barnesandnoble.com/w/dvd-indiana-jones-raiders-of-the-lost-ark-steven-spielberg/3633639",
           "price": "$20.29",
           "quality": "DVD"
         },
@@ -6674,7 +6579,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Martian",
@@ -6846,7 +6751,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Inglourious Basterds",
@@ -6998,8 +6903,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B006HXQ5XA?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$7.00",
+          "url": "https://www.amazon.com/dp/B00J0VW4RC?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$9.80",
           "quality": "DVD"
         },
         {
@@ -7043,7 +6948,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Good Will Hunting",
@@ -7250,9 +7155,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B08F6JZ6FG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$8.14",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B08F6CG8MM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$9.09",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -7287,7 +7192,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Braveheart",
@@ -7508,7 +7413,7 @@
         }
       ],
       "mpa": "R",
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Requiem for a Dream",
@@ -7743,7 +7648,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Reservoir Dogs",
@@ -7956,7 +7861,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Up",
@@ -8101,9 +8006,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B001KVZ6FW?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$2.83",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B01JURU6RA?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$4.00",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -8138,7 +8043,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Full Metal Jacket",
@@ -8289,9 +8194,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B086GDBMJY?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$12.95",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B084WKXP77?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$14.99",
+          "quality": "BLURAY_4K"
         },
         {
           "type": "buy",
@@ -8326,7 +8231,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-12-05"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Die Hard",
@@ -8435,9 +8340,17 @@
         },
         {
           "type": "stream",
-          "service": "AMC",
-          "icon": "/movies/services/amc.webp",
-          "url": "https://www.amc.com/movies/die-hard--1033393",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV000231260000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "FXNow",
+          "icon": "/movies/services/fxnow.webp",
+          "url": "https://fxnow.fxnetworks.com/movies-and-specials/die-hard",
           "price": null,
           "quality": "HD"
         },
@@ -8448,14 +8361,6 @@
           "url": "https://www.hulu.com/watch/efc8250c-aeed-4ab7-a492-07064c826bc1",
           "price": null,
           "quality": "4K"
-        },
-        {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDI4Mjg",
-          "price": null,
-          "quality": "HD"
         },
         {
           "type": "stream",
@@ -8494,7 +8399,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/630528069X?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$1.88",
+          "price": "$6.76",
           "quality": "DVD"
         },
         {
@@ -8526,11 +8431,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Die-Hard/7652",
-          "price": "$19.99",
+          "price": "$9.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "A Clockwork Orange",
@@ -8538,7 +8443,7 @@
       "imdb": "tt0066921",
       "justwatch_id": "tm11500",
       "poster": "/movies/posters/a-clockwork-orange-1971.webp",
-      "runtime": 136,
+      "runtime": 137,
       "rating": "R",
       "genres": {
         "en": [
@@ -8623,22 +8528,6 @@
       "offers": [
         {
           "type": "stream",
-          "service": "Cinemax Amazon Channel",
-          "icon": "/movies/services/amazoncinemax.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.06a9f6d1-45d1-ad9b-d7ee-8b91320da6ae",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Cinemax Apple TV channel",
-          "icon": "/movies/services/appletvcinemax.webp",
-          "url": "https://tv.apple.com/us",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "HBO Max",
           "icon": "/movies/services/max.webp",
           "url": "https://play.hbomax.com/show/52251185-23d4-4942-8d37-aa8dad2d8d32?utm_source=universal_search",
@@ -8706,7 +8595,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/a-clockwork-orange/umc.cmc.3ldbiqqnpx3d6bd8eknxioyaf?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1578813601",
-          "price": "$12.99",
+          "price": "$7.99",
           "quality": "4K"
         },
         {
@@ -8734,7 +8623,7 @@
           "quality": "BLURAY"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Jurassic Park",
@@ -8746,39 +8635,30 @@
       "rating": "PG-13",
       "genres": {
         "en": [
-          "Action & Adventure",
           "Science-Fiction"
         ],
         "zh": [
-          "Action & Adventure",
           "Science-Fiction"
         ],
         "es": [
-          "Acción & Aventura",
           "Ciencia ficción"
         ],
         "pt": [
-          "Ação & Aventura",
           "Ficção Científica"
         ],
         "fr": [
-          "Action & Aventure",
           "Science-Fiction"
         ],
         "de": [
-          "Action & Abenteuer",
           "Science-Fiction"
         ],
         "it": [
-          "Azione e Avventura",
           "Fantascienza"
         ],
         "ja": [
-          "アクション",
           "サイエンスフィクション"
         ],
         "ko": [
-          "액션",
           "SF"
         ]
       },
@@ -8827,25 +8707,17 @@
       "offers": [
         {
           "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDIxMTY",
+          "service": "Peacock Premium",
+          "icon": "/movies/services/peacocktv.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/jurassic-park/3991271c-4aa9-303e-ac93-3de6656aa9ce",
           "price": null,
           "quality": "HD"
         },
         {
           "type": "stream",
-          "service": "Starz",
-          "icon": "/movies/services/starz.webp",
-          "url": "https://www.starz.com/us/en/movies/43795",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Starz Amazon Channel",
-          "icon": "/movies/services/amazonstarz.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.10bd8e93-8e03-4582-a89d-20338c9f0788",
+          "service": "Peacock Premium Plus",
+          "icon": "/movies/services/peacocktvpremium.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/jurassic-park/57cf13d4-8782-3acb-bc16-3cf244f8b9be",
           "price": null,
           "quality": "HD"
         },
@@ -8902,7 +8774,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B00TV2QMB4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.85",
+          "price": "$8.69",
           "quality": "DVD"
         },
         {
@@ -8918,7 +8790,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/jurassic-park/umc.cmc.3bp8rj8ab9otj4ug279xhib2f?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A452283395",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -8938,7 +8810,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Sixth Sense",
@@ -9081,9 +8953,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0DG394MP3?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$23.99",
-          "quality": "BLURAY_4K"
+          "url": "https://www.amazon.com/dp/B01DOQA1WI?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$29.10",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -9098,7 +8970,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-sixth-sense/umc.cmc.2j3fje2s0rh78ius1k1kil5tr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A792925493",
-          "price": "$4.99",
+          "price": "$17.99",
           "quality": "4K"
         },
         {
@@ -9118,7 +8990,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Casino",
@@ -9126,7 +8998,7 @@
       "imdb": "tt0112641",
       "justwatch_id": "tm16195",
       "poster": "/movies/posters/casino-1995.webp",
-      "runtime": 178,
+      "runtime": 179,
       "rating": "R",
       "genres": {
         "en": [
@@ -9270,7 +9142,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/0783225792?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.87",
+          "price": "$5.49",
           "quality": "DVD"
         },
         {
@@ -9286,7 +9158,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/casino/umc.cmc.380lsgqwg7rir3c5pjon7hzl8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A279832976",
-          "price": "$7.99",
+          "price": "$12.99",
           "quality": "4K"
         },
         {
@@ -9314,7 +9186,7 @@
           "quality": "BLURAY"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "A Beautiful Mind",
@@ -9322,44 +9194,35 @@
       "imdb": "tt0268978",
       "justwatch_id": "tm46003",
       "poster": "/movies/posters/a-beautiful-mind-2001.webp",
-      "runtime": 136,
+      "runtime": 130,
       "rating": "PG-13",
       "genres": {
         "en": [
-          "Drama",
-          "Romance"
+          "Drama"
         ],
         "zh": [
-          "Drama",
-          "Romance"
+          "Drama"
         ],
         "es": [
-          "Drama",
-          "Romance"
+          "Drama"
         ],
         "pt": [
-          "Drama",
-          "Romance"
+          "Drama"
         ],
         "fr": [
-          "Drame",
-          "Comédie Romantique"
+          "Drame"
         ],
         "de": [
-          "Drama",
-          "Romantik"
+          "Drama"
         ],
         "it": [
-          "Drammatico",
-          "Romantico"
+          "Drammatico"
         ],
         "ja": [
-          "ドラマ",
-          "ロマンス"
+          "ドラマ"
         ],
         "ko": [
-          "드라마",
-          "로맨스"
+          "드라마"
         ]
       },
       "directors": [
@@ -9405,14 +9268,6 @@
       },
       "trailer": "9wZM7CQY130",
       "offers": [
-        {
-          "type": "stream",
-          "service": "Wonder Project Amazon Channel",
-          "icon": "/movies/services/amazonwonderproject.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a3d64e65-dd9c-4dac-99ab-f0a51fb00d90",
-          "price": null,
-          "quality": "HD"
-        },
         {
           "type": "rent",
           "service": "Amazon Video",
@@ -9466,14 +9321,14 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/a-beautiful-mind/umc.cmc.2iqk0c0jh9ocfk2jtv2yda0k1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A324270794",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-a-beautiful-mind-ron-howard/6052924",
+          "url": "https://www.barnesandnoble.com/w/dvd-a-beautiful-mind-25th-anniversary-ron-howard/6052924",
           "price": "$8.99",
           "quality": "DVD"
         },
@@ -9489,12 +9344,12 @@
           "type": "buy",
           "service": "GRUV",
           "icon": "/movies/services/gruv.webp",
-          "url": "https://gruv.com/products/a-beautiful-mind-dvd-_61030265",
+          "url": "https://gruv.com/products/a-beautiful-mind-blu-ray-_61116264",
           "price": "$7.99",
-          "quality": "DVD"
+          "quality": "BLURAY"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Catch Me If You Can",
@@ -9587,30 +9442,6 @@
       "offers": [
         {
           "type": "free",
-          "service": "Hoopla",
-          "icon": "/movies/services/hoopla.webp",
-          "url": "https://www.hoopladigital.com/title/18153321?utm_source=justwatch",
-          "price": null,
-          "quality": "SD"
-        },
-        {
-          "type": "free",
-          "service": "Kanopy",
-          "icon": "/movies/services/kanopy.webp",
-          "url": "https://www.kanopy.com/product/justwatch-16059305",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "free",
-          "service": "Tubi TV",
-          "icon": "/movies/services/tubitv.webp",
-          "url": "https://tubitv.com/movies/506391",
-          "price": null,
-          "quality": "SD"
-        },
-        {
-          "type": "free",
           "service": "YouTube Free",
           "icon": "/movies/services/youtubefree.webp",
           "url": "https://www.youtube.com/watch?v=AZ2wdVcIgAc",
@@ -9619,9 +9450,25 @@
         },
         {
           "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV001296160000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "MGM Plus",
           "icon": "/movies/services/epix.webp",
           "url": "https://www.mgmplus.com/movie/catch-me-if-you-can-2002",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "MGM+ Amazon Channel",
+          "icon": "/movies/services/amazonepix.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22ff5bc0-0939-4dfa-9692-c170749324d8",
           "price": null,
           "quality": "HD"
         },
@@ -9654,6 +9501,14 @@
           "service": "Paramount+ Roku Premium Channel",
           "icon": "/movies/services/rokuchannelparamountplus.webp",
           "url": "https://app.roku.com/details/5ba5a5eeedac594a95902d3381d05b56/catch-me-if-you-can-2002?source=bing",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NTE3NDg",
           "price": null,
           "quality": "HD"
         },
@@ -9709,8 +9564,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0B5PW4F46?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$14.95",
+          "url": "https://www.amazon.com/dp/B0074GV1C4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$17.13",
           "quality": "BLURAY"
         },
         {
@@ -9718,7 +9573,7 @@
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22ff5bc0-0939-4dfa-9692-c170749324d8",
-          "price": "$4.99",
+          "price": "$5.99",
           "quality": "HD"
         },
         {
@@ -9726,7 +9581,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/catch-me-if-you-can/umc.cmc.4p199eelws0o5vx6uwrsendqv?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A315299220",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -9742,11 +9597,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Catch-Me-if-You-Can/32708",
-          "price": "$5.00",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Trainspotting",
@@ -9881,7 +9736,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/trainspotting-1996?utm_content=5d7768276f4521001ea98f74&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/trainspotting-1996?catalog=1&utm_content=5d7768276f4521001ea98f74&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -9889,8 +9744,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000TJBNFI?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$19.00",
+          "url": "https://www.amazon.com/dp/B0002U8NQ6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$74.00",
           "quality": "DVD"
         },
         {
@@ -9926,7 +9781,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Hacksaw Ridge",
@@ -10028,30 +9883,6 @@
       "offers": [
         {
           "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com/us/movie/hacksaw-ridge/umc.cmc.62aqgczvqwoqyzv1vwv8er5wr?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/hacksaw-ridge--1063373",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Amazon Channel",
-          "icon": "/movies/services/amazonamcplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e23999c8-ec8b-4598-8c4c-578b526970a6",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "Angel Studios",
           "icon": "/movies/services/angel.webp",
           "url": "https://www.angel.com/title/movie/bd1e52c7-58b4-46b6-90bb-077cfa16dfdd?utm_source=catalog_feed",
@@ -10063,30 +9894,6 @@
           "service": "Lionsgate+ Amazon Channel",
           "icon": "/movies/services/amazonlionsgateplus.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e23999c8-ec8b-4598-8c4c-578b526970a6",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Peacock Premium",
-          "icon": "/movies/services/peacocktv.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/hacksaw-ridge/d889852f-9742-3bf9-ba0e-26a92fe9b9c0",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Peacock Premium Plus",
-          "icon": "/movies/services/peacocktvpremium.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/hacksaw-ridge/d889852f-9742-3bf9-ba0e-26a92fe9b9c0",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NTgxMjI",
           "price": null,
           "quality": "HD"
         },
@@ -10159,11 +9966,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/Hacksaw-Ridge/836699",
-          "price": "$5.00",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Fargo",
@@ -10337,22 +10144,6 @@
         },
         {
           "type": "stream",
-          "service": "Peacock Premium",
-          "icon": "/movies/services/peacocktv.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/fargo/e8cf539e-1b21-326b-ba4b-ec116eb61504",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Peacock Premium Plus",
-          "icon": "/movies/services/peacocktvpremium.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/fargo/e8cf539e-1b21-326b-ba4b-ec116eb61504",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "Philo",
           "icon": "/movies/services/philo.webp",
           "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDg1OTg",
@@ -10387,7 +10178,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/fargo-1996?utm_content=5d7768246f4521001ea988b9&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/fargo-1996?catalog=1&utm_content=5d7768246f4521001ea988b9&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -10396,7 +10187,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/0792846427?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$7.31",
+          "price": "$8.00",
           "quality": "DVD"
         },
         {
@@ -10404,7 +10195,7 @@
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e124578c-b183-418b-b0cb-3b3065b5cfdf",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -10412,14 +10203,14 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/fargo/umc.cmc.46zwrnq6440y8iaj43gwm3v2d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A341289724",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-fargo-coen/3624231",
+          "url": "https://www.barnesandnoble.com/w/dvd-fargo-joel-coen/3624231",
           "price": "$25.89",
           "quality": "DVD"
         },
@@ -10430,9 +10221,17 @@
           "url": "https://athome.fandango.com/content/browse/details/Fargo/12414",
           "price": "$14.99",
           "quality": "4K"
+        },
+        {
+          "type": "buy",
+          "service": "GRUV",
+          "icon": "/movies/services/gruv.webp",
+          "url": "https://gruv.com/products/fargo-blu-ray-_1986502128",
+          "price": "$12.99",
+          "quality": "BLURAY"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Million Dollar Baby",
@@ -10524,14 +10323,6 @@
       "trailer": "5_RsHRmIRBY",
       "offers": [
         {
-          "type": "stream",
-          "service": "Paramount Plus Essential",
-          "icon": "/movies/services/paramountplusessential.webp",
-          "url": "https://www.paramountplus.com/movies/million-dollar-baby/Sm9HKor_hIodz6uSj2C785IcLYwSmPFX?searchReferral=publisher&source=search-feeds",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -10559,9 +10350,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00FWPQ82C?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$11.99",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B003FTM1IM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$8.99",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -10596,7 +10387,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Gone Girl",
@@ -10689,6 +10480,14 @@
       "offers": [
         {
           "type": "stream",
+          "service": "MGM Plus",
+          "icon": "/movies/services/epix.webp",
+          "url": "https://www.mgmplus.com/movie/gone-girl-2014",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "Paramount Plus Essential",
           "icon": "/movies/services/paramountplusessential.webp",
           "url": "https://www.paramountplus.com/movies/gone-girl/ALVE01M3WP3ZF8ED7RADAGAQFSP2HS?searchReferral=publisher&source=search-feeds",
@@ -10764,7 +10563,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/gone-girl/umc.cmc.60iqscr23rfe93khaawil8edc?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A917874539",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -10784,7 +10583,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Jaws",
@@ -10792,59 +10591,50 @@
       "imdb": "tt0073195",
       "justwatch_id": "tm123933",
       "poster": "/movies/posters/jaws-1975.webp",
-      "runtime": 120,
+      "runtime": 124,
       "rating": "PG",
       "genres": {
         "en": [
-          "Action & Adventure",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "zh": [
-          "Action & Adventure",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "es": [
-          "Acción & Aventura",
           "Drama",
           "Terror",
           "Misterio & Suspense"
         ],
         "pt": [
-          "Ação & Aventura",
           "Drama",
           "Terror",
           "Mistério & Thriller"
         ],
         "fr": [
-          "Action & Aventure",
           "Drame",
           "Horreur",
           "Mystère & Thriller"
         ],
         "de": [
-          "Action & Abenteuer",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "it": [
-          "Azione e Avventura",
           "Drammatico",
           "Orrore",
           "Thriller e Mistero"
         ],
         "ja": [
-          "アクション",
           "ドラマ",
           "ホラー",
           "スリラー"
         ],
         "ko": [
-          "액션",
           "드라마",
           "공포",
           "스릴러"
@@ -10945,9 +10735,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0F4D4P79Y?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$23.79",
-          "quality": "BLURAY_4K"
+          "url": "https://www.amazon.com/dp/B00MA5KL9I?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$8.99",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -10962,7 +10752,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/jaws/umc.cmc.2bz6csnv519zyivpg4qb9cgbn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A526768967",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -10982,7 +10772,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Rocky",
@@ -11091,65 +10881,25 @@
         },
         {
           "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com/us/movie/rocky/umc.cmc.s32qp1txtrpzqz861on1fjot?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/rocky--1054031",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Amazon Channel",
-          "icon": "/movies/services/amazonamcplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Paramount Plus Essential",
-          "icon": "/movies/services/paramountplusessential.webp",
-          "url": "https://www.paramountplus.com/movies/rocky/GRyB2ojHA0gxBNelHDutxobvlf9wtI45?searchReferral=publisher&source=search-feeds",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Paramount Plus Premium",
-          "icon": "/movies/services/paramountpluspremium.webp",
-          "url": "https://www.paramountplus.com/movies/rocky/GRyB2ojHA0gxBNelHDutxobvlf9wtI45?searchReferral=publisher&source=search-feeds",
+          "service": "HBO Max",
+          "icon": "/movies/services/max.webp",
+          "url": "https://play.hbomax.com/show/dab48683-4884-4356-8803-696415c468aa?utm_source=universal_search",
           "price": null,
           "quality": "4K"
         },
         {
           "type": "stream",
-          "service": "Paramount+ Amazon Channel",
-          "icon": "/movies/services/amazonparamountplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
+          "service": "HBO Max Amazon Channel",
+          "icon": "/movies/services/amazonhbomax.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.0db76fcf-9dbc-4f48-af36-d11aafc6ff90",
           "price": null,
-          "quality": "HD"
+          "quality": "4K"
         },
         {
           "type": "stream",
-          "service": "Paramount+ Roku Premium Channel",
-          "icon": "/movies/services/rokuchannelparamountplus.webp",
-          "url": "https://app.roku.com/details/e04fbb4fc17c5dcc8c96023ac42e31df/rocky?source=bing",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Philo",
-          "icon": "/movies/services/philo.webp",
-          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDI4MTk",
+          "service": "MGM Plus",
+          "icon": "/movies/services/epix.webp",
+          "url": "https://www.mgmplus.com/movie/rocky-1976",
           "price": null,
           "quality": "HD"
         },
@@ -11189,7 +10939,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/rocky-1976-1?utm_content=5d7768292e80df001ebdd261&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/rocky-1976-1?catalog=1&utm_content=5d7768292e80df001ebdd261&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -11197,9 +10947,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000ICM5MG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$8.19",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B013HOZGTK?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$3.00",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -11221,8 +10971,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-rocky-50th-anniversary-edition-john-g-avildsen/3623957",
-          "price": "$14.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-rocky-heavyweight-collection-rocky-heavyweight-collection-6-discs-blu-ray/27197876",
+          "price": "$39.99",
           "quality": "DVD"
         },
         {
@@ -11234,7 +10984,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Terminator",
@@ -11242,7 +10992,7 @@
       "imdb": "tt0088247",
       "justwatch_id": "tm163236",
       "poster": "/movies/posters/the-terminator-1984.webp",
-      "runtime": 107,
+      "runtime": 108,
       "rating": "R",
       "genres": {
         "en": [
@@ -11335,58 +11085,10 @@
       "trailer": "nGrW-OR2uDk",
       "offers": [
         {
-          "type": "free",
-          "service": "YouTube Free",
-          "icon": "/movies/services/youtubefree.webp",
-          "url": "https://www.youtube.com/watch?v=vrHeuwO5agw",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "stream",
-          "service": "Amazon Prime Video",
-          "icon": "/movies/services/amazonprime.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f",
-          "price": null,
-          "quality": "4K"
-        },
-        {
-          "type": "stream",
-          "service": "Amazon Prime Video with Ads",
-          "icon": "/movies/services/amazonprimevideowithads.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com/us/movie/the-terminator/umc.cmc.14nmbhqhdyj6b4dfol85fpoou?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+",
-          "icon": "/movies/services/amcplus.webp",
-          "url": "https://www.amcplus.com/movies/the-terminator--1054481",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Amazon Channel",
-          "icon": "/movies/services/amazonamcplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "AMC+ Roku Premium Channel",
-          "icon": "/movies/services/rokuchannelamcplus.webp",
-          "url": "https://app.roku.com/details/1ca4ff63d6b65ca59b6607c4fd152f3c/the-terminator?source=bing",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV000160240000?irmp=1206980&irad=599309",
           "price": null,
           "quality": "HD"
         },
@@ -11395,6 +11097,30 @@
           "service": "MGM Plus",
           "icon": "/movies/services/epix.webp",
           "url": "https://www.mgmplus.com/movie/the-terminator-1984",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "MGM Plus Roku Premium Channel",
+          "icon": "/movies/services/rokuchannelepix.webp",
+          "url": "https://app.roku.com/details/1ca4ff63d6b65ca59b6607c4fd152f3c/the-terminator?source=bing",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "MGM+ Amazon Channel",
+          "icon": "/movies/services/amazonepix.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.28a714d9-9c98-4a7b-ab30-9613fee0e89f",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Philo",
+          "icon": "/movies/services/philo.webp",
+          "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NDM3NzQ",
           "price": null,
           "quality": "HD"
         },
@@ -11434,7 +11160,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-terminator-1984?utm_content=5d776824151a60001f24a29e&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-terminator-1984?catalog=1&utm_content=5d776824151a60001f24a29e&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -11474,8 +11200,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-the-terminator-james-cameron/3619569",
-          "price": "$23.79",
+          "url": "https://www.barnesandnoble.com/w/dvd-terminator-james-cameron/3619569",
+          "price": "$14.99",
           "quality": "DVD"
         },
         {
@@ -11483,11 +11209,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Terminator/140350",
-          "price": "$14.99",
+          "price": "$5.00",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Big Lebowski",
@@ -11616,7 +11342,7 @@
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e8a9f700-aed6-c38f-8d98-c188a4115640",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -11624,7 +11350,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-big-lebowski/umc.cmc.3ev2yyf8c4chboxiibx165ysv?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A280338635",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -11644,7 +11370,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Platoon",
@@ -11656,38 +11382,47 @@
       "rating": "R",
       "genres": {
         "en": [
+          "Action & Adventure",
           "Drama",
           "War & Military"
         ],
         "zh": [
+          "Action & Adventure",
           "Drama",
           "War & Military"
         ],
         "es": [
+          "Acción & Aventura",
           "Drama",
           "Guerra"
         ],
         "pt": [
+          "Ação & Aventura",
           "Drama",
           "Guerra & Militar"
         ],
         "fr": [
+          "Action & Aventure",
           "Drame",
           "Film de guerre"
         ],
         "de": [
+          "Action & Abenteuer",
           "Drama",
           "Krieg & Militär"
         ],
         "it": [
+          "Azione e Avventura",
           "Drammatico",
           "Guerra"
         ],
         "ja": [
+          "アクション",
           "ドラマ",
           "戦争"
         ],
         "ko": [
+          "액션",
           "드라마",
           "전쟁"
         ]
@@ -11737,17 +11472,81 @@
       "offers": [
         {
           "type": "free",
-          "service": "Fawesome",
-          "icon": "/movies/services/fawesometv.webp",
-          "url": "https://fawesome.tv/movies/10866032/platoon-en-espaol?utm_source=justwatch&utm_medium=feed",
+          "service": "Amazon MX Player",
+          "icon": "/movies/services/amazonminitv.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253",
           "price": null,
           "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "Amazon Prime Video Free with Ads",
+          "icon": "/movies/services/amazonimdbtv.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "Fandango at Home Free",
+          "icon": "/movies/services/vudufree.webp",
+          "url": "https://athome.fandango.com/content/browse/details/Platoon/140297",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "Fawesome",
+          "icon": "/movies/services/fawesometv.webp",
+          "url": "https://fawesome.tv/movies/10728660/platoon?utm_source=justwatch&utm_medium=feed",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "Hoopla",
+          "icon": "/movies/services/hoopla.webp",
+          "url": "https://www.hoopladigital.com/title/12027200?utm_source=justwatch",
+          "price": null,
+          "quality": "SD"
         },
         {
           "type": "free",
           "service": "Kanopy",
           "icon": "/movies/services/kanopy.webp",
           "url": "https://www.kanopy.com/product/justwatch-11553211",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "The Roku Channel",
+          "icon": "/movies/services/rokuchannel.webp",
+          "url": "https://app.roku.com/details/27b6b97ee02e5cd9b6b31f682f6ca3f1/platoon?source=bing",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "free",
+          "service": "Tubi TV",
+          "icon": "/movies/services/tubitv.webp",
+          "url": "https://tubitv.com/movies/310145",
+          "price": null,
+          "quality": "SD"
+        },
+        {
+          "type": "stream",
+          "service": "Amazon Prime Video",
+          "icon": "/movies/services/amazonprime.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Amazon Prime Video with Ads",
+          "icon": "/movies/services/amazonprimevideowithads.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d1eafbf-daab-41d8-8197-f56aa62be253",
           "price": null,
           "quality": "HD"
         },
@@ -11819,7 +11618,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/platoon-1986?utm_content=5d7768275af944001f1f6dc6&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/platoon-1986?catalog=1&utm_content=5d7768275af944001f1f6dc6&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -11835,9 +11634,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000SOME9S?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$65.99",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B000HT2IEU?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$12.12",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -11852,7 +11651,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/platoon/umc.cmc.5ecv7yrex9ocne1t2dzpygy8n?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A268171320",
-          "price": "$4.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
@@ -11872,7 +11671,7 @@
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "Stand by Me",
@@ -11999,7 +11798,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/stand-by-me-1986?utm_content=5d7768242ec6b5001f6ba12a&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/stand-by-me-1986?catalog=1&utm_content=5d7768242ec6b5001f6ba12a&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -12007,9 +11806,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B009D9UJMS?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$35.03",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B0GVGXFFY2?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$24.99",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -12044,7 +11843,7 @@
           "quality": "HD"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Wizard of Oz",
@@ -12146,14 +11945,6 @@
       "offers": [
         {
           "type": "stream",
-          "service": "fuboTV",
-          "icon": "/movies/services/fubotv.webp",
-          "url": "https://www.fubo.tv/welcome/program/MV000087710000?irmp=1206980&irad=599309",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "HBO Max",
           "icon": "/movies/services/max.webp",
           "url": "https://play.hbomax.com/show/18a7f5a2-3f3a-4a62-a257-29136ac68dff?utm_source=universal_search",
@@ -12167,38 +11958,6 @@
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.758f239c-8787-4d09-96b2-2a59b0811989",
           "price": null,
           "quality": "4K"
-        },
-        {
-          "type": "stream",
-          "service": "TBS",
-          "icon": "/movies/services/tbs.webp",
-          "url": "https://www.tbs.com/movies/the-wizard-of-oz",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "TCM",
-          "icon": "/movies/services/tcm.webp",
-          "url": "https://www.tcm.com/watchtcm/titles/852",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "TNT",
-          "icon": "/movies/services/tnt.webp",
-          "url": "https://www.tntdrama.com/movies/the-wizard-of-oz",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "tru TV",
-          "icon": "/movies/services/trutv.webp",
-          "url": "https://www.trutv.com/movies/the-wizard-of-oz",
-          "price": null,
-          "quality": "HD"
         },
         {
           "type": "rent",
@@ -12228,7 +11987,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-wizard-of-oz-1939?utm_content=5d7768273c3c2a001fbcb130&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-wizard-of-oz-1939?catalog=1&utm_content=5d7768273c3c2a001fbcb130&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$2.99",
           "quality": "HD"
         },
@@ -12245,7 +12004,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B00000JS62?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$6.49",
+          "price": "$5.49",
           "quality": "DVD"
         },
         {
@@ -12261,15 +12020,15 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-wizard-of-oz/umc.cmc.3p71qm0cvb8vsh77ii5cukibs?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A320384447",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         },
         {
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-wizard-of-oz-75th-anniversary-wizard-of-oz-75th-anniversary/28426466",
-          "price": "$16.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-wizard-of-oz-75th-anniversary-n-a/26634186",
+          "price": "$11.89",
           "quality": "DVD"
         },
         {
@@ -12277,11 +12036,11 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Wizard-of-Oz/10464",
-          "price": "$7.99",
+          "price": "$14.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     },
     {
       "title": "The Truman Show",
@@ -12389,19 +12148,11 @@
           "quality": "HD"
         },
         {
-          "type": "free",
-          "service": "YouTube Free",
-          "icon": "/movies/services/youtubefree.webp",
-          "url": "https://www.youtube.com/watch?v=C3wRLV2TGPQ",
-          "price": null,
-          "quality": "HD"
-        },
-        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4fef4b7d-9ad9-4cbb-a79e-1ef700edc0f6",
-          "price": "$4.99",
+          "price": "$5.66",
           "quality": "4K"
         },
         {
@@ -12432,7 +12183,7 @@
           "type": "rent",
           "service": "Plex",
           "icon": "/movies/services/plex.webp",
-          "url": "https://watch.plex.tv/movie/the-truman-show-1998?utm_content=5d77686a0ab244002006d526&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
+          "url": "https://watch.plex.tv/movie/the-truman-show-1998?catalog=1&utm_content=5d77686a0ab244002006d526&utm_medium=deeplink&utm_source=justWatch-v2-catalog",
           "price": "$3.99",
           "quality": "HD"
         },
@@ -12448,16 +12199,16 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000LW7MCG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$19.98",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B0053C8D6S?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$24.49",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4fef4b7d-9ad9-4cbb-a79e-1ef700edc0f6",
-          "price": "$4.99",
+          "price": "$5.99",
           "quality": "4K"
         },
         {
@@ -12465,7 +12216,7 @@
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
           "url": "https://tv.apple.com/us/movie/the-truman-show/umc.cmc.3thpf98o5diknnctdycef69fu?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A311726400",
-          "price": "$4.99",
+          "price": "$16.99",
           "quality": "4K"
         },
         {
@@ -12481,12 +12232,12 @@
           "service": "Fandango At Home",
           "icon": "/movies/services/vudu.webp",
           "url": "https://athome.fandango.com/content/browse/details/The-Truman-Show/13653",
-          "price": "$5.00",
+          "price": "$16.99",
           "quality": "4K"
         }
       ],
-      "refreshed": "2026-11-29"
+      "refreshed": "2026-12-06"
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
