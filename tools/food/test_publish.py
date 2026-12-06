@@ -51,6 +51,11 @@ class TestCollection(unittest.TestCase):
         self.assertEqual(data["photos"], 4)
         self.assertEqual(data["base_url"], pub.BASE_URL)
 
+    def test_merge_drops_a_replaced_collection(self):
+        old = {"collections": [{"key": "2026-12-06-since-nov-15", "date": "2026-12-06", "sections": []}]}
+        data = pub.merge(old, pub.collection(MANIFEST, NAMES), ("2026-12-06-since-nov-15",))
+        self.assertEqual([c["key"] for c in data["collections"]], ["2026-11-15-everything-i-eat"])
+
     def test_merge_from_nothing(self):
         data = pub.merge(None, pub.collection(MANIFEST, NAMES))
         self.assertEqual((len(data["collections"]), data["photos"]), (1, 2))

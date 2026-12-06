@@ -69,9 +69,10 @@ def collection(manifest: dict, names: dict[str, dict]) -> dict:
     return out
 
 
-def merge(data: dict | None, col: dict) -> dict:
-    """data/food.json with `col` in place of any collection of the same key, newest date first."""
-    cols = [c for c in (data or {}).get("collections", []) if c["key"] != col["key"]] + [col]
+def merge(data: dict | None, col: dict, drop: tuple[str, ...] = ()) -> dict:
+    """data/food.json with `col` in place of any collection of the same key (and none of the `drop` keys,
+    for a collection the new one replaces), newest date first."""
+    cols = [c for c in (data or {}).get("collections", []) if c["key"] != col["key"] and c["key"] not in drop] + [col]
     cols.sort(key=lambda c: (c["date"], c["key"]), reverse=True)
     return {"base_url": BASE_URL, "photos": sum(len(i["items"]) for c in cols for i in c["sections"]), "collections": cols}
 
@@ -133,6 +134,7 @@ def main(argv=None) -> int:
     ap.add_argument("--src", help=f"gallery folder (default {LIBRARY}/<key>/)")
     ap.add_argument("--data-only", action="store_true", help="write data/food.json from files already built, no upload")
     ap.add_argument("--dry-run", action="store_true", help="show what would change; write and upload nothing")
+    ap.add_argument("--drop", action="append", default=[], help="collection key this one replaces (repeatable)")
     a = ap.parse_args(argv)
     src = fetch(a.src or f"{LIBRARY}/{a.key}/", a.key)
     manifest = json.loads((src / "manifest.json").read_text())
@@ -148,7 +150,7 @@ def main(argv=None) -> int:
              for k, r in names.items()}  # fmt: skip
     if not a.data_only:
         upload(out, a.key)
-    data = merge(json.loads(DATA.read_text()) if DATA.exists() else None, collection(manifest, names))
+    data = merge(json.loads(DATA.read_text()) if DATA.exists() else None, collection(manifest, names), tuple(a.drop))
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
     print(f"wrote {DATA.relative_to(REPO)}: {len(data['collections'])} collection(s), {data['photos']} photos")
     return 0
