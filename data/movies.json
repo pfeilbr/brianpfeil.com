@@ -1084,6 +1084,14 @@
       "offers": [
         {
           "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV001154490000?irmp=1206980&irad=599309",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "HBO Max",
           "icon": "/movies/services/max.webp",
           "url": "https://play.hbomax.com/show/fb9f961f-6302-4776-91d7-f1b7a69fb61d?utm_source=universal_search",
@@ -2261,7 +2269,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-john-hughes/3620992",
+          "url": "https://www.barnesandnoble.com/w/dvd-sixteen-candles-hughes/3620992",
           "price": "$31.99",
           "quality": "DVD"
         },
@@ -2374,14 +2382,6 @@
       },
       "trailer": "WI3-mDqyfuQ",
       "offers": [
-        {
-          "type": "stream",
-          "service": "AMC Plus Apple TV channel",
-          "icon": "/movies/services/appletvamcplus.webp",
-          "url": "https://tv.apple.com",
-          "price": null,
-          "quality": "HD"
-        },
         {
           "type": "stream",
           "service": "AMC+",
@@ -2912,7 +2912,7 @@
       "imdb": "tt0332280",
       "justwatch_id": "tm89663",
       "poster": "/movies/posters/the-notebook-2004.webp",
-      "runtime": 123,
+      "runtime": 119,
       "rating": "PG-13",
       "genres": {
         "en": [
@@ -3063,9 +3063,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B001N4KBA6?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.04",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B000683VI4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$5.00",
+          "quality": "DVD"
         },
         {
           "type": "buy",
@@ -3235,7 +3235,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/0767836359?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$6.31",
+          "price": "$8.16",
           "quality": "DVD"
         },
         {
@@ -3454,8 +3454,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-hall-pass-wedding-crashers-hall-pass-wedding-crashers/32125024",
-          "price": "$14.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-wedding-crashers-david-dobkin/8490072",
+          "price": "$8.99",
           "quality": "DVD"
         },
         {
@@ -3880,7 +3880,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-teen-wolf-daniel/3943869",
+          "url": "https://www.barnesandnoble.com/w/dvd-teen-wolf-rod-daniel/3943869",
           "price": "$14.99",
           "quality": "DVD"
         },
@@ -5094,8 +5094,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0G6BTD8X1?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$18.48",
+          "url": "https://www.amazon.com/dp/B0DMTNBK7W?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$19.95",
           "quality": "BLURAY_4K"
         },
         {
@@ -5303,7 +5303,7 @@
       "imdb": "tt0102926",
       "justwatch_id": "tm8843",
       "poster": "/movies/posters/the-silence-of-the-lambs-1991.webp",
-      "runtime": 119,
+      "runtime": 118,
       "rating": "R",
       "genres": {
         "en": [
@@ -5512,7 +5512,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-the-silence-of-the-lambs-demme/3620929",
+          "url": "https://www.barnesandnoble.com/w/dvd-the-silence-of-the-lambs-jonathan-demme/3620929",
           "price": "$19.99",
           "quality": "DVD"
         },
@@ -5714,51 +5714,42 @@
       "imdb": "tt0088763",
       "justwatch_id": "tm129449",
       "poster": "/movies/posters/back-to-the-future-1985.webp",
-      "runtime": 116,
+      "runtime": 117,
       "rating": "PG",
       "genres": {
         "en": [
-          "Action & Adventure",
           "Comedy",
           "Science-Fiction"
         ],
         "zh": [
-          "Action & Adventure",
           "Comedy",
           "Science-Fiction"
         ],
         "es": [
-          "Acción & Aventura",
           "Comedia",
           "Ciencia ficción"
         ],
         "pt": [
-          "Ação & Aventura",
           "Comédia",
           "Ficção Científica"
         ],
         "fr": [
-          "Action & Aventure",
           "Comédie",
           "Science-Fiction"
         ],
         "de": [
-          "Action & Abenteuer",
           "Komödien",
           "Science-Fiction"
         ],
         "it": [
-          "Azione e Avventura",
           "Commedia",
           "Fantascienza"
         ],
         "ja": [
-          "アクション",
           "コメディ",
           "サイエンスフィクション"
         ],
         "ko": [
-          "액션",
           "코미디",
           "SF"
         ]
@@ -5976,6 +5967,14 @@
           "service": "Fawesome",
           "icon": "/movies/services/fawesometv.webp",
           "url": "https://fawesome.tv/movies/10542964/django-unchained?utm_source=justwatch&utm_medium=feed",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "fuboTV",
+          "icon": "/movies/services/fubotv.webp",
+          "url": "https://www.fubo.tv/welcome/program/MV004006340000?irmp=1206980&irad=599309",
           "price": null,
           "quality": "HD"
         },
@@ -6566,7 +6565,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-indiana-jones-raiders-of-the-lost-ark-steven-spielberg/3633639",
+          "url": "https://www.barnesandnoble.com/w/dvd-indiana-jones-and-the-raiders-of-the-lost-ark-spielberg/3633639",
           "price": "$20.29",
           "quality": "DVD"
         },
@@ -7155,9 +7154,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B08F6CG8MM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.09",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B08F6JZ6FG?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$8.14",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -8239,7 +8238,7 @@
       "imdb": "tt0095016",
       "justwatch_id": "tm52974",
       "poster": "/movies/posters/die-hard-1988.webp",
-      "runtime": 131,
+      "runtime": 132,
       "rating": "R",
       "genres": {
         "en": [
@@ -8305,7 +8304,7 @@
         "es": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
         "pt": "Quando um grupo de terroristas invade um arranha-céus de Los Angeles e faz vários reféns, o polícia nova-iorquino John McClaine, que por acaso estava por perto, torna-se na maior esperança dos reféns, onde está a sua própria esposa. Mas ele está sozinho, cansado e tem apenas a sua arma de serviço e uma boa dose de coragem. Conseguirá ajudar os colegas californianos a dominar os terroristas e a salvar vidas?",
         "fr": "John McClane, un policier de New York, tente de sauver sa femme Holly Gennaro et un groupe d'autres personnes prises en otage par le terroriste allemand Hans Gruber lors d'une fête de Noël au Nakatomi Plaza de Los Angeles.",
-        "de": "Eigentlich möchte der New Yorker Polizist John McClane dieses Weihnachten nur seine Noch-Ehefrau Holly, welche in Los Angeles in einer großen, erfolgreichen Firma Karriere gemacht hat, besuchen und das Fest mit den beiden gemeinsamen Kinder verbringen. Als die Feierlichkeiten im Nakatomi Plaza beginnen sollen, stürmt eine Gruppe von Terroristen das Hochhaus und nur John McClane schafft es ihnen zu entwischen. Lediglich bewaffnet mit ein paar Zigaretten und einem Walkie-Talkie, wodurch er den Funk der Geiselnehmer mithören kann, und mit Waffen, welche die Terroristen gelegentlich so rumliegen lassen, muss John nun nicht nur sein eigenes Leben retten, sondern möglichst auch das aller anderen Beteiligten. Und so beschließt er, die äußerst brutale Truppe auszumerzen und sich einen Terroristen nach dem anderen vorzuknöpfen. Während draußen dann schon die Polizei und das FBI stümperhaft versucht, das Gebäude zu stürmen, kämpft McClane ohne Schuhe gegen die 12 Aggressoren...",
+        "de": "Eigentlich möchte der New Yorker Polizist John McClane dieses Weihnachten nur seine Noch-Ehefrau Holly, welche in Los Angeles in einer großen, erfolgreichen Firma Karriere gemacht hat, besuchen und das Fest mit den beiden gemeinsamen Kinder verbringen. Als die Feierlichkeiten im Nakatomi Plaza beginnen sollen, stürmt eine Gruppe von Terroristen das Hochhaus und nur John McClane schafft es ihnen zu entwischen. Lediglich bewaffnet mit ein paar Zigaretten und einem Walkie-Talkie, wodurch er den Funk der Geiselnehmer mithören kann, und mit Waffen, welche die Terroristen gelegentlich so rumliegen lassen, muss John nun nicht nur sein eigenes Leben retten, sondern möglichst auch das aller anderen Beteiligten. Und so beschließt er, die äußerst brutale Truppe auszumerzen und sich einen Terroristen nach dem anderen vorzuknöpfen. Während draußen dann schon die Polizei und das FBI stümperhaft versucht, das Gebäude zu stürmen, kämpft McClane ohne Schuhe gegen die 12 Aggressoren.",
         "it": "Durante la tradizionale festa di natale, un gruppo di terroristi prende in ostaggio i dipendenti di una multinazionale giapponese all'interno di un modernissimo grattacielo. John McClane, poliziotto, però sfugge ai terroristi e grazie all'aiuto dei nascondigli naturali del grattacielo conduce una battaglia solitaria per portare in salvo gli ostaggi, tra i quali si trova anche la moglie.",
         "ja": "クリスマス・イブの夜、LAのハイテクビルを最新兵器で武装した謎のテロリスト集団が襲う。彼らの要求を拒んだ重役達は即座に射殺。なすすべも無く怯える人質たち。ビルの中にいた非番警官ジョン・マクレーンは外部との連絡が一切遮断された中、ただ一人命をかけた闘いを挑んだ！",
         "ko": "뉴욕 경찰 존 맥클레인은 떨어져 지내는 아내 홀리와 관계를 회복하려 크리스마스 파티가 열리는 로스앤젤레스의 나카토미 빌딩을 찾는다. 그러나 반가운 재회도 잠시, 한스 그루버가 이끄는 무장 일당이 건물을 장악하고 파티 참석자들을 인질로 붙잡는다. 우연히 포위를 피한 맥클레인은 외부와 단절된 고층 건물 안에서 홀리와 사람들을 구할 방법을 찾아야 한다. 금고를 노리는 범인들은 치밀하게 움직이고, 혼자 숨어 다니는 그에게는 지원도 충분한 장비도 없다. 복도와 계단을 오가며 반격을 이어갈수록 범인들의 추격은 거세지고, 밖에서 도착한 경찰도 내부 상황을 제대로 알지 못한다. 가족과 함께 보내려던 밤, 맨발의 경찰은 빌딩 전체를 상대로 버틴다."
@@ -8709,7 +8708,7 @@
           "type": "stream",
           "service": "Peacock Premium",
           "icon": "/movies/services/peacocktv.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/jurassic-park/3991271c-4aa9-303e-ac93-3de6656aa9ce",
+          "url": "https://www.peacocktv.com/watch/asset/movies/jurassic-park/57cf13d4-8782-3acb-bc16-3cf244f8b9be",
           "price": null,
           "quality": "HD"
         },
@@ -9194,35 +9193,44 @@
       "imdb": "tt0268978",
       "justwatch_id": "tm46003",
       "poster": "/movies/posters/a-beautiful-mind-2001.webp",
-      "runtime": 130,
+      "runtime": 135,
       "rating": "PG-13",
       "genres": {
         "en": [
-          "Drama"
+          "Drama",
+          "Romance"
         ],
         "zh": [
-          "Drama"
+          "Drama",
+          "Romance"
         ],
         "es": [
-          "Drama"
+          "Drama",
+          "Romance"
         ],
         "pt": [
-          "Drama"
+          "Drama",
+          "Romance"
         ],
         "fr": [
-          "Drame"
+          "Drame",
+          "Comédie Romantique"
         ],
         "de": [
-          "Drama"
+          "Drama",
+          "Romantik"
         ],
         "it": [
-          "Drammatico"
+          "Drammatico",
+          "Romantico"
         ],
         "ja": [
-          "ドラマ"
+          "ドラマ",
+          "ロマンス"
         ],
         "ko": [
-          "드라마"
+          "드라마",
+          "로맨스"
         ]
       },
       "directors": [
@@ -9304,9 +9312,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B000FVQLQQ?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "url": "https://www.amazon.com/dp/B0033AI41G?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
           "price": "$5.99",
-          "quality": "DVD"
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -9564,8 +9572,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0074GV1C4?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$17.13",
+          "url": "https://www.amazon.com/dp/B0B5PW4F46?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$14.95",
           "quality": "BLURAY"
         },
         {
@@ -10595,46 +10603,55 @@
       "rating": "PG",
       "genres": {
         "en": [
+          "Action & Adventure",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "zh": [
+          "Action & Adventure",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "es": [
+          "Acción & Aventura",
           "Drama",
           "Terror",
           "Misterio & Suspense"
         ],
         "pt": [
+          "Ação & Aventura",
           "Drama",
           "Terror",
           "Mistério & Thriller"
         ],
         "fr": [
+          "Action & Aventure",
           "Drame",
           "Horreur",
           "Mystère & Thriller"
         ],
         "de": [
+          "Action & Abenteuer",
           "Drama",
           "Horror",
           "Mystery & Thriller"
         ],
         "it": [
+          "Azione e Avventura",
           "Drammatico",
           "Orrore",
           "Thriller e Mistero"
         ],
         "ja": [
+          "アクション",
           "ドラマ",
           "ホラー",
           "スリラー"
         ],
         "ko": [
+          "액션",
           "드라마",
           "공포",
           "스릴러"
@@ -10735,9 +10752,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00MA5KL9I?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$8.99",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B0F4D4P79Y?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$23.79",
+          "quality": "BLURAY_4K"
         },
         {
           "type": "buy",
@@ -11200,8 +11217,8 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-terminator-james-cameron/3619569",
-          "price": "$14.99",
+          "url": "https://www.barnesandnoble.com/w/dvd-the-terminator-james-cameron/3619569",
+          "price": "$23.79",
           "quality": "DVD"
         },
         {
@@ -11658,7 +11675,7 @@
           "type": "buy",
           "service": "Barnes & Noble",
           "icon": "/movies/services/barnesandnoble.webp",
-          "url": "https://www.barnesandnoble.com/w/dvd-platoon-oliver-stone/3922623",
+          "url": "https://www.barnesandnoble.com/w/dvd-platoon-stone/3922623",
           "price": "$27.99",
           "quality": "DVD"
         },
@@ -11683,39 +11700,30 @@
       "rating": "R",
       "genres": {
         "en": [
-          "Action & Adventure",
           "Drama"
         ],
         "zh": [
-          "Action & Adventure",
           "Drama"
         ],
         "es": [
-          "Acción & Aventura",
           "Drama"
         ],
         "pt": [
-          "Ação & Aventura",
           "Drama"
         ],
         "fr": [
-          "Action & Aventure",
           "Drame"
         ],
         "de": [
-          "Action & Abenteuer",
           "Drama"
         ],
         "it": [
-          "Azione e Avventura",
           "Drammatico"
         ],
         "ja": [
-          "アクション",
           "ドラマ"
         ],
         "ko": [
-          "액션",
           "드라마"
         ]
       },
