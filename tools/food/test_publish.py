@@ -36,6 +36,13 @@ class TestCollection(unittest.TestCase):
         for private in ("SECRET-UUID", "2024-01-02", "taken", "sha256"):
             self.assertNotIn(private, text)
 
+    def test_photos_only_collection_has_no_video(self):
+        m = {k: v for k, v in MANIFEST.items() if k != "video"}
+        names = {k: v for k, v in NAMES.items() if k != "video.mp4"}
+        col = pub.collection(m, names)
+        self.assertNotIn("video", col)
+        self.assertEqual(sum(len(s["items"]) for s in col["sections"]), 2)
+
     def test_merge_replaces_same_key_and_sorts_newest_first(self):
         old = {"collections": [{"key": "2026-11-15-everything-i-eat", "date": "2026-11-15", "sections": []},
                                {"key": "2026-12-01-dumplings", "date": "2026-12-01", "sections": [{"key": "chinese", "items": [1, 2]}]}]}
@@ -57,8 +64,10 @@ class TestRepoData(unittest.TestCase):
         self.assertTrue(data["base_url"].startswith("https://"))
         total = 0
         for c in data["collections"]:
-            self.assertEqual(set(c), {"key", "date", "title", "subtitle", "video", "sections"})
-            self.assertTrue(c["video"]["src"].startswith(f"food/{c['key']}/"))
+            self.assertLessEqual({"key", "date", "title", "subtitle", "sections"}, set(c))
+            self.assertLessEqual(set(c), {"key", "date", "title", "subtitle", "video", "sections"})
+            if "video" in c:
+                self.assertTrue(c["video"]["src"].startswith(f"food/{c['key']}/"))
             for s in c["sections"]:
                 for it in s["items"]:
                     self.assertEqual(set(it), {"t", "g", "s"})

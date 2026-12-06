@@ -82,6 +82,7 @@
     var sub = [c.subtitle, dateText(c.date), D.fill(T.photos, { n: total })].filter(Boolean).join(" · ");
     sec.appendChild(el("p", "food-col-sub", sub));
 
+    if (c.video) {  /* photos-only collections (picked since the last montage) have none */
     var fig = el("figure", "food-video");
     var v = el("video");
     v.src = base + c.video.src;
@@ -94,6 +95,7 @@
     v.setAttribute("aria-label", T.video + ": " + c.title);
     fig.appendChild(v);
     sec.appendChild(fig);
+    }
 
     if (c.sections.length > 1) {
       var nav = el("nav", "food-jump");

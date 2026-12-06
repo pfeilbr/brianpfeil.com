@@ -291,6 +291,9 @@ touching a template:
   `s3://com.brianpfeil.media/derived/review/food-gallery/<KEY>/`); `make food-publish KEY=<KEY>` makes the WebP
   sizes, uploads them to the CDN bucket under `food/<KEY>/` (hashed names, cached a year) and writes
   `data/food.json`. Section names are i18n `food_sec_<key>`; a new section key needs that string in all nine files.
+  Food photos taken after the last montage go up as a **photos-only** collection (no video; B, 2026-12-06):
+  the media repo's `food-2026-12/picker.py` style picker (tick, title, section → picks.json), then
+  `food_gallery.py photos KEY --picks … --upload` and `make food-publish KEY=…`; the page skips the player.
 - **/tech-digest/** (B, 2026-11-16: "a new top level section named tech digest ... public ... the full
   list for each day ... keep the twitter look and feel but make it blend"): the tech posts from B's X
   timelines, one page per day (`content/tech-digest/<date>.md`, English, like posts) plus the translated

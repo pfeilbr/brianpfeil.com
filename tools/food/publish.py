@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a food gallery to /food/: the labeled dish stills and the video of one food montage.
+"""Publish a food gallery to /food/: the labeled dish stills and (when there is one) the video of a food montage.
 
 The media library makes the gallery (~/projects/media, publish/scripts/food_gallery.py): every dish of a
 montage as a 1080x1920 still with its on-screen label, the posted video and a manifest.json, kept in
@@ -12,6 +12,8 @@ and file names reach the page: the manifest's photo ids and dates stay in the li
   uv run --with pillow tools/food/publish.py KEY [--src DIR|s3://...] [--data-only] [--dry-run]
 
 KEY is the collection id (e.g. 2026-11-15-everything-i-eat). The video goes up as is (same file, same encode).
+A manifest without "video" (photos picked since the last montage, `food_gallery.py photos`) is a photos-only
+collection: the page shows its grid with no player.
 """
 
 from __future__ import annotations
@@ -52,15 +54,16 @@ def stem(file: str) -> str:
 def collection(manifest: dict, names: dict[str, dict]) -> dict:
     """The page's record for one collection: only what the page shows. `names` maps a manifest file to its
     uploaded names ({"g": [360w, 720w], "s": full} for stills, {"src", "poster"} for the video)."""
-    v = manifest["video"]
+    v = manifest.get("video")
     out = {
         "key": manifest["key"],
         "date": manifest["date"],
         "title": manifest["title"],
         "subtitle": manifest.get("subtitle", ""),
-        "video": {**names[v["file"]], "w": v["width"], "h": v["height"], "d": round(v["duration"])},
         "sections": [],
     }
+    if v:
+        out["video"] = {**names[v["file"]], "w": v["width"], "h": v["height"], "d": round(v["duration"])}
     for s in manifest["sections"]:
         out["sections"].append({"key": s["key"], "items": [{"t": i["title"], **names[i["file"]]} for i in s["items"]]})
     return out
@@ -101,6 +104,8 @@ def make_sizes(src_dir: Path, manifest: dict, out: Path) -> dict[str, dict]:
                 else:
                     rec["g"].append(name)
             names[it["file"]] = rec
+    if not manifest.get("video"):
+        return names
     v = src_dir / manifest["video"]["file"]
     h = short_hash(v)
     video = f"video-{h}.mp4"
@@ -132,7 +137,8 @@ def main(argv=None) -> int:
     src = fetch(a.src or f"{LIBRARY}/{a.key}/", a.key)
     manifest = json.loads((src / "manifest.json").read_text())
     n = sum(len(s["items"]) for s in manifest["sections"])
-    print(f"{a.key}: {n} photos in {len(manifest['sections'])} sections + video ({manifest['video']['duration']:.0f} s)")
+    v = manifest.get("video")
+    print(f"{a.key}: {n} photos in {len(manifest['sections'])} sections" + (f" + video ({v['duration']:.0f} s)" if v else ", no video"))
     if a.dry_run:
         return 0
     out = BUILD / "out" / a.key
