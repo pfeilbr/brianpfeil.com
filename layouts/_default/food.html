@@ -82,19 +82,29 @@
     var sub = [c.subtitle, dateText(c.date), D.fill(T.photos, { n: total })].filter(Boolean).join(" · ");
     sec.appendChild(el("p", "food-col-sub", sub));
 
-    if (c.video) {  /* photos-only collections (picked since the last montage) have none */
-    var fig = el("figure", "food-video");
-    var v = el("video");
-    v.src = base + c.video.src;
-    v.poster = base + c.video.poster;
-    v.controls = true;
-    v.playsInline = true;
-    v.preload = "none";
-    v.width = c.video.w;
-    v.height = c.video.h;
-    v.setAttribute("aria-label", T.video + ": " + c.title);
-    fig.appendChild(v);
-    sec.appendChild(fig);
+    /* The page is one combined collection (make food-combine) with every montage in `videos`;
+       a single `video`, or none (photos only), still renders. */
+    var vids = c.videos || (c.video ? [c.video] : []);
+    if (vids.length) {
+      var row = el("div", vids.length > 1 ? "food-videos" : null);
+      vids.forEach(function (cv, i) {
+        var fig = el("figure", "food-video");
+        var v = el("video");
+        v.src = base + cv.src;
+        v.poster = base + cv.poster;
+        v.controls = true;
+        v.playsInline = true;
+        v.preload = "none";
+        v.width = cv.w;
+        v.height = cv.h;
+        v.setAttribute("aria-label", T.video + ": " + c.title + (vids.length > 1 ? " " + (i + 1) : ""));
+        v.addEventListener("play", function () {  /* one at a time */
+          sec.querySelectorAll("video").forEach(function (o) { if (o !== v) o.pause(); });
+        });
+        fig.appendChild(v);
+        row.appendChild(fig);
+      });
+      sec.appendChild(row);
     }
 
     if (c.sections.length > 1) {

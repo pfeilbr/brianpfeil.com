@@ -122,6 +122,7 @@ See [`tools/instagram-media/README.md`](tools/instagram-media/README.md).
 | `make twitch-refresh` | Refresh follower counts in `data/twitch.yaml` from Twitch's public GraphQL (the lists themselves need the account's sign-in) |
 | `make apps-icon` | Write an app's tile for `/apps/` to `static/images/apps/<KEY>.webp`, from its own icon (`FROM=`) or an emoji (`EMOJI=`) |
 | `make food-publish` | Publish a food gallery to `/food/` (`KEY=` collection id; reads the media library's export from S3, uploads web sizes, writes `data/food.json`) |
+| `make food-combine` | Fold every `/food/` collection into the one "everything i eat" (sushi, chinese, everything else; every video kept). `food-publish` runs it |
 | `make movies-refresh` | Fill in and refresh `data/movies.json`: posters, scores, trailers, US streaming, nine languages |
 | **GitHub** | |
 | `make github-refresh` | Refresh `data/github.json`: every public repo, README excerpts, areas and learning paths for `/github/`. Also runs every Monday (`.github/workflows/github-refresh.yml`), committing only when something changed |

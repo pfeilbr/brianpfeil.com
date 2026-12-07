@@ -61,6 +61,24 @@ class TestCollection(unittest.TestCase):
         self.assertEqual((len(data["collections"]), data["photos"]), (1, 2))
 
 
+class TestCombine(unittest.TestCase):
+    def test_one_collection_sections_merged_videos_kept(self):
+        def it(n):
+            return {"t": n, "g": [n + "-360", n + "-720"], "s": n}
+        old = {"key": "a", "date": "2026-11-15", "title": "x", "subtitle": "", "video": {"src": "food/a/v.mp4"},
+               "sections": [{"key": "sushi", "items": [it("s1")]}, {"key": "other", "items": [it("o1")]}]}
+        new = {"key": "b", "date": "2026-12-06", "title": "y", "subtitle": "", "video": {"src": "food/b/v.mp4"},
+               "sections": [{"key": "sushi", "items": [it("s2"), it("s1")]}, {"key": "chinese", "items": [it("c1")]}]}
+        data = pub.combine({"collections": [new, old]}, "all", "everything i eat")
+        (c,) = data["collections"]
+        self.assertEqual((c["key"], c["date"], c["title"]), ("all", "2026-12-06", "everything i eat"))
+        self.assertEqual([(s["key"], [i["t"] for i in s["items"]]) for s in c["sections"]],
+                         [("sushi", ["s1", "s2"]), ("chinese", ["c1"]), ("other", ["o1"])])
+        self.assertEqual([v["src"] for v in c["videos"]], ["food/a/v.mp4", "food/b/v.mp4"])
+        self.assertEqual(data["photos"], 4)
+        self.assertEqual(pub.combine(data, "all", "everything i eat"), data)  # idempotent
+
+
 class TestRepoData(unittest.TestCase):
     def test_data_file_shape(self):
         if not pub.DATA.exists():
@@ -70,9 +88,10 @@ class TestRepoData(unittest.TestCase):
         total = 0
         for c in data["collections"]:
             self.assertLessEqual({"key", "date", "title", "subtitle", "sections"}, set(c))
-            self.assertLessEqual(set(c), {"key", "date", "title", "subtitle", "video", "sections"})
-            if "video" in c:
-                self.assertTrue(c["video"]["src"].startswith(f"food/{c['key']}/"))
+            self.assertLessEqual(set(c), {"key", "date", "title", "subtitle", "video", "videos", "sections"})
+            for v in c.get("videos", []) + ([c["video"]] if "video" in c else []):
+                self.assertTrue(v["src"].startswith("food/"))
+                self.assertLessEqual({"src", "poster", "w", "h", "d"}, set(v))
             for s in c["sections"]:
                 for it in s["items"]:
                     self.assertEqual(set(it), {"t", "g", "s"})

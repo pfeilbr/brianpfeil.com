@@ -295,6 +295,10 @@ touching a template:
   food pics"; `DROP=<key>` retires a collection the new one replaces):
   the media repo's `food-2026-12/picker.py` style picker (tick, title, section → picks.json), then
   `food_gallery.py photos KEY --picks … --upload` and `make food-publish KEY=…`; the page skips the player.
+  **The page is ONE collection, "everything i eat"** (B, 2026-12-07: "one sushi, one chinese, one everything
+  else"): `make food-publish` ends with `make food-combine`, which folds every collection into
+  `everything-i-eat` (sections merged by key, `other` last, each photo once, every montage kept in `videos`,
+  shown side by side). Files stay under their original `food/<KEY>/` CDN paths.
 - **/tech-digest/** (B, 2026-11-16: "a new top level section named tech digest ... public ... the full
   list for each day ... keep the twitter look and feel but make it blend"): the tech posts from B's X
   timelines, one page per day (`content/tech-digest/<date>.md`, English, like posts) plus the translated

@@ -77,6 +77,28 @@ def merge(data: dict | None, col: dict, drop: tuple[str, ...] = ()) -> dict:
     return {"base_url": BASE_URL, "photos": sum(len(i["items"]) for c in cols for i in c["sections"]), "collections": cols}
 
 
+def combine(data: dict, key: str, title: str, subtitle: str = "") -> dict:
+    """data/food.json as ONE collection (B, 2026-12-07: "one sushi, one chinese, one everything else"): every
+    collection's sections merged by key (first-seen order, "other" last), oldest collection's dishes first, each photo once;
+    every collection's video kept, oldest first, as `videos`. Files stay where they were uploaded."""
+    cols = sorted(data.get("collections", []), key=lambda c: (c["date"], c["key"]))
+    secs: dict[str, list] = {}
+    seen: set[str] = set()
+    videos: list[dict] = []
+    for c in cols:
+        videos += c.get("videos", []) + ([c["video"]] if c.get("video") else [])
+        for s in c["sections"]:
+            for it in s["items"]:
+                if it["s"] not in seen:
+                    seen.add(it["s"])
+                    secs.setdefault(s["key"], []).append(it)
+    col = {"key": key, "date": cols[-1]["date"], "title": title, "subtitle": subtitle,
+           "sections": [{"key": k, "items": v} for k, v in sorted(secs.items(), key=lambda kv: kv[0] == "other")]}
+    if videos:
+        col["videos"] = videos
+    return merge(None, col)
+
+
 def fetch(src: str, key: str) -> Path:
     if not src.startswith("s3://"):
         return Path(src)
@@ -135,7 +157,20 @@ def main(argv=None) -> int:
     ap.add_argument("--data-only", action="store_true", help="write data/food.json from files already built, no upload")
     ap.add_argument("--dry-run", action="store_true", help="show what would change; write and upload nothing")
     ap.add_argument("--drop", action="append", default=[], help="collection key this one replaces (repeatable)")
+    ap.add_argument("--combine", action="store_true",
+                    help="fold every collection in data/food.json into one named <key> (--title, --subtitle); uploads nothing")
+    ap.add_argument("--title", default="everything i eat")
+    ap.add_argument("--subtitle", default="")
     a = ap.parse_args(argv)
+    if a.combine:
+        data = combine(json.loads(DATA.read_text()), a.key, a.title, a.subtitle)
+        c = data["collections"][0]
+        print(f"{a.key}: " + ", ".join(f"{s['key']} {len(s['items'])}" for s in c["sections"])
+              + f", {len(c.get('videos', []))} video(s)")
+        if not a.dry_run:
+            DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+            print(f"wrote {DATA.relative_to(REPO)}: {data['photos']} photos")
+        return 0
     src = fetch(a.src or f"{LIBRARY}/{a.key}/", a.key)
     manifest = json.loads((src / "manifest.json").read_text())
     n = sum(len(s["items"]) for s in manifest["sections"])

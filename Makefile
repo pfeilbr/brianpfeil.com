@@ -169,8 +169,13 @@ test-apps: ## Tests for the /apps/ check, and a check of data/apps.json (verify 
 
 # Add a food gallery to /food/: the media library exports it (publish/scripts/food_gallery.py
 # in ~/projects/media, kept in S3), this makes the web sizes, uploads them and writes data/food.json.
-food-publish: ## Publish a food gallery to /food/ (KEY=<collection id> [SRC=dir|s3://…] [DATA_ONLY=1] [DROP=<key it replaces>])
+food-publish: ## Publish a food gallery to /food/ (KEY=<collection id> [SRC=dir|s3://…] [DATA_ONLY=1] [DROP=<key it replaces>]), folded into the one collection
 	uv run --with pillow tools/food/publish.py $(KEY) $(if $(SRC),--src $(SRC),) $(if $(DATA_ONLY),--data-only,) $(foreach d,$(DROP),--drop $(d))
+	$(MAKE) food-combine
+
+# /food/ is ONE collection, "everything i eat" (B, 2026-12-07): sections merged, every video kept.
+food-combine: ## Fold every /food/ collection into one (sushi, chinese, everything else)
+	python3 tools/food/publish.py everything-i-eat --combine --title "everything i eat" --subtitle "sushi, chinese and more · 2019 to now"
 
 test-food: ## Tests for the /food/ publisher, and a check of data/food.json
 	python3 -m unittest discover -s tools/food -p 'test_*.py'

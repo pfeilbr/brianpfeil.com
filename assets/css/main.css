@@ -3812,6 +3812,10 @@ a:hover > .tag-n { color: inherit; }
   border-radius: 0.5rem;
   background-color: #000;
 }
+/* Two or more montages side by side (one each on a phone). */
+.food-videos { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 0 0 1.25rem; }
+.food-videos .food-video { margin: 0; flex: 0 1 18rem; }
+.food-videos .food-video video { width: 100%; max-height: 75vh; }
 .food-jump {
   position: sticky;
   top: 0;
