@@ -176,6 +176,10 @@ food-publish: ## Publish a food gallery to /food/ (KEY=<collection id> [SRC=dir|
 # /food/ is ONE collection, "everything i eat" (B, 2026-12-07): sections merged, every video kept.
 food-combine: ## Fold every /food/ collection into one (sushi, chinese, everything else)
 	python3 tools/food/publish.py everything-i-eat --combine --title "everything i eat" --subtitle "sushi, chinese and more · 2019 to now"
+	$(MAKE) og-photos
+
+og-photos: ## Share-card backdrops for /media/, /food/, /movies/ with four of their photos (assets/og/base-*.jpg; a no-op when unchanged)
+	uv run -q --with pillow tools/og/photo_cards.py
 
 test-food: ## Tests for the /food/ publisher, and a check of data/food.json
 	python3 -m unittest discover -s tools/food -p 'test_*.py'

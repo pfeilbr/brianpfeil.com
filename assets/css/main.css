@@ -3620,6 +3620,7 @@ button.gh-year-y:focus-visible { outline: 2px solid var(--brand); outline-offset
 .kl-kind { font-size: 0.6875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand); }
 .kl-name { font-size: 0.9375rem; font-weight: 600; line-height: 1.35; color: var(--text-strong); }
 .kl-card:hover .kl-name { color: var(--brand); }
+@media (min-width: 640px) { .ms-list { grid-template-columns: repeat(3, 1fr); } }
 .kl-blurb { font-size: 0.8125rem; line-height: 1.5; color: var(--text-muted); }
 @media print { .keep-learning { display: none; } }
 

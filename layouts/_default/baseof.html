@@ -132,6 +132,7 @@
   {{- /* The home page is a bento grid and takes a wider column (.hub-main). */}}
   <main id="main-content" class="flex-1 w-full {{ if .IsHome }}hub-main{{ else }}max-w-2xl{{ end }} mx-auto px-4 py-8">
     {{ block "main" . }}{{ end }}
+    {{ partial "more-sides.html" . }}
   </main>
   {{ partial "footer.html" . }}
   {{ partial "code-copy.html" . }}

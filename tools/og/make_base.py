@@ -22,6 +22,8 @@ MASK = ROOT / "avatar-mask.png"   # white disc on black: images.Mask keeps the w
 M = 112                            # avatar size on the card, px
 TITLE = ROOT / "title-canvas.png"  # transparent box the title is drawn on,
 TW, TH = 1040, 320                 # so it wraps 80px short of the right edge
+NARROW = ROOT / "title-canvas-narrow.png"  # the same for photo cards
+NW = 520                                   # (tools/og/photo_cards.py), left of the photos
 
 
 def pixel(x, y):
@@ -56,6 +58,8 @@ def main():
     print(f"wrote {MASK}")
     TITLE.write_bytes(png(TW, TH, [[(0, 0, 0, 0)] * TW for _ in range(TH)], alpha=True))
     print(f"wrote {TITLE}")
+    NARROW.write_bytes(png(NW, TH, [[(0, 0, 0, 0)] * NW for _ in range(TH)], alpha=True))
+    print(f"wrote {NARROW}")
 
 
 if __name__ == "__main__":

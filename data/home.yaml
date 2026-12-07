@@ -115,3 +115,22 @@ social_first:
 # (hub_local_* strings): what is translated, what opens from their country,
 # how to reach me. Chinese only: its articles and guides are translated.
 local_welcome: [zh]
+
+# Short links for profile bios (2026-12-07): brianpfeil.com/<key>/ forwards
+# to the home page tagged ?utm_source=<source>&utm_medium=bio, so Analytics
+# shows which network sends visitors. `lang` sends that network's visitors to
+# that language's home page. Published by partials/bio-links.html.
+bio_links:
+  - {key: ig, source: instagram}
+  - {key: tt, source: tiktok}
+  - {key: fb, source: facebook}
+  - {key: li, source: linkedin}
+  - {key: x, source: x}
+  - {key: yt, source: youtube}
+  - {key: gh, source: github}
+  - {key: sc, source: snapchat}
+  - {key: pin, source: pinterest}
+  - {key: so, source: stackoverflow}
+  - {key: bsky, source: bluesky}
+  - {key: rn, source: rednote, lang: zh}
+  - {key: wx, source: wechat, lang: zh}

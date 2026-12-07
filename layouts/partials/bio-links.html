@@ -1,0 +1,27 @@
+{{- /* Bio short links: /<key>/ forwards to the home page with
+   ?utm_source=<source>&utm_medium=bio (data/home.yaml `bio_links`), so a
+   profile bio can say "brianpfeil.com/ig" and Analytics still credits the
+   network. Same shape as partials/apps-links.html: a static page with an
+   instant meta refresh, noindex, canonical to the home page. Called once,
+   from the English home page. */ -}}
+{{- range hugo.Data.home.bio_links -}}
+  {{- $home := "/" -}}{{- with .lang }}{{ $home = printf "/%s/" . }}{{ end -}}
+  {{- $to := printf "%s?utm_source=%s&utm_medium=bio&utm_campaign=profile" $home .source -}}
+  {{- $canon := $home | absURL -}}
+  {{- $html := printf `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brian Pfeil</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="%s">
+<meta http-equiv="refresh" content="0; url=%s">
+<script>location.replace(%s + location.hash)</script>
+</head>
+<body><p><a href="%s">brianpfeil.com</a></p></body>
+</html>
+` $canon ($to | htmlEscape) (jsonify $to) ($to | htmlEscape) -}}
+  {{- with resources.FromString (printf "%s/index.html" .key) $html -}}
+    {{- .Publish -}}
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,50 @@
+{{- /* "Elsewhere on the site": three cards at the end of a post, note, guide,
+   project or photo/food/movie/music page, pointing at other sections, so a
+   visitor who came from one link (a social post, a search) sees there's
+   more than the page they landed on. Two cards are the same side as the page
+   (life or work), one the other side. Which ones rotate per page (a hash of
+   its path), so neighbouring pages don't all suggest the same three.
+   Kicker and line are the home tiles' hub_<key>_title / hub_<key>_blurb.
+   Included once from baseof.html; renders nothing on other pages. */ -}}
+{{- $life := slice
+    (dict "key" "media" "path" "media/")
+    (dict "key" "food" "path" "food/")
+    (dict "key" "movies" "path" "movies/")
+    (dict "key" "music" "path" "music/")
+    (dict "key" "skiing" "url" "https://skiing.brianpfeil.com/") -}}
+{{- $work := slice
+    (dict "key" "architecture" "path" "architecture/")
+    (dict "key" "courses" "path" "courses/")
+    (dict "key" "projects" "path" "projects/")
+    (dict "key" "posts" "path" "post/") -}}
+{{- $here := "" -}}{{- $side := "" -}}
+{{- if and .IsPage (in (slice "post" "architecture" "projects") .Section) -}}
+  {{- $here = .Section -}}{{- $side = "work" -}}
+  {{- if eq $here "post" }}{{ $here = "posts" }}{{ end -}}
+{{- else if and (eq .Kind "page") (in (slice "media" "food" "movies" "music") .Layout) -}}
+  {{- $here = .Layout -}}{{- $side = "life" -}}
+{{- end -}}
+{{- with $side -}}
+  {{- $same := cond (eq . "life") $life $work -}}
+  {{- $other := cond (eq . "life") $work $life -}}
+  {{- $keep := slice -}}
+  {{- range $same }}{{ if ne .key $here }}{{ $keep = $keep | append . }}{{ end }}{{ end -}}
+  {{- $n := hash.FNV32a $.RelPermalink -}}
+  {{- $a := mod $n (len $keep) -}}
+  {{- $b := mod (add $a 1 (mod (div $n 7) (sub (len $keep) 1))) (len $keep) -}}
+  {{- $picks := slice (index $keep $a) (index $keep $b) (index $other (mod (div $n 13) (len $other))) -}}
+  {{- $prefix := $.Site.Home.RelPermalink }}
+<section class="keep-learning more-sides" aria-labelledby="ms-title">
+  <h2 id="ms-title" class="kl-title">{{ i18n "more_sides_title" }}</h2>
+  <ul class="kl-list ms-list">
+    {{- range $picks }}
+    <li>
+      <a class="kl-card" href="{{ with .url }}{{ . }}{{ else }}{{ $prefix }}{{ .path }}{{ end }}">
+        <span class="kl-kind">{{ i18n (printf "hub_%s_title" .key) }}</span>
+        <span class="kl-name">{{ i18n (printf "hub_%s_blurb" .key) }}</span>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end -}}

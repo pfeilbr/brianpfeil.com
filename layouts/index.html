@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{- /* Publishes every data/ file as /data/<name>.json for the data-driven
    pages; once, from the English home page. */ -}}
-{{- if eq .Site.Language.Lang "en" }}{{ partial "publish-data.html" . }}{{ partial "apps-links.html" . }}{{ partial "apps-portal.html" . }}{{ end }}
+{{- if eq .Site.Language.Lang "en" }}{{ partial "publish-data.html" . }}{{ partial "apps-links.html" . }}{{ partial "bio-links.html" . }}{{ partial "apps-portal.html" . }}{{ end }}
 {{- /* The home page is a bento grid (B picked it from three mockups,
    2026-12-04: "a true personal site showing all my sides"): one tile for
    who I am, then a tile for every section of the site, work and life mixed,

@@ -81,6 +81,9 @@ STEPS = [
     ("media", ["make", "media-sync"], [],  # commits and pushes its own files
      lambda: None if instagram.archive_root() and aws_signed_in()
      else "needs the Instagram archive and `aws sso login`"),
+    # Last, so the /media/, /food/ and /movies/ share cards show what the
+    # steps above just published.
+    ("cards", ["make", "og-photos"], ["assets/og"], None),
 ]
 CWD = {"notes": ROOT / "tools/generate-posts"}
 
