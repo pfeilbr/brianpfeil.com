@@ -1,0 +1,10 @@
+{{- /* name -> short hash of each data/ file, so DataPage.load asks for
+   /data/<name>.json?v=<hash>. GitHub Pages lets browsers keep /data/*.json
+   for 10 minutes without asking; without the version a page drawn from a
+   new deploy could show the old data (B saw last deploy's /food/). Called
+   with partialCached: computed once per build. */ -}}
+{{- $v := dict -}}
+{{- range $name, $d := hugo.Data -}}
+  {{- $v = merge $v (dict $name (substr (md5 (jsonify $d)) 0 10)) -}}
+{{- end -}}
+{{- return $v -}}

@@ -8,6 +8,8 @@
    from the data is set as text, never parsed as markup. */ -}}
 <script>
 window.DataPage = window.DataPage || {
+  /* Content hash of each data file (partials/data-versions.html): a new deploy is a new URL. */
+  versions: {{ partialCached "data-versions.html" . "data-versions" | jsonify | safeJS }},
   el: function (tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -26,7 +28,8 @@ window.DataPage = window.DataPage || {
   },
   /* Resolves to the parsed JSON, or rejects on a network error or non-200. */
   load: function (name) {
-    return fetch("/data/" + name + ".json").then(function (r) {
+    var v = this.versions[name];
+    return fetch("/data/" + name + ".json" + (v ? "?v=" + v : "")).then(function (r) {
       if (!r.ok) throw new Error(name + ".json: " + r.status);
       return r.json();
     });
