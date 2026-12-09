@@ -185,8 +185,10 @@ unreliable here — see `infra/README.md`.
   tool, click COPY CAPTURE. The `instagram` step files the capture and
   updates the archive; `media` publishes /media/.
   **Nightly, unattended, on the Mac** (B, 2026-12-08: moved off the Windows desktop, 01:00-03:00):
-  `tools/refresh/mac/daily.sh run` harvests Instagram in its own Chrome profile (`~/site-sync/chrome-profile`,
-  signed in once with `daily.sh login`), files the capture and runs `make refresh COMMIT=1`. The media repo's
+  `tools/refresh/mac/daily.sh run` harvests Instagram in B's own signed-in Chrome (`harvest_chrome.py`: AppleScript
+  + the page's script nonce to reach the main world past Instagram's CSP; needs View > Developer > Allow JavaScript
+  from Apple Events; B, 2026-12-09: "just use my current macos browser"), files the capture and runs
+  `make refresh COMMIT=1`. `daily.sh check` = signed in + reachable. The media repo's
   `scripts/mac_nightly.py` (LaunchAgent com.brianpfeil.media.nightly) starts it at 01:00 and stops it at 03:00;
   logs in `~/projects/media/build/logs/mac-nightly/`. `tools/refresh/windows/` is the old, disabled PC setup.
 - Commit only the files related to the current task; leave unrelated

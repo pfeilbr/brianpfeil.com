@@ -3,9 +3,8 @@
 # tools/refresh/windows/daily-sync.ps1 + daily.sh). Started at 01:00 by the media repo's nightly runner
 # (~/projects/media/scripts/mac_nightly.py, LaunchAgent com.brianpfeil.media.nightly), which stops it at 03:00.
 #
-#   daily.sh setup            Node's playwright-core + harvest.mjs in ~/site-sync (repeatable)
-#   daily.sh login            sign in to Instagram once in the sync's own Chrome profile (~/site-sync/chrome-profile)
-#   daily.sh run              harvest Instagram in that Chrome, file the capture, make refresh COMMIT=1
+#   daily.sh run              harvest Instagram in Brian's own Chrome (harvest_chrome.py: his signed-in everyday
+#                             profile; B, 2026-12-09), file the capture, make refresh COMMIT=1
 #   daily.sh run --dry-run    the same without COMMIT (nothing committed or pushed)
 #
 # refresh = every content refresher (music, YouTube, Twitch, movies, GitHub, lab notes, courses,
@@ -14,26 +13,16 @@ set -uo pipefail
 export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.local/bin:$HOME/go/bin:$PATH"
 SITE="$HOME/projects/brianpfeil.com"
 ARCHIVE="$HOME/projects/instagram-archive"
-ROOT="$HOME/site-sync"
-INBOX="$ROOT/captures"
-CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-HARVEST=(node "$ROOT/harvest.mjs" --chrome "$CHROME" --profile "$ROOT/chrome-profile")
-
-setup() {
-  mkdir -p "$ROOT" "$INBOX"
-  cp "$SITE/tools/refresh/windows/harvest.mjs" "$ROOT/"
-  if [ ! -d "$ROOT/node_modules/playwright-core" ]; then
-    echo '{"type":"module","private":true}' > "$ROOT/package.json"
-    (cd "$ROOT" && npm install --no-audit --no-fund --silent playwright-core@1) || return 1
-  fi
-}
+INBOX="$HOME/site-sync/captures"
+HARVEST=(python3 "$SITE/tools/refresh/mac/harvest_chrome.py")
 
 case "${1:-}" in
-  setup) setup ;;
-  login) setup && "${HARVEST[@]}" --login ;;
   run)
     commit=1; [ "${2:-}" = "--dry-run" ] && commit=
-    setup || { echo "!! setup failed"; exit 1; }
+    mkdir -p "$INBOX"
+    # AppleScript can't tell two Chrome instances apart: wait (up to 15 min) while the RedNote Chrome
+    # (~/.rednote-chrome-mac, opened by RedNote posting/engage) is up, so the harvest reaches Brian's own Chrome
+    for _ in $(seq 90); do pgrep -f "user-data-dir=$HOME/.rednote-chrome-mac" >/dev/null || break; sleep 10; done
     echo "=== $(date '+%F %T') daily sync start${commit:- (dry run: no commit)}"
     git -C "$ARCHIVE" pull --ff-only -q
     # refresh.py snippet also pbcopy's the snippet: keep Brian's clipboard alone at night
@@ -59,5 +48,6 @@ case "${1:-}" in
     echo "=== $(date '+%F %T') daily sync end (refresh exit $rc)"
     exit $rc
     ;;
-  *) echo "usage: daily.sh setup | login | run [--dry-run]" >&2; exit 2 ;;
+  check) "${HARVEST[@]}" --check ;;
+  *) echo "usage: daily.sh run [--dry-run] | check" >&2; exit 2 ;;
 esac
