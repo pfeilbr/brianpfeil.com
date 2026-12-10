@@ -22,6 +22,7 @@ Standard library only.
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -32,6 +33,12 @@ POSTS = REPO / "content" / "post"
 GONE = REPO / "data" / "repo_gone.json"
 
 URL_LINE = re.compile(r'^repoHTMLURL\s*=\s*"([^"]+)"', re.MULTILINE)
+# Answers that mean a visitor really can't open the repo. Anything else that isn't 200 (no answer, 429, 5xx) says
+# nothing about the repo: 2026-12-10 the nightly refresh got "no response" for all 309 links and recorded every
+# repo as gone, failing verify twice.
+GONE_STATUSES = {404, 410, 451}
+RETRY_STATUSES = {0, 429, 500, 502, 503, 504}
+
 TITLE_LINE = re.compile(r'^title\s*=\s*"((?:[^"\\]|\\.)*)"', re.MULTILINE)
 
 
@@ -52,8 +59,20 @@ def repo_links(posts_dir: Path) -> list[dict]:
     return links
 
 
-def status_of(url: str, timeout: float = 15.0) -> int:
-    """HTTP status an anonymous visitor gets. 0 means no answer at all."""
+def status_of(url: str, timeout: float = 15.0, tries: int = 4) -> int:
+    """HTTP status an anonymous visitor gets, retried with backoff while there is no real answer.
+    0 means no answer at all."""
+    status = 0
+    for attempt in range(tries):
+        if attempt:
+            time.sleep(2 ** attempt)
+        status = _status_once(url, timeout)
+        if status not in RETRY_STATUSES:
+            break
+    return status
+
+
+def _status_once(url: str, timeout: float) -> int:
     request = urllib.request.Request(
         url, method="HEAD",
         # No cookies, no token: exactly what a stranger's browser sends.
@@ -68,7 +87,7 @@ def status_of(url: str, timeout: float = 15.0) -> int:
         return 0
 
 
-def check(links: list[dict], fetch=status_of, workers: int = 16) -> list[dict]:
+def check(links: list[dict], fetch=status_of, workers: int = 8) -> list[dict]:
     """Annotate each link with its status; order is preserved."""
     with ThreadPoolExecutor(max_workers=workers) as pool:
         statuses = list(pool.map(lambda link: fetch(link["url"]), links))
@@ -77,7 +96,12 @@ def check(links: list[dict], fetch=status_of, workers: int = 16) -> list[dict]:
 
 def broken(results: list[dict]) -> list[dict]:
     """GitHub answers 404 for private and deleted repos alike."""
-    return [r for r in results if r["status"] != 200]
+    return [r for r in results if r["status"] in GONE_STATUSES]
+
+
+def unknown(results: list[dict]) -> list[dict]:
+    """No definite answer (network error, rate limit, server error): the repo keeps its recorded state."""
+    return [r for r in results if r["status"] != 200 and r["status"] not in GONE_STATUSES]
 
 
 def full_name(url: str) -> str:
@@ -92,9 +116,10 @@ def recorded(path: Path = GONE) -> set[str]:
     return set(json.loads(path.read_text(encoding="utf-8")).get("repos", []))
 
 
-def write_gone(bad: list[dict], path: Path = GONE) -> None:
-    """Record the broken set; sorted so a re-run with no change is a no-op."""
-    data = {"repos": sorted({full_name(r["url"]) for r in bad})}
+def write_gone(bad: list[dict], path: Path = GONE, keep: set[str] = frozenset()) -> None:
+    """Record the broken set, plus `keep` (recorded repos that gave no answer today); sorted so a re-run with no
+    change is a no-op."""
+    data = {"repos": sorted({full_name(r["url"]) for r in bad} | set(keep))}
     path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
@@ -122,12 +147,13 @@ def report(new: list[dict], back: list[str]) -> str:
 def main() -> int:
     args = sys.argv[1:]
     results = check(repo_links(POSTS))
-    bad = broken(results)
+    bad, unsure = broken(results), unknown(results)
+    unsure_names = {full_name(r["url"]) for r in unsure}
     if "--write" in args:
-        write_gone(bad)
+        write_gone(bad, keep=recorded() & unsure_names)
     known = recorded()
     new = unrecorded(bad, known)
-    back = sorted(known - {full_name(r["url"]) for r in bad})
+    back = sorted(known - {full_name(r["url"]) for r in bad} - unsure_names)
 
     if "--report" in args:
         Path(args[args.index("--report") + 1]).write_text(report(new, back), encoding="utf-8")
@@ -137,10 +163,11 @@ def main() -> int:
                           "unrecorded": new, "back": back}, indent=2))
     else:
         print(f"checked {len(results)} repo links, {len(bad)} broken, "
-              f"{len(new)} not yet in data/repo_gone.json")
-        for r in bad:
+              f"{len(new)} not yet in data/repo_gone.json, {len(unsure)} gave no answer (left as recorded)")
+        for r in bad + unsure:
             reason = "no response" if r["status"] == 0 else f"HTTP {r['status']}"
-            flag = "" if r in new else "  (recorded: shown without a link)"
+            flag = ("  (no answer: left as recorded)" if r in unsure else
+                    "" if r in new else "  (recorded: shown without a link)")
             print(f"  {reason:<12} {r['file']}{flag}\n               {r['url']}")
         for name in back:
             print(f"  public again: {name} (re-run with --write to restore its link)")

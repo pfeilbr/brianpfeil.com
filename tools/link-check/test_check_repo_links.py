@@ -72,9 +72,16 @@ class CheckTest(unittest.TestCase):
         results = crl.check(self.LINKS, fetch=self.STATUSES.get)
         self.assertEqual([r["status"] for r in results], [200, 404, 0])
 
-    def test_anything_but_200_is_broken(self):
+    def test_only_a_definite_answer_is_broken(self):
         results = crl.check(self.LINKS, fetch=self.STATUSES.get)
-        self.assertEqual([r["file"] for r in crl.broken(results)], ["b.md", "c.md"])
+        self.assertEqual([r["file"] for r in crl.broken(results)], ["b.md"])
+        self.assertEqual([r["file"] for r in crl.unknown(results)], ["c.md"])
+
+    def test_rate_limit_and_server_errors_are_unknown_not_gone(self):
+        links = [{"file": f"{s}.md", "title": "", "url": f"https://github.com/pfeilbr/{s}"} for s in (429, 503)]
+        results = crl.check(links, fetch=lambda u: int(u.rsplit("/", 1)[1]))
+        self.assertEqual(crl.broken(results), [])
+        self.assertEqual(len(crl.unknown(results)), 2)
 
     def test_all_public_means_nothing_broken(self):
         results = crl.check(self.LINKS[:1], fetch=self.STATUSES.get)
@@ -97,6 +104,10 @@ class GoneTest(unittest.TestCase):
         crl.write_gone(list(reversed(self.BAD)), self.path)
         self.assertEqual(self.path.read_text(), '{\n  "repos": [\n    "pfeilbr/private",\n    "pfeilbr/zgone"\n  ]\n}\n')
         self.assertEqual(crl.recorded(self.path), {"pfeilbr/private", "pfeilbr/zgone"})
+
+    def test_unanswered_recorded_repos_are_kept(self):
+        crl.write_gone(self.BAD[:1], self.path, keep={"pfeilbr/still-private"})
+        self.assertIn("pfeilbr/still-private", crl.recorded(self.path))
 
     def test_missing_file_records_nothing(self):
         self.assertEqual(crl.recorded(self.path), set())
