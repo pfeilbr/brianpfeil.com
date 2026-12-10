@@ -111,11 +111,21 @@ def bring_forward() -> str:
 
 
 def restore(state: str) -> None:
+    """Best effort: a cosmetic restore must never throw away a finished capture (2026-12-10: closing the Instagram
+    tab left window 1 with fewer tabs than the saved index, "Invalid tab index entered", and the harvest failed)."""
     prev, _, old = state.partition("|")
-    if old:
-        osa('tell application "Google Chrome" to set active tab index of window 1 to ' + old)
+    if old.isdigit():
+        try:
+            osa('tell application "Google Chrome"\nif (count of windows) > 0 then\n'
+                f'if (count of tabs of window 1) >= {old} then set active tab index of window 1 to {old}\n'
+                'end if\nend tell')
+        except Fail as e:
+            print(f"harvest: could not restore the previous tab ({e})", file=sys.stderr)
     if prev and prev != "Google Chrome":
-        osa(f'tell application "System Events" to set frontmost of process "{prev}" to true')
+        try:
+            osa(f'tell application "System Events" to set frontmost of process "{prev}" to true')
+        except Fail as e:
+            print(f"harvest: could not restore the front app ({e})", file=sys.stderr)
 
 
 def main_world(body: str) -> None:
