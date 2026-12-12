@@ -193,6 +193,9 @@ mtb-build: ## Rebuild data/mtb.json for /mountain-biking/ from tools/mtb/page.ya
 mtb-release: ## Rebuild data/mtb.json for /mountain-biking/ from tools/mtb/page.yaml and upload its photos to the CDN ([DATA_ONLY=1] [DRY_RUN=1]; aws sso login first)
 	uv run --with pillow --with pyyaml tools/mtb/build.py --release $(if $(DATA_ONLY),--data-only,) $(if $(DRY_RUN),--dry-run,)
 
+mtb-picker: ## Pick the photos and videos on /mountain-biking/ in a new Chrome window (http://127.0.0.1:8791; Save rewrites tools/mtb/page.yaml and the preview)
+	uv run --with pillow --with pyyaml tools/mtb/picker.py $(if $(NO_OPEN),--no-open,)
+
 test-mtb: ## Tests for the /mountain-biking/ builder and its data check, and a check of data/mtb.json (strings in all nine languages, no preview build)
 	python3 -m unittest discover -s tools/mtb -p 'test_*.py'
 	python3 tools/mtb/check_data.py

@@ -326,7 +326,11 @@ touching a template:
   which reel (Instagram shortcode, already on /media/) and photo goes where. `make mtb-build` joins it with
   `data/media.yaml`, makes WebP sizes of the page's own photos (`tools/mtb/src/`, not in git) and writes
   `data/mtb.json` as a **preview** (`"local": true`, photos under `static/mtb-local/`, git-ignored);
-  `make mtb-release` uploads the photos to the CDN under `mtb/` and drops the flag. `make test-mtb` (verify and CI)
+  `make mtb-release` uploads the photos to the CDN under `mtb/` and drops the flag. `make mtb-picker` (B, 2026-12-12: "a ui picker for any images or videos ... in new chrome window";
+  http://127.0.0.1:8791, launch config `mtb-picker`) is where B chooses what each spot shows: every video and photo
+  on /media/, the page's own photos and the screened candidates in `tools/mtb/src/_candidates/` (only frames with
+  nobody else in them; photos he drops in are marked unscreened). Save rewrites the `reels:`/`photos:` lists in
+  `page.yaml` and rebuilds the preview; it never uploads. `make test-mtb` (verify and CI)
   fails on a preview build, so one can never ship. Every sentence is i18n, keyed by the yaml's keys
   (`mtb_place_<key>`, `mtb_bike_<key>`, `mtb_gear_<key>[_note]`, `mtb_tip_<key>[_body]`, `mtb_city_<key>[_blurb]`,
   `mtb_transit_<key>`, `mtb_kind_*`, `mtb_level_*`, `mtb_link_*`), in all nine files between the

@@ -123,6 +123,7 @@ See [`tools/instagram-media/README.md`](tools/instagram-media/README.md).
 | `make apps-icon` | Write an app's tile for `/apps/` to `static/images/apps/<KEY>.webp`, from its own icon (`FROM=`) or an emoji (`EMOJI=`) |
 | `make food-publish` | Publish a food gallery to `/food/` (`KEY=` collection id; reads the media library's export from S3, uploads web sizes, writes `data/food.json`) |
 | `make mtb-build` | Rebuild `data/mtb.json` for `/mountain-biking/` from `tools/mtb/page.yaml` as a local preview (photos under `static/mtb-local/`, never committed; `DRY_RUN=1`) |
+| `make mtb-picker` | Pick which photos and videos each part of `/mountain-biking/` shows, in a new Chrome window (http://127.0.0.1:8791; Save rewrites `tools/mtb/page.yaml` and rebuilds the preview; `NO_OPEN=1`) |
 | `make mtb-release` | The same, with the photos uploaded to the CDN and the data pointed at it (`DATA_ONLY=1`, `DRY_RUN=1`; `aws sso login` first) |
 | `make food-combine` | Fold every `/food/` collection into the one "everything i eat" (sushi, chinese, everything else; every video kept). `food-publish` runs it |
 | `make og-photos` | Share-card backdrops for `/media/`, `/food/` and `/movies/` with four of each page's photos (`assets/og/base-*.jpg`). `food-combine` and `make refresh` run it |

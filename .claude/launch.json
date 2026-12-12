@@ -36,6 +36,15 @@
         "1314"
       ],
       "port": 1314
+    },
+    {
+      "name": "mtb-picker",
+      "runtimeExecutable": "make",
+      "runtimeArgs": [
+        "mtb-picker",
+        "NO_OPEN=1"
+      ],
+      "port": 8791
     }
   ]
 }
