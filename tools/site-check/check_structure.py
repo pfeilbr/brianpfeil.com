@@ -7,7 +7,9 @@ What it holds in place, on a built site (hugo --minify first):
     about), in every language; the footer links learn, projects and
     "Off the clock", whose page links media, movies, music and subscriptions;
   - the home page is the bento grid (B, 2026-12-04): the five filter chips
-    and a tile linking every section (HOME_TILES), the guides tile included;
+    and a tile linking every section (HOME_TILES), the guides tile included,
+    plus the "latest" tile beside the intro (B, 2026-12-12: the newest thing
+    on the site, whatever kind it is);
   - /post/ lists articles only and /notes/ lists lab notes only (a lab note
     is a generated-*.md post; see the cascade in content/post/_index.md),
     and both exist in every language;
@@ -175,6 +177,8 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
             errors.append(f"/{lang}/: home page has no {HOME_CHIPS} filter chips")
         if "hub-guides" not in html:
             errors.append(f"/{lang}/: home page has no guides tile")
+        if not re.search(r'id="?hub-latest"?[\s>]', tiles):
+            errors.append(f"/{lang}/: home page has no latest tile (the newest thing, beside the intro)")
         f = page(public, lang, "off-the-clock")
         if not f.exists():
             errors.append(f"/{lang}/off-the-clock/: not built")

@@ -41,12 +41,23 @@ project page (matched by the bundle's `repo` param) and the old
 intro tile (photo, a headline whose second line rotates through `hub_rot_1..8`,
 `hub_bio`, every profile in `data/home.yaml` `social` as a row of icons in each
 network's colour), then a tile for every section, work and life mixed, each
-drawn from that section's own data file: the newest reel (plays muted while on
-screen), guides ("By day"), food, movies, outdoors, music, Instagram, apps,
+drawn from that section's own data file: the **latest** tile (below), guides
+("By day"), food, movies, outdoors, music, Instagram, apps,
 projects, courses, articles, skiing (skiing.brianpfeil.com), then small tiles
 for lab notes, GitHub, Learn, AI radar, subscriptions, tech digest, résumé and
 `/off-the-clock/`. A tile's kicker is `hub_<key>_title`, its title
 `hub_<key>_blurb`; the whole tile is one link (`partials/hub/head.html`).
+**The tile beside the intro is whatever is newest on the site** (`#hub-latest`;
+B, 2026-12-12: "the most recent thing ... up top on the right ... that's the
+spot for highlighting whatever's new"): the latest article, guide, project,
+course, food gallery or Instagram item by date (same day: in that order). A
+reel plays muted while on screen; a photo or food gallery fills the tile; an
+article, guide or project shows the image its front matter names as `cover`
+(or `hero`), then title, summary and date. Kickers are `hub_reel` and
+`hub_latest_<kind>`. A new kind of content = one more candidate in
+`layouts/index.html` and its `hub_latest_<kind>` string in all nine files.
+Give a new article a `cover` so the tile has a picture. When the latest thing
+is not the newest Instagram item, the Instagram tile starts with it instead.
 Five chips (`hub_f_*`) dim every tile outside one side (`data-f`). The home
 page alone is 74rem wide (`.hub-main`); the CSS is the "Home: bento grid"
 block at the end of `main.css`. Archive and Tags are footer-only. The footer's site map

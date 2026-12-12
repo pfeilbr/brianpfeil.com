@@ -10,6 +10,7 @@
 
    A tile's kicker is its section name (hub_<key>_title) and its title the
    pitch (hub_<key>_blurb); the whole tile is one link (partials/hub/head.html).
+   The tile beside the intro is whatever is newest on the site (#hub-latest).
    tools/site-check/check_structure.py holds the set of tiles in place. */ -}}
 {{ $lang := .Site.Language.Lang }}
 {{ $prefix := cond (eq $lang hugo.Sites.Default.Language.Lang) "/" (printf "/%s/" $lang) }}
@@ -99,18 +100,70 @@
     </nav>
   </section>
 
-  {{- /* The newest reel, playing muted once it is on screen (the script
-     below; not with reduced motion or Save-Data). */}}
-  {{ $reel := false }}
-  {{ if $media }}{{ range $media.items }}{{ if and (not $reel) (eq .kind "video") }}{{ $reel = . }}{{ end }}{{ end }}{{ end }}
-  {{ with $reel }}
+  {{- /* The newest thing on the site, whatever it is (B, 2026-12-12: "the most
+     recent thing ... up top on the right ... that's the spot for highlighting
+     whatever's new"): the latest article, guide, project, course, food gallery
+     or Instagram item, by date. On the same day the rarer kind wins (the
+     number after the date). A reel plays muted once it is on screen (the
+     script below; not with reduced motion or Save-Data). An article, guide or
+     project shows its `cover` (or `hero`) image when it names one. */}}
+  {{ $cands := slice }}
+  {{ range first 1 $articles }}{{ $cands = $cands | append (dict "at" (printf "%s 6" (.Date.Format "2006-01-02")) "kind" "article" "f" "work" "page" .) }}{{ end }}
+  {{ with hugo.Sites.Default.GetPage "/architecture" }}{{ range first 1 .Pages.ByDate.Reverse }}
+    {{ $p := . }}{{ range .Translations }}{{ if eq .Language.Lang $lang }}{{ $p = . }}{{ end }}{{ end }}
+    {{ $cands = $cands | append (dict "at" (printf "%s 5" (.Date.Format "2006-01-02")) "kind" "guide" "f" "work" "page" $p) }}
+  {{ end }}{{ end }}
+  {{ with site.GetPage "/projects" }}{{ range first 1 .Pages.ByDate.Reverse }}{{ $cands = $cands | append (dict "at" (printf "%s 4" (.Date.Format "2006-01-02")) "kind" "project" "f" "make" "page" .) }}{{ end }}{{ end }}
+  {{ with hugo.Data.courses }}{{ range first 1 (sort (where .courses "updated" "ne" nil) "updated" "desc") }}{{ $cands = $cands | append (dict "at" (printf "%s 3" .updated) "kind" "course" "f" "work" "course" .) }}{{ end }}{{ end }}
+  {{ with hugo.Data.food }}{{ range first 1 .collections }}{{ if .date }}{{ $cands = $cands | append (dict "at" (printf "%s 2" .date) "kind" "food" "f" "taste" "food" .) }}{{ end }}{{ end }}{{ end }}
+  {{ if $media }}{{ range first 1 $media.items }}{{ if .date }}{{ $cands = $cands | append (dict "at" (printf "%s 1" .date) "kind" "media" "f" "out" "item" .) }}{{ end }}{{ end }}{{ end }}
+  {{ $latest := dict "kind" "none" }}
+  {{ range first 1 (sort $cands "at" "desc") }}{{ $latest = . }}{{ end }}
+  {{ $when := "" }}{{ with $latest.at }}{{ $when = time.AsTime (substr . 0 10) | time.Format ":date_long" }}{{ end }}
+
+  {{ if eq $latest.kind "media" }}
+  {{ with $latest.item }}
   {{ $m := index .media 0 }}
-  <article class="bt bt-photo c4 r5" data-f="out">
+  {{ $t := index (split .caption "\n") 0 | plainify | truncate 70 }}
+  <article class="bt bt-photo c4 r5" data-f="out" id="hub-latest" data-latest="{{ cond (eq .kind "video") "reel" "photo" }}">
+    {{ if eq .kind "video" }}
     <video class="bt-vid" muted loop playsinline preload="none" poster="{{ $media.base_url }}{{ index $m.grid 1 }}" data-src="{{ $media.base_url }}{{ $m.src }}" aria-hidden="true" tabindex="-1"></video>
+    {{ else }}
+    <img class="bt-bg" src="{{ $media.base_url }}{{ index $m.grid 1 }}" alt="" decoding="async" width="720" height="960">
+    {{ end }}
     <div class="bt-cap">
-      {{ partial "hub/head.html" (dict "href" (printf "%smedia/#%s" $prefix .id) "k" (i18n "hub_reel") "t" (index (split .caption "\n") 0 | plainify | truncate 70)) }}
+      {{ partial "hub/head.html" (dict "href" (printf "%smedia/#%s" $prefix .id) "k" (i18n (cond (eq .kind "video") "hub_reel" "hub_latest_photo")) "t" (default (i18n "media_untitled") $t)) }}
     </div>
   </article>
+  {{ end }}
+  {{ else if eq $latest.kind "food" }}
+  {{ with $latest.food }}
+  <article class="bt bt-photo c4 r5" data-f="taste" id="hub-latest" data-latest="food">
+    {{ range first 1 .sections }}{{ range first 1 .items }}<img class="bt-bg" src="{{ hugo.Data.food.base_url }}{{ index .g (sub (len .g) 1) }}" alt="" decoding="async" width="720" height="1280">{{ end }}{{ end }}
+    <div class="bt-cap">
+      {{ partial "hub/head.html" (dict "href" (printf "%sfood/" $prefix) "k" (i18n "hub_latest_food") "t" .title) }}
+    </div>
+  </article>
+  {{ end }}
+  {{ else if eq $latest.kind "course" }}
+  {{ with $latest.course }}
+  <article class="bt bt-new c4 r5" data-f="work" id="hub-latest" data-latest="course">
+    {{ partial "hub/head.html" (dict "href" (printf "/courses/%s/" .slug) "k" (i18n "hub_latest_course") "t" .title) }}
+    {{ with .description }}<p class="bt-p">{{ . | truncate 180 }}</p>{{ end }}
+    {{ partial "hub/foot.html" $when }}
+  </article>
+  {{ end }}
+  {{ else if ne $latest.kind "none" }}
+  {{ with $latest.page }}
+  {{ $cover := false }}
+  {{ with (.Params.cover | default .Params.hero) }}{{ $cover = $latest.page.Resources.Get . }}{{ end }}
+  <article class="bt bt-new c4 r5" data-f="{{ $latest.f }}" id="hub-latest" data-latest="{{ $latest.kind }}">
+    {{ with $cover }}{{ $c := .Resize "960x webp q82" }}<img class="bt-new-img" src="{{ $c.RelPermalink }}" alt="" decoding="async" width="{{ $c.Width }}" height="{{ $c.Height }}">{{ end }}
+    {{ partial "hub/head.html" (dict "href" .RelPermalink "k" (i18n (printf "hub_latest_%s" $latest.kind)) "t" .Title) }}
+    {{ with (.Params.summary | default .Description) }}<p class="bt-p">{{ . | plainify | truncate 170 }}</p>{{ end }}
+    {{ partial "hub/foot.html" $when }}
+  </article>
+  {{ end }}
   {{ end }}
 
   {{- /* By day: the job, then the guides -- what nobody else has. */}}
@@ -173,12 +226,13 @@
   </article>
   {{ end }}
 
-  {{- /* The next six Instagram items after the reel, each opening on /media/. */}}
+  {{- /* Six Instagram items, each opening on /media/: the six after the
+     newest when that one is the "latest" tile above, else the newest six. */}}
   {{ if and $media $media.items }}
   <article class="bt c6 r4" data-f="out">
     {{ partial "hub/head.html" (dict "href" (printf "%smedia/" $prefix) "k" (i18n "hub_ig_title") "t" (i18n "hub_media_blurb")) }}
     <div class="bt-strip bt-grow">
-      {{ range first 6 (after 1 $media.items) }}{{ $m := index .media 0 }}
+      {{ range first 6 (after (cond (eq $latest.kind "media") 1 0) $media.items) }}{{ $m := index .media 0 }}
       <a href="{{ $prefix }}media/#{{ .id }}" aria-label="{{ cond (ne .caption "") (.caption | plainify | truncate 80) (i18n "media_untitled") }}"{{ if and $m.color (findRE `^#[0-9a-f]{6}$` $m.color) }} style="background-color:{{ $m.color | safeCSS }}"{{ end }}><img src="{{ $media.base_url }}{{ if $m.grid }}{{ index $m.grid 0 }}{{ else }}{{ $m.thumb }}{{ end }}" alt="" loading="lazy" decoding="async" width="360" height="450"></a>
       {{ end }}
     </div>
@@ -254,8 +308,8 @@
 <div class="hub-after">{{ partial "newsletter.html" . }}</div>
 
 <script>
-/* The home grid: the rotating headline, the side filter, and the reel that
-   plays only while it is on screen. Everything is readable without it. */
+/* The home grid: the rotating headline, the side filter, and the reel (when
+   the latest thing is one) that plays only while it is on screen. Everything is readable without it. */
 (function () {
   var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var rot = document.getElementById("bt-rot");

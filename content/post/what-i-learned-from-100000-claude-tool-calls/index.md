@@ -7,6 +7,7 @@ lastmod = "2026-12-12"
 draft = false
 categories = []
 tags = ["ai", "claude", "claude-code", "llm", "automation", "productivity"]
+cover = "images/claude-code-102007-tool-calls-in-49-days-by-type.webp"
 summary = "Seven weeks of Claude Code transcripts, counted: 3,218 sessions, 102,007 tool calls, and every time I had to correct it. Thirteen things I do differently now, each with something you can copy."
 
 +++

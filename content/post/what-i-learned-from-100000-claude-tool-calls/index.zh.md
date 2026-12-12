@@ -7,6 +7,7 @@ lastmod = "2026-12-12"
 draft = false
 categories = []
 tags = ["ai", "claude", "claude-code", "llm", "automation", "productivity"]
+cover = "images/claude-code-102007-tool-calls-in-49-days-by-type.webp"
 summary = "把七周的 Claude Code 会话记录数了一遍：3,218 个会话，102,007 次工具调用，以及我每一次不得不纠正它的地方。十三条我现在的做法，每条都有可以直接拿去用的提示词或规则。"
 description = "七周的 Claude Code 会话记录统计：3,218 个会话、102,007 次工具调用，总结出十三条可直接照做的经验。"
 

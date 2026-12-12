@@ -23,7 +23,8 @@ def home(pre):
         f'<a class=bt-link href="{u}">{u}</a>' for u in cs.OFF_THE_CLOCK_SITES)
     chips = "<button class=bt-chip data-f=x>x</button>" * cs.HOME_CHIPS
     return (nav(pre) + f'<div class=bt-chips>{chips}</div>'
-            f'<div class=bt-grid id=bt-grid><article id=hub-guides>{tiles}</article></div><script>'
+            f'<div class=bt-grid id=bt-grid><article id=hub-latest data-latest=article>x</article>'
+            f'<article id=hub-guides>{tiles}</article></div><script>'
             + "<footer>" + "".join(f"<a href={pre}/{p}/ class=f>{p}</a>" for p in cs.FOOTER_MAP) + "</footer>")
 
 
@@ -107,6 +108,10 @@ class StructureTest(unittest.TestCase):
     def test_missing_tile_fails(self):
         self.write(cs.page(self.public, "fr", ""), home("/fr").replace("href=/fr/food/>", "href=/fr/x/>"))
         self.assertIn("/fr/: home grid has no tile for food", self.check())
+
+    def test_missing_latest_tile_fails(self):
+        self.write(cs.page(self.public, "ko", ""), home("/ko").replace("id=hub-latest", "id=x"))
+        self.assertTrue(any(e.startswith("/ko/: home page has no latest tile") for e in self.check()))
 
     def test_a_note_on_the_articles_page_fails(self):
         self.write(cs.page(self.public, "en", "post"), row("article-one") + row("a"))

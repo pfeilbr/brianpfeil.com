@@ -4096,6 +4096,9 @@ html[data-theme="dark"] .bt[data-f="make"]  { --acc: #b596ff; }
 .bt-photo:hover .bt-vid, .bt-photo:hover .bt-bg { transform: scale(1.04); }
 .bt-photo .bt-cap { position: relative; padding: 4rem 1.25rem 1.25rem; background: linear-gradient(transparent, rgba(0, 0, 0, 0.85)); }
 .bt-photo .bt-link, .bt-photo .bt-k { color: #fff; }
+/* The "latest" tile when the newest thing is a page (article, guide,
+   project) or a course: its cover across the top, then the words. */
+.bt-new-img { display: block; width: calc(100% + 2.5rem); max-width: none; height: auto; margin: -1.25rem -1.25rem 1rem; border-bottom: 1px solid var(--border); background: #0f1115; }
 /* The intro tile. */
 .bt-hi { justify-content: center; padding: 1.5rem; background: radial-gradient(120% 120% at 0 0, color-mix(in srgb, var(--brand) 14%, transparent), transparent 55%), var(--bg-subtle); }
 .bt-hi:hover { border-color: var(--border); }
