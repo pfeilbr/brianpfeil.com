@@ -40,19 +40,7 @@
   {{- range .AllTranslations }}{{ if eq .Site.Language.Lang hugo.Sites.Default.Language.Lang }}{{ $xdefault = .Permalink }}{{ end }}{{ end }}
   <link rel="alternate" hreflang="x-default" href="{{ $xdefault }}">
   {{- end }}
-  <script>
-  /* Runs before first paint so the page never flashes the wrong theme.
-     Explicit choice wins; otherwise follow the OS. Key/values kept from the
-     previous DarkReader implementation so existing visitors keep their setting. */
-  (function() {
-    var stored = null;
-    try { stored = localStorage.getItem("DARK_MODE_ENABLED_KEY"); } catch (e) {}
-    var dark = stored === "true" ? true
-      : stored === "false" ? false
-      : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-  })();
-  </script>
+  {{ partial "theme-init.html" . }}
   <script>
   /* Language routing. Runs before first paint so a redirect never shows the
      wrong language first.

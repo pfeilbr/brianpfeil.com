@@ -1,0 +1,29 @@
+{{- /* A post that is a whole self-contained page of its own (B, 2026-12-12:
+   the Pfeil & Boretski family history). Front matter names the file under
+   assets/ as `standalone`; it is served as-is, without baseof, the site nav
+   or main.css, because its own full-width layout, sticky nav and drawer
+   clash with the site's. The post still counts as an article: /post/ lists
+   it, the home "latest" tile shows its `cover`, feeds and search carry the
+   index.md body. Only the head gains the site's canonical URL, share image,
+   favicons, and the site's colours, Inter and dark mode
+   (css/standalone-site.css remaps the page's own tokens). Content changes go in the file's own generator, not here. */ -}}
+{{- $src := resources.Get .Params.standalone -}}
+{{- if not $src }}{{ errorf "%s: standalone = %q is not a file under assets/" .File.Path .Params.standalone }}{{ end -}}
+{{- $img := "" -}}
+{{- with .Params.cover }}{{ with $.Resources.Get . }}{{ $img = (.Resize "1200x webp q84").Permalink }}{{ end }}{{ end -}}
+{{- $head := slice
+  (printf `<link rel="canonical" href="%s">` (partial "canonical-url.html" .))
+  (printf `<meta property="og:url" content="%s">` .Permalink)
+  (printf `<meta property="og:site_name" content="%s">` site.Title)
+  (printf `<meta property="article:published_time" content="%s">` (.Date.Format "2006-01-02"))
+  (printf `<meta name="author" content="%s">` (.Params.author | default site.Params.author))
+  `<meta name="twitter:card" content="summary_large_image">`
+-}}
+{{- with $img }}{{ $head = $head | append (printf `<meta property="og:image" content="%s">` .) (printf `<meta name="twitter:image" content="%s">` .) }}{{ end -}}
+{{- $head = $head | append (partial "head-icons.html" . | string) -}}
+{{- /* The site's look: theme before first paint, Inter, then the token remap
+   that gives the page the site's colours and dark mode (assets/css/standalone-site.css). */ -}}
+{{- $css := resources.Get "css/standalone-site.css" | minify | fingerprint -}}
+{{- $head = $head | append (partial "theme-init.html" . | string) (partial "head-fonts.html" . | string) (printf `<link rel="stylesheet" href="%s" integrity="%s">` $css.RelPermalink $css.Data.Integrity) -}}
+{{- $head = $head | append (printf `<link rel="alternate" type="application/rss+xml" title="%s" href="%sindex.xml">` site.Title hugo.Sites.Default.Home.Permalink) -}}
+{{- replace $src.Content "</head>" (printf "%s\n</head>" (delimit $head "\n")) 1 | safeHTML -}}

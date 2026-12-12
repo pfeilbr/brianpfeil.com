@@ -1,0 +1,107 @@
+/* Site look for standalone pages (layouts/post/standalone.html).
+   A standalone page keeps its own layout and script but takes the site's
+   colours, type and dark mode from here, loaded after the page's own
+   <style>. It remaps the page's tokens to main.css's palette; the colours
+   that mean something in the page (the two family lines, proven / likely /
+   unknown, the gold of my own line) stay, toned for dark.
+   B, 2026-12-12: "make sure the color scheme etc fits into the site". */
+
+:root {
+  color-scheme: light;
+  --bg: #f9fafb;
+  --paper: #ffffff;
+  --ink: #1f2937;
+  --body: #374151;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --line-strong: #d1d5db;
+  --soft: #f3f4f6;
+  --accent: #0c779e;
+  --on-ink: #ffffff;
+  --gold: #d9a441;
+  --gold-soft: #f3d998;
+  --you: #fff4d2;
+  --rule: #e5e7eb;
+  --curve: #9ca3af;
+  --nav-bg: rgba(255, 255, 255, 0.92);
+  --hero: linear-gradient(160deg, #111827 0%, #1f2937 55%, #0c4a5e 100%);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.05), 0 6px 20px rgb(0 0 0 / 0.06);
+  --shadow-node: 0 1px 3px rgb(0 0 0 / 0.08);
+  --shadow-hover: 0 6px 16px rgb(0 0 0 / 0.14);
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, "Iowan Old Style", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body { background: var(--bg); color: var(--ink); }
+a { color: var(--accent); }
+
+.hero { background: var(--hero); color: #f0f2f5; }
+nav.top { background: var(--nav-bg); }
+
+.finding p, .flag p, .q details, .nx p { color: var(--body); }
+[style*="rgb(72, 66, 58)"] { color: var(--body) !important; }
+
+.chip.on, .btn { color: var(--on-ink); }
+.node { box-shadow: var(--shadow-node); }
+.node:hover { box-shadow: var(--shadow-hover); }
+.node.unknown { background: var(--soft); }
+.node.sel { outline-color: var(--gold); }
+.dn.line { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold-soft), var(--shadow-node); }
+.dn.you { background: var(--you); }
+.dn .tg { border-color: var(--line-strong); }
+.dkey i { border-top-color: var(--gold); }
+.dkey i.d { border-top-color: var(--curve); }
+.tabs button.on { box-shadow: var(--shadow-node); }
+table.rec tr.r:hover td { background: var(--soft); }
+.q textarea { background: var(--paper); color: var(--ink); }
+#scrim { background: rgb(15 17 21 / 0.4); }
+#lightbox { background: rgb(15 17 21 / 0.92); }
+
+/* The charts are SVG drawn by the page's script with fixed colours;
+   CSS beats a presentation attribute. */
+path[stroke="#bfb29a"] { stroke: var(--curve); }
+path[stroke="#d9a441"] { stroke: var(--gold); }
+line[stroke="#e7dfcf"] { stroke: var(--rule); }
+text[fill="#2a2622"] { fill: var(--ink); }
+text[fill="#6c645a"] { fill: var(--muted); }
+
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0f1115;
+    --paper: #171a21;
+    --ink: #d5d9e0;
+    --body: #c4cad4;
+    --muted: #a5adba;
+    --line: #2a2f3a;
+    --line-strong: #3a414f;
+    --soft: #1e222b;
+    --accent: #4ab8e0;
+    --on-ink: #0f1115;
+    --gold: #d9a441;
+    --gold-soft: #5c4a1c;
+    --you: #33290f;
+    --rule: #2a2f3a;
+    --curve: #7b8494;
+    --nav-bg: rgba(23, 26, 33, 0.92);
+    --hero: linear-gradient(160deg, #0b0d11 0%, #171a21 55%, #0b3a4a 100%);
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 20px rgb(0 0 0 / 0.3);
+    --shadow-node: 0 1px 3px rgb(0 0 0 / 0.4);
+    --shadow-hover: 0 6px 16px rgb(0 0 0 / 0.5);
+    --pfeil: #7fb0e0; --pfeil-bg: #18273a;
+    --boretski: #e3906b; --boretski-bg: #35221a;
+    --proven: #5cc489; --proven-bg: #15301f;
+    --likely: #e3ad55; --likely-bg: #36290f;
+    --unknown: #a0a6b2; --unknown-bg: #23262e;
+    --warn: #f08f7c; --warn-bg: #3a1d17;
+  }
+  html[data-theme="dark"] .type.census { background: #18273a; color: #9cc3ea; }
+  html[data-theme="dark"] .type.grave { background: #232a17; color: #b8c78a; }
+  html[data-theme="dark"] .type.obituary { background: #32192c; color: #e0a3cf; }
+  html[data-theme="dark"] .type.news { background: #36290f; color: #e8be6e; }
+  html[data-theme="dark"] .type.index { background: #23262e; color: #b5bac4; }
+  html[data-theme="dark"] .type.marriage { background: #381a1f; color: #ec9aa6; }
+  html[data-theme="dark"] .recimg, html[data-theme="dark"] .recmini img { filter: brightness(0.9); }
+  html[data-theme="dark"] text[fill="#9a6b3a"] { fill: #d1a06a; }
+  html[data-theme="dark"] line[stroke="#b9895a"] { stroke: #8a6a45; }
+}
