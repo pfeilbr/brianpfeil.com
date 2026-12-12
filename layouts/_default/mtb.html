@@ -1,0 +1,518 @@
+{{ define "main" }}
+{{- /* /mountain-biking/: drawn in the browser from /data/mtb.json, which
+   tools/mtb/build.py writes from tools/mtb/page.yaml (places, links, trails,
+   which reels and photos go where) and data/media.yaml (the reels, already on
+   the CDN). Sections: where I ride (by kind of riding, every place with its
+   links and its named trails), city riding (his Instagram reels, played from
+   this site's CDN, each linking its post), bikes, gear, tips, and the places
+   still on the list. The template supplies the shell and every translated
+   string: all prose is i18n, looked up per key here (mtb_place_<key>,
+   mtb_bike_<key>, mtb_tip_<key>, ...), so the JSON holds names, links and
+   file names only. Reel captions are his own words and stay as posted. */ -}}
+{{ $d := hugo.Data.mtb }}
+{{ $S := dict }}
+{{- /* key -> translated string, for every keyed string the data implies. */ -}}
+{{ with $d }}
+  {{ range .groups }}{{ $k := partial "inline/mtb-k.html" . }}
+    {{ $S = merge $S (dict (printf "group_%s" .) (i18n (printf "mtb_group_%s" $k)) (printf "group_%s_blurb" .) (i18n (printf "mtb_group_%s_blurb" $k))) }}
+  {{ end }}
+  {{ range .places }}{{ $k := partial "inline/mtb-k.html" .key }}
+    {{ $S = merge $S (dict (printf "place_%s" .key) (i18n (printf "mtb_place_%s" $k))) }}
+    {{ with .kind }}{{ $S = merge $S (dict (printf "kind_%s" .) (i18n (printf "mtb_kind_%s" (partial "inline/mtb-k.html" .)))) }}{{ end }}
+    {{ with .surface }}{{ $S = merge $S (dict (printf "surface_%s" .) (i18n (printf "mtb_surface_%s" (partial "inline/mtb-k.html" .)))) }}{{ end }}
+    {{ range .trails }}{{ with .level }}{{ $S = merge $S (dict (printf "level_%s" .) (i18n (printf "mtb_level_%s" (partial "inline/mtb-k.html" .)))) }}{{ end }}{{ end }}
+  {{ end }}
+  {{ range slice "places" "wishlist" "city" "bikes" "gear" "tips" }}
+    {{ range index $d . }}{{ range .links }}
+      {{ $S = merge $S (dict (printf "link_%s" .type) (i18n (printf "mtb_link_%s" (partial "inline/mtb-k.html" .type)))) }}
+    {{ end }}{{ end }}
+  {{ end }}
+  {{ range .city }}{{ $k := partial "inline/mtb-k.html" .key }}
+    {{ $S = merge $S (dict (printf "city_%s" .key) (i18n (printf "mtb_city_%s" $k)) (printf "city_%s_blurb" .key) (i18n (printf "mtb_city_%s_blurb" $k))) }}
+  {{ end }}
+  {{ range .bikes }}{{ $k := partial "inline/mtb-k.html" .key }}
+    {{ $S = merge $S (dict (printf "bike_%s" .key) (i18n (printf "mtb_bike_%s" $k))) }}
+    {{- /* A bike is named in the data (a proper noun); an entry with no name takes a translated title. */}}
+    {{ if not .name }}{{ $S = merge $S (dict (printf "bike_%s_name" .key) (i18n (printf "mtb_bike_%s_name" $k))) }}{{ end }}
+  {{ end }}
+  {{ range .gear }}{{ $k := partial "inline/mtb-k.html" .key }}
+    {{ $S = merge $S (dict (printf "gear_%s" .key) (i18n (printf "mtb_gear_%s" $k)) (printf "gear_%s_note" .key) (i18n (printf "mtb_gear_%s_note" $k))) }}
+  {{ end }}
+  {{ range .tips }}{{ $k := partial "inline/mtb-k.html" .key }}
+    {{ $S = merge $S (dict (printf "tip_%s" .key) (i18n (printf "mtb_tip_%s" $k)) (printf "tip_%s_body" .key) (i18n (printf "mtb_tip_%s_body" $k))) }}
+  {{ end }}
+  {{ range .transit }}{{ $S = merge $S (dict (printf "transit_%s" .key) (i18n (printf "mtb_transit_%s" (partial "inline/mtb-k.html" .key)))) }}{{ end }}
+{{ end }}
+{{ $sections := slice "where" "city" "bikes" "gear" "tips" "next" }}
+{{ $T := dict
+  "s" $S
+  "lang" .Site.Language.Lang
+  "error" (i18n "data_load_error")
+  "close" (i18n "media_close")
+  "prev" (i18n "media_prev")
+  "next" (i18n "media_next")
+  "dialog" (i18n "media_viewer")
+  "position" (i18n "media_position" (dict "n" "{n}" "total" "{total}"))
+  "trails" (i18n "mtb_trails" (dict "n" "{n}"))
+  "directions" (i18n "mtb_directions")
+  "miles" (i18n "mtb_miles" (dict "n" "{n}"))
+  "fav" (i18n "mtb_fav")
+  "rode" (i18n "mtb_rode" (dict "years" "{years}"))
+  "play" (i18n "mtb_play")
+  "onIg" (i18n "mtb_on_ig")
+  "now" (i18n "mtb_now")
+  "more" (i18n "mtb_more" (dict "n" "{n}"))
+  "stats" (dict
+    "places" (i18n "mtb_stat_places" (dict "n" "{n}"))
+    "states" (i18n "mtb_stat_states" (dict "n" "{n}"))
+    "reels" (i18n "mtb_stat_reels" (dict "n" "{n}"))
+    "trails" (i18n "mtb_stat_trails" (dict "n" "{n}")))
+  "transitTitle" (i18n "mtb_transit_title")
+  "transitBlurb" (i18n "mtb_transit_blurb")
+}}
+<article class="mtb">
+  <header class="mtb-hero">
+    <div class="mtb-hero-text">
+      <h1 class="mtb-h1">{{ .Title }}</h1>
+      <p class="mtb-intro">{{ i18n "mtb_intro" }}</p>
+      <ul class="mtb-stats" id="mtb-stats" aria-live="polite"></ul>
+    </div>
+    <div class="mtb-hero-media" id="mtb-hero"></div>
+  </header>
+
+  <nav class="food-jump mtb-jump" aria-label="{{ i18n "food_jump" }}">
+    {{ range $sections }}<a href="#{{ . }}">{{ i18n (printf "mtb_nav_%s" .) }}</a>{{ end }}
+  </nav>
+
+  <div class="prose">{{ .Content }}</div>
+  <noscript><p class="data-error">{{ i18n "data_noscript" (dict "url" "/data/mtb.json") | safeHTML }}</p></noscript>
+
+  <div id="mtb-root" aria-busy="true">
+    {{ range $sections }}
+    <section class="mtb-sec" id="{{ . }}">
+      <h2 class="mtb-h2">{{ i18n (printf "mtb_%s_title" .) }}</h2>
+      <p class="mtb-blurb">{{ i18n (printf "mtb_%s_blurb" .) }}</p>
+      <div class="mtb-body" data-sec="{{ . }}"></div>
+    </section>
+    {{ end }}
+  </div>
+</article>
+
+{{ partial "data-render.html" . }}
+<script>
+(function () {
+  var D = window.DataPage, el = D.el.bind(D);
+  var T = {{ $T | jsonify | safeJS }};
+  var S = T.s;
+  var root = document.getElementById("mtb-root");
+  var data, items = [];     /* everything the viewer can show, in page order */
+  var overlay, stage, caption, counter, igLink, current = 0, lastFocused = null;
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function body(sec) { return root.querySelector('[data-sec="' + sec + '"]'); }
+  function photoBase(p) { return p.m ? data.media_base : data.photo_base; }
+  function years(list) {
+    if (!list || !list.length) return "";
+    return list.length > 2 ? list[0] + "–" + list[list.length - 1] : list.join(", ");
+  }
+  function mapsUrl(q) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q); }
+
+  /* One photo or reel as a tile that opens the viewer. `label` is its alt text. */
+  function tile(m, label, cls, eager) {
+    var isReel = !!m.src;
+    var base = isReel ? data.media_base : photoBase(m);
+    var a = el(isReel ? "button" : "a", "mtb-tile" + (cls ? " " + cls : "") + (isReel ? " is-reel" : ""));
+    if (isReel) { a.type = "button"; a.setAttribute("aria-label", T.play + ": " + label); }
+    else { a.href = base + m.s; a.setAttribute("aria-label", label); }
+    a.dataset.idx = items.length;
+    var img = el("img");
+    /* A reel's grid sizes are square crops; a 9:16 tile (the hero, the city rows) takes the whole poster. */
+    var g = (isReel && /mtb-tall/.test(cls || "")) ? [] : (m.g || []);
+    img.src = base + (g[0] || m.poster || m.s);
+    if (g.length > 1) img.srcset = base + g[0] + " 360w, " + base + g[1] + " 720w";
+    img.sizes = "(min-width: 760px) 28rem, 92vw";
+    img.alt = isReel ? "" : label;
+    img.loading = eager ? "eager" : "lazy";
+    img.decoding = "async";
+    if (m.c) a.style.backgroundColor = m.c;
+    a.appendChild(img);
+    if (isReel) {
+      var b = el("span", "mtb-playbadge");
+      b.setAttribute("aria-hidden", "true");
+      a.appendChild(b);
+    }
+    items.push({ reel: isReel, m: m, base: base, label: label });
+    a.addEventListener("click", function (e) {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      show(parseInt(a.dataset.idx, 10), a);
+    });
+    return a;
+  }
+
+  /* A place's (or bike's, tip's) pictures: the first one large, the rest as a strip under it.
+     A landscape photo leads when there is one (a 9:16 reel poster crops badly to 3:2); reels follow. */
+  function gallery(entry, label, eager, small) {
+    var all = (entry.photos || []).concat(entry.reels || []);
+    if (!all.length) return null;
+    /* On a place card only a picture wide enough to fill it leads; small ones go in the strip.
+       Bikes, gear and tips (`small`) show theirs in a narrower slot, where any size will do. */
+    var lead = all.filter(function (m) { return small || m.src || m.w >= 700; })[0];
+    var rest = all.filter(function (m) { return m !== lead; });
+    var box = el("div", "mtb-gal" + (lead ? "" : " mtb-gal-strip"));
+    if (lead) box.appendChild(tile(lead, label, "mtb-lead", eager));
+    if (rest.length) {
+      var strip = el("div", "mtb-strip");
+      rest.forEach(function (m) { strip.appendChild(tile(m, label)); });
+      box.appendChild(strip);
+    }
+    return box;
+  }
+
+  function links(entry, extra) {
+    var list = (entry.links || []).slice();
+    var row = el("p", "mtb-links");
+    list.forEach(function (l) {
+      row.appendChild(D.link(l.url, "mtb-link mtb-link-" + l.type, l.label || S["link_" + l.type] || l.type));
+    });
+    if (entry.maps) row.appendChild(D.link(mapsUrl(entry.maps), "mtb-link mtb-link-dir", T.directions));
+    (extra || []).forEach(function (n) { row.appendChild(n); });
+    return row.childNodes.length ? row : null;
+  }
+
+  function place(p, n) {
+    var card = el("article", "mtb-card");
+    card.id = p.key;
+    var g = gallery(p, p.name, n < 2);
+    if (g) card.appendChild(g);
+    var b = el("div", "mtb-card-body");
+    var h = el("h4", "mtb-name", p.name);
+    b.appendChild(h);
+    var meta = el("p", "mtb-meta");
+    [p.where, p.kind && S["kind_" + p.kind], p.miles && D.fill(T.miles, { n: p.miles }),
+     p.surface && S["surface_" + p.surface]].filter(Boolean).forEach(function (t) { meta.appendChild(el("span", null, t)); });
+    b.appendChild(meta);
+    if (p.fav) b.appendChild(el("p", "mtb-fav", T.fav));
+    b.appendChild(el("p", "mtb-what", S["place_" + p.key] || ""));
+    if (p.years && p.years.length) b.appendChild(el("p", "mtb-rode", D.fill(T.rode, { years: years(p.years) })));
+    var l = links(p);
+    if (l) b.appendChild(l);
+    if (p.trails && p.trails.length) {
+      var det = el("details", "mtb-trails");
+      det.appendChild(el("summary", null, D.fill(T.trails, { n: p.trails.length })));
+      var ul = el("ul");
+      p.trails.forEach(function (t) {
+        var li = el("li");
+        if (t.level) {
+          var dot = el("span", "mtb-level mtb-level-" + t.level);
+          dot.title = S["level_" + t.level] || t.level;
+          dot.setAttribute("role", "img");
+          dot.setAttribute("aria-label", dot.title);
+          li.appendChild(dot);
+        }
+        li.appendChild(t.url ? D.link(t.url, null, t.name) : el("span", null, t.name));
+        if (t.len) li.appendChild(el("span", "mtb-trail-len", D.fill(T.miles, { n: t.len })));
+        ul.appendChild(li);
+      });
+      det.appendChild(ul);
+      b.appendChild(det);
+    }
+    card.appendChild(b);
+    return card;
+  }
+
+  function where() {
+    var out = body("where"), n = 0;
+    var jump = el("p", "mtb-groupnav");
+    data.groups.forEach(function (gk) {
+      var list = data.places.filter(function (p) { return p.group === gk; });
+      if (!list.length) return;
+      var a = el("a", null, S["group_" + gk] + " " + list.length);
+      a.href = "#g-" + gk;
+      jump.appendChild(a);
+    });
+    out.appendChild(jump);
+    data.groups.forEach(function (gk) {
+      var list = data.places.filter(function (p) { return p.group === gk; });
+      if (!list.length) return;
+      var h = el("h3", "mtb-h3", S["group_" + gk]);
+      h.id = "g-" + gk;
+      out.appendChild(h);
+      out.appendChild(el("p", "mtb-blurb", S["group_" + gk + "_blurb"]));
+      var grid = el("div", "mtb-grid");
+      list.forEach(function (p) { grid.appendChild(place(p, n++)); });
+      out.appendChild(grid);
+    });
+  }
+
+  function city() {
+    var out = body("city");
+    (data.city || []).forEach(function (c) {
+      var sec = el("section", "mtb-city");
+      sec.id = "city-" + c.key;
+      sec.appendChild(el("h3", "mtb-h3", S["city_" + c.key]));
+      sec.appendChild(el("p", "mtb-blurb", S["city_" + c.key + "_blurb"]));
+      var row = el("div", "mtb-reels");
+      (c.reels || []).concat(c.photos || []).forEach(function (m) {
+        var label = (m.caption || S["city_" + c.key] || "").split("\n")[0].slice(0, 90);
+        row.appendChild(tile(m, label || S["city_" + c.key], "mtb-tall"));
+      });
+      sec.appendChild(row);
+      var l = links(c);
+      if (l) sec.appendChild(l);
+      out.appendChild(sec);
+    });
+    if (data.transit && data.transit.length) {
+      var box = el("aside", "mtb-transit");
+      box.id = "transit";
+      box.appendChild(el("h3", "mtb-h3", T.transitTitle));
+      box.appendChild(el("p", "mtb-blurb", T.transitBlurb));
+      var ul = el("ul");
+      data.transit.forEach(function (t) {
+        var li = el("li");
+        li.appendChild(D.link(t.url, "mtb-transit-name", t.name));
+        li.appendChild(el("span", null, S["transit_" + t.key] || ""));
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      out.appendChild(box);
+    }
+  }
+
+  function bikes() {
+    var out = body("bikes");
+    var list = el("ol", "mtb-bikes");
+    (data.bikes || []).forEach(function (b) {
+      var li = el("li", "mtb-bike");
+      li.id = "bike-" + b.key;
+      var name = b.name || S["bike_" + b.key + "_name"];
+      var g = gallery(b, name, false, true);
+      if (g) li.appendChild(g);
+      var t = el("div", "mtb-card-body");
+      var span = !b.from ? "" : b.to === b.from ? String(b.from) : b.from + "–" + (b.to || T.now);
+      if (span) t.appendChild(el("p", "mtb-years", span));
+      t.appendChild(el("h3", "mtb-name", name));
+      t.appendChild(el("p", "mtb-what", S["bike_" + b.key] || ""));
+      var l = links(b);
+      if (l) t.appendChild(l);
+      li.appendChild(t);
+      list.appendChild(li);
+    });
+    out.appendChild(list);
+  }
+
+  function gear() {
+    var out = body("gear");
+    var grid = el("div", "mtb-gear");
+    (data.gear || []).forEach(function (gi) {
+      var card = el("article", "mtb-gear-item");
+      var g = gallery(gi, S["gear_" + gi.key], false, true);
+      if (g) card.appendChild(g);
+      var t = el("div", "mtb-card-body");
+      t.appendChild(el("h3", "mtb-name", S["gear_" + gi.key]));
+      t.appendChild(el("p", "mtb-what", S["gear_" + gi.key + "_note"]));
+      var l = links(gi);
+      if (l) t.appendChild(l);
+      card.appendChild(t);
+      grid.appendChild(card);
+    });
+    out.appendChild(grid);
+  }
+
+  function tips() {
+    var out = body("tips");
+    var list = el("ol", "mtb-tips");
+    (data.tips || []).forEach(function (tp) {
+      var li = el("li", "mtb-tip");
+      li.id = "tip-" + tp.key;
+      var t = el("div", "mtb-tip-text");
+      t.appendChild(el("h3", "mtb-name", S["tip_" + tp.key]));
+      t.appendChild(el("p", "mtb-what", S["tip_" + tp.key + "_body"]));
+      var l = links(tp);
+      if (l) t.appendChild(l);
+      li.appendChild(t);
+      var g = gallery(tp, S["tip_" + tp.key], false, true);
+      if (g) li.appendChild(g);
+      list.appendChild(li);
+    });
+    out.appendChild(list);
+  }
+
+  function next() {
+    var out = body("next");
+    var ul = el("ul", "mtb-next");
+    (data.wishlist || []).forEach(function (w) {
+      var li = el("li");
+      li.appendChild(el("span", "mtb-next-name", w.name));
+      if (w.where) li.appendChild(el("span", "mtb-next-where", w.where));
+      var l = links(w);
+      if (l) li.appendChild(l);
+      ul.appendChild(li);
+    });
+    out.appendChild(ul);
+  }
+
+  /* The hero: the reel plays muted while it is on screen (still poster with
+     reduced motion); a click opens it in the viewer with sound. */
+  function hero() {
+    var box = document.getElementById("mtb-hero"), h = data.hero;
+    if (!h) { box.hidden = true; return; }
+    var t = tile(h, h.caption ? h.caption.split("\n")[0] : document.title, "mtb-hero-tile mtb-tall", true);
+    if (h.src && !calm) {
+      var v = el("video");
+      v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none";
+      v.poster = data.media_base + h.poster;
+      v.src = data.media_base + h.src;
+      v.setAttribute("aria-hidden", "true");
+      v.tabIndex = -1;
+      t.insertBefore(v, t.firstChild);
+      t.classList.add("has-video");
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (es) {
+          es.forEach(function (e) {
+            if (e.isIntersecting && !isOpen()) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+            else v.pause();
+          });
+        }, { threshold: 0.4 }).observe(v);
+      }
+    }
+    box.appendChild(t);
+  }
+
+  function stats() {
+    var ul = document.getElementById("mtb-stats"), c = Object.assign({}, data.counts || {});
+    /* "Trails linked" counts the named trails that have a page of their own, not every name listed. */
+    c.trails = (data.places || []).reduce(function (n, p) {
+      return n + (p.trails || []).filter(function (t) { return t.url; }).length;
+    }, 0);
+    ["places", "states", "reels", "trails"].forEach(function (k) {
+      if (!c[k]) return;
+      var parts = D.fill(T.stats[k], { n: "\u0001" }).split("\u0001");
+      var li = el("li");
+      li.appendChild(document.createTextNode(parts[0] || ""));
+      li.appendChild(el("strong", null, String(c[k])));
+      li.appendChild(document.createTextNode(parts[1] || ""));
+      ul.appendChild(li);
+    });
+  }
+
+  /* ---------- viewer (the /media/ lightbox's look: .media-overlay) ---------- */
+  function build() {
+    overlay = el("div", "media-overlay mtb-overlay");
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-label", T.dialog);
+    var close = el("button", "media-close", "×"); close.type = "button"; close.setAttribute("aria-label", T.close);
+    var prev = el("button", "media-nav media-prev", "‹"); prev.type = "button"; prev.setAttribute("aria-label", T.prev);
+    var nxt = el("button", "media-nav media-next", "›"); nxt.type = "button"; nxt.setAttribute("aria-label", T.next);
+    stage = el("div", "media-stage");
+    var meta = el("div", "media-meta");
+    caption = el("p", "media-caption");
+    igLink = D.link("#", null, T.onIg);
+    var igP = el("p", "mtb-ig"); igP.appendChild(igLink);
+    counter = el("p", "media-counter");
+    [caption, igP, counter].forEach(function (n) { meta.appendChild(n); });
+    [close, prev, nxt, stage, meta].forEach(function (n) { overlay.appendChild(n); });
+    close.addEventListener("click", function () { hide(); });
+    prev.addEventListener("click", function () { step(-1); });
+    nxt.addEventListener("click", function () { step(1); });
+    var tx = null, ty = null;
+    overlay.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1) { tx = null; return; }
+      tx = e.touches[0].clientX; ty = e.touches[0].clientY;
+    }, { passive: true });
+    overlay.addEventListener("touchend", function (e) {
+      if (tx === null) return;
+      var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+      tx = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+    overlay.addEventListener("click", function (e) { if (e.target === overlay || e.target === stage) hide(); });
+    document.body.appendChild(overlay);
+  }
+
+  function render(i) {
+    var it = items[i], m = it.m;
+    stage.textContent = "";
+    if (it.reel) {
+      var v = el("video");
+      v.src = it.base + m.src;
+      v.poster = it.base + m.poster;
+      v.controls = true; v.playsInline = true; v.autoplay = true;
+      v.width = m.w; v.height = m.h;
+      v.setAttribute("aria-label", it.label);
+      stage.appendChild(v);
+      caption.textContent = m.caption || it.label;
+      igLink.href = m.url;
+      igLink.parentNode.hidden = !m.url;
+    } else {
+      var img = el("img");
+      img.alt = it.label;
+      img.width = m.w; img.height = m.h;
+      img.src = it.base + ((m.g && m.g[m.g.length - 1]) || m.s);
+      stage.appendChild(img);
+      var full = new Image();
+      full.onload = function () { if (items[current] === it && img.isConnected) img.src = it.base + m.s; };
+      full.src = it.base + m.s;
+      caption.textContent = it.label;
+      igLink.parentNode.hidden = true;
+    }
+    counter.textContent = D.fill(T.position, { n: i + 1, total: items.length });
+    current = i;
+  }
+
+  function step(d) { render((current + d + items.length) % items.length); }
+  function isOpen() { return !!overlay && overlay.classList.contains("is-open"); }
+
+  function show(i, opener) {
+    if (!overlay) build();
+    document.querySelectorAll(".mtb video").forEach(function (v) { v.pause(); });
+    lastFocused = opener || document.activeElement;
+    render(i);
+    overlay.classList.add("is-open");
+    document.body.classList.add("zoom-locked");
+    overlay.querySelector(".media-close").focus();
+  }
+
+  function hide() {
+    if (!isOpen()) return;
+    stage.textContent = "";            /* stops a playing reel */
+    overlay.classList.remove("is-open");
+    document.body.classList.remove("zoom-locked");
+    if (lastFocused && lastFocused.focus) lastFocused.focus({ preventScroll: true });
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (!isOpen()) return;
+    if (e.key === "Escape") hide();
+    else if (e.key === "ArrowLeft") step(-1);
+    else if (e.key === "ArrowRight") step(1);
+    else if (e.key === "Tab") {
+      var f = Array.prototype.filter.call(overlay.querySelectorAll("button, a[href], video"), function (b) { return b.offsetParent !== null; });
+      var a = document.activeElement;
+      if (e.shiftKey && (a === f[0] || !overlay.contains(a))) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (a === f[f.length - 1] || !overlay.contains(a))) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+
+  D.load("mtb").then(function (d) {
+    data = d;
+    root.setAttribute("aria-busy", "false");
+    hero(); stats(); where(); city(); bikes(); gear(); tips(); next();
+    /* A section with nothing in it (no wishlist yet, say) is not shown, nor is its jump link. */
+    root.querySelectorAll(".mtb-sec").forEach(function (sec) {
+      if (sec.querySelector(".mtb-body").childElementCount && sec.querySelector(".mtb-body").textContent.trim() !== "") return;
+      if (sec.querySelector(".mtb-body img")) return;
+      sec.hidden = true;
+      var a = document.querySelector('.mtb-jump a[href="#' + sec.id + '"]');
+      if (a) a.hidden = true;
+    });
+    if (location.hash.length > 1) {
+      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) target.scrollIntoView();
+    }
+  }).catch(function () { D.fail(root, T.error); });
+})();
+</script>
+{{ end }}
+{{ define "partials/inline/mtb-k.html" }}{{ return (replace . "-" "_") }}{{ end }}

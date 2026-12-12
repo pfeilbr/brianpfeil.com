@@ -1,0 +1,1084 @@
+# /mountain-biking/: the page's hand-edited source. `make mtb-build` turns this (plus data/media.yaml
+# for the reels) into data/mtb.json. Names, links, trails and which photo or reel goes where live here;
+# every sentence of prose is i18n (mtb_place_<key>, mtb_bike_<key>, mtb_tip_<key>_body, ...) in all nine
+# i18n files. reels are Instagram shortcodes already on /media/; photos are ids from `photos:` at the
+# bottom, or ig:<shortcode>/<n> for a photo of an Instagram album already on the CDN.
+# years = the years B rode it (from his photos, videos and notes). Never add coordinates here.
+hero:
+  reel: Dd8ngIBJW3v
+groups:
+- dirt
+- trail
+- loop
+places:
+- key: spring-mountain
+  name: Spring Mountain
+  where: Spring Mount, PA
+  group: dirt
+  kind: singletrack
+  years:
+  - 2021
+  - 2026
+  reels:
+  - Dd8ngIBJW3v
+  photos:
+  - sm-rock-line
+  - sm-doubletrack
+  - sm-grass-climb
+  - sm-gate
+  maps: Spring Mountain Adventures, Spring Mount, PA
+  links:
+  - type: official
+    url: https://www.springmountainadventures.com/
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8020688/spring-mountain
+  trails:
+  - name: XC Loop
+    level: black
+    url: https://www.mtbproject.com/trail/7038424/xc-loop
+  - name: Flowdacious
+    level: black
+    url: https://www.mtbproject.com/trail/7038475/flowdacious
+  - name: A-Frame
+    level: black
+    url: https://www.mtbproject.com/trail/7038466/a-frame
+  - name: Walt's Erector Set
+    level: black
+    url: https://www.mtbproject.com/trail/7038476/walts-erector-set
+  - name: Legacy
+    level: black
+    url: https://www.mtbproject.com/trail/7038472/legacy
+  - name: Jaws
+    level: double-black
+    url: https://www.mtbproject.com/trail/7039214/jaws
+  - name: Backside DH
+    level: black
+    url: https://www.mtbproject.com/trail/7038619/backside-dh
+  - name: Copperhead Canyon
+    level: black
+    url: https://www.mtbproject.com/trail/7038621/copperhead-canyon
+  - name: Rock Lizard
+    level: black
+    url: https://www.mtbproject.com/trail/7038622/rock-lizard
+  - name: Goat Hill
+    level: blue
+    url: https://www.mtbproject.com/trail/7038623/goat-hill
+  - name: Area 51
+    level: blue
+    url: https://www.mtbproject.com/trail/7038624/area-51
+  - name: Lower Loop
+    level: blue
+    url: https://www.mtbproject.com/trail/7038620/lower-loop
+- key: bear-creek
+  name: Bear Creek Mountain Resort
+  where: Macungie, PA
+  group: dirt
+  kind: singletrack
+  fav: true
+  maps: Bear Creek Mountain Resort, Macungie, PA
+  links:
+  - type: official
+    url: https://www.bcmountainresort.com/activities/mountain-activities/mountain-trail-system/
+  - type: map
+    url: https://www.bcmountainresort.com/wp-content/uploads/SummerTrailMap.2026.pdf.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8014454/bear-creek-mountain-resort
+  trails:
+  - name: '#1 White'
+    level: black
+    url: https://www.mtbproject.com/trail/7009270/white-trail
+  - name: '#2 Yellow'
+  - name: '#3 Gray'
+  - name: '#4 Purple'
+  - name: '#5 Green'
+  - name: '#6 Orange'
+  - name: White (Trailforks)
+    level: blue
+    url: https://www.trailforks.com/trails/white-77078/
+  - name: '#6 Flow (Trailforks)'
+    level: blue
+    url: https://www.trailforks.com/trails/6-flow/
+  - name: '#5 Technical Crossover (Trailforks)'
+    level: black
+    url: https://www.trailforks.com/trails/5-technical-crossover/
+- key: wissahickon
+  name: Wissahickon Valley Park
+  where: Philadelphia, PA
+  group: dirt
+  kind: singletrack
+  years:
+  - 2026
+  maps: Wissahickon Valley Park, Valley Green Inn, Philadelphia, PA
+  links:
+  - type: official
+    url: https://fow.org/visit-the-park/activities/
+  - type: map
+    url: https://fow.org/visit-the-park/maps/
+  - type: conditions
+    url: https://fow.org/park-conditions-2/
+  - type: mtbproject
+    url: https://www.mtbproject.com/trail/7009980/wissahickon-loop
+  - type: traillink
+    url: https://www.traillink.com/trail/wissahickon-valley-park-trail-system
+  trails:
+  - name: Forbidden Drive
+    level: green
+    url: https://www.mtbproject.com/trail/7010812/forbidden-drive
+  - name: Yellow Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7010526/yellow-trail
+  - name: White Trail
+    level: black
+    url: https://www.mtbproject.com/trail/7010302/white-trail
+  - name: Orange Trail
+  - name: Wissahickon Bike Trail (paved)
+  - name: Lavender Trail
+  - name: Andorra Meadow Loop / Andorra Natural Area
+  - name: Wissahickon Loop (route)
+    level: black
+    url: https://www.mtbproject.com/trail/7009980/wissahickon-loop
+- key: mianus
+  name: Mianus River Park
+  where: Stamford, CT
+  group: dirt
+  kind: singletrack
+  years:
+  - 2026
+  photos:
+  - mianus-pov
+  - mianus-sign
+  maps: Mianus River Park, Merriebrook Lane, Stamford, CT
+  links:
+  - type: official
+    url: https://www.friendsofmianusriverpark.org/explore/rules
+  - type: map
+    url: https://www.friendsofmianusriverpark.org/explore/trail-map
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8007674/mianus-river-state-park
+  - type: club
+    url: https://vizettes.com/trailmaps/fcnemba-trailmaps/mianus/index.htm
+  trails:
+  - name: Mianus River Maze (recommended loop)
+    level: blue
+    url: https://www.mtbproject.com/trail/7033291/mianus-river-maze
+  - name: River Road
+    level: green
+    url: https://www.mtbproject.com/trail/7033454/river-road
+  - name: Swingset Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7052552/swingset-trail
+  - name: Swamp Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7033457/swamp-trail
+  - name: Crossover Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7033248/crossover-trail
+  - name: Oak Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7033453/oak-trail
+  - name: Pine Hill Road
+    level: blue
+    url: https://www.mtbproject.com/trail/7033782/pine-hill-road
+  - name: Second Loop Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7033783/second-loop-trail
+  - name: Ridge Run
+    level: blue
+    url: https://www.mtbproject.com/trail/7052548/ridge-run
+  - name: Peak Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7052551/peak-trail
+  - name: Fisherman's Loop Trail
+    level: blue
+    url: https://www.mtbproject.com/trail/7052553/fishermans-loop-trail
+- key: evansburg
+  name: Evansburg State Park
+  where: Collegeville, PA
+  group: dirt
+  kind: singletrack
+  years:
+  - 2021
+  - 2025
+  maps: Evansburg State Park mountain bike trailhead, Collegeville, PA
+  links:
+  - type: official
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/evansburg-state-park/mountain-biking
+  - type: map
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/evansburg-state-park/maps
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8017677/evansburg-state-park
+  trails:
+  - name: Mountain Bike Trails (DCNR designation)
+    level: black
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/evansburg-state-park/hiking
+  - name: Medium Loop
+    level: blue
+    url: https://www.mtbproject.com/trail/7026235/medium-loop
+  - name: Fern Ave
+    url: https://www.trailforks.com/trails/fern-ave/
+- key: perkiomen
+  name: Perkiomen Trail
+  where: Schwenksville, PA
+  group: trail
+  kind: rail-trail
+  years:
+  - 2021
+  - 2022
+  - 2024
+  - 2026
+  reels:
+  - Dd8k2ioJdw1
+  photos:
+  - perk-pov
+  miles: 20
+  maps: Perkiomen Trail, Spring Mount trailhead, PA
+  links:
+  - type: official
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/trails/perkiomen-trail
+  - type: map
+    url: https://assets.montgomerycountypa.gov/files/2026-07/Perkiomen-Trail-Brochure-June-2024-3458_AOD%20ADA.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/trail/7011051/perkiomen-trail
+  - type: traillink
+    url: https://www.traillink.com/trail/perkiomen-trail/
+  trails:
+  - name: Schuylkill River Trail junction (Oaks)
+  - name: Lower Perkiomen Valley Park
+  - name: Collegeville Borough - 3rd Avenue
+  - name: Rahns Trailhead (Route 113)
+  - name: Graterford Trailhead
+  - name: Hollywood Trailhead
+  - name: Central Perkiomen Valley Park - Plank Road Trailhead
+  - name: Schwenksville Borough
+  - name: Cedar Road Trailhead
+  - name: Spring Mount Trailhead
+  - name: Crusher Road Trailhead
+  - name: Green Lane Park / Snyder Road Trailhead
+  - name: Green Lane Borough (north end)
+- key: pennypack
+  name: Pennypack Trail
+  where: Huntingdon Valley, PA
+  group: trail
+  kind: rail-trail
+  years:
+  - 2022
+  - 2026
+  photos:
+  - pennypack-bench
+  - pennypack-southampton
+  miles: 6.2
+  maps: Pennypack Trail, Lorimer Park, Huntingdon Valley, PA
+  links:
+  - type: official
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/trails/pennypack-trail
+  - type: map
+    url: https://assets.montgomerycountypa.gov/files/2026-07/PennypackTrailBroch_March2021_FINAL_AOD%20ADA.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/trail/7021259/pennypack-trail-montgomery-county
+  - type: traillink
+    url: https://www.traillink.com/trail/pennypack-trail
+  trails:
+  - name: Rockledge Park (south end)
+  - name: Moredon Road Trailhead / Lorimer Park
+  - name: Welsh Road Trailhead
+  - name: Bryn Athyn Post Office
+  - name: Byberry Road Trailhead
+  - name: County Line Road (north end)
+- key: schuylkill-river-trail
+  name: Schuylkill River Trail
+  where: Oaks, PA
+  group: trail
+  kind: rail-trail
+  years:
+  - 2022
+  - 2023
+  - 2026
+  maps: Schuylkill River Trail, Lower Perkiomen Valley Park, Oaks, PA
+  links:
+  - type: official
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/trails/schuylkill-river-trail
+  - type: map
+    url: https://assets.montgomerycountypa.gov/files/2026-07/LPVP-Map-2025-7908_AOD%20ADA.pdf
+  - type: conditions
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/trails/schuylkill-river-trail
+  - type: traillink
+    url: https://www.traillink.com/trail/schuylkill-river-trail/
+  - type: club
+    url: https://schuylkillriver.org/schuylkill-river-trail/
+  trails:
+  - name: Betzwood trailhead (mile 29.2)
+    url: https://www.montgomerycountypa.gov/explore-county/trails/schuylkill-river-trail/schuylkill-river-trail-access-parking
+  - name: Pawlings Road trailhead (mile 31.1)
+    url: https://www.montgomerycountypa.gov/explore-county/trails/schuylkill-river-trail/schuylkill-river-trail-access-parking
+  - name: Greater Philadelphia Expo Center access (mile 31.5)
+  - name: Lower Perkiomen Valley Park
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/parks/lower-perkiomen-valley-park
+  - name: Perkiomen Trail junction at Oaks
+    url: https://www.traillink.com/trail/perkiomen-trail/
+  - name: Longford Park / Port Providence trailhead (mile 33.6)
+    url: https://www.montgomerycountypa.gov/explore-county/trails/schuylkill-river-trail/schuylkill-river-trail-access-parking
+  - name: Oakes Reach Canal towpath
+  - name: Bridge Street trailhead, Mont Clare (mile 35.3)
+  - name: Lock 60 at Schuylkill Canal Park
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/parks/lock-60-schuylkill-canal-park
+  - name: Schuylkill East Trail
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/trails/schuylkill-river-trail/schuylkill-east-trail
+- key: lehigh-gorge
+  name: Lehigh Gorge Trail
+  where: Jim Thorpe, PA
+  group: trail
+  kind: rail-trail
+  years:
+  - 2025
+  miles: 26
+  maps: Lehigh Gorge State Park, Glen Onoko access, Jim Thorpe, PA
+  links:
+  - type: official
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/lehigh-gorge-state-park
+  - type: map
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/lehigh-gorge-state-park/maps
+  - type: conditions
+    url: https://delawareandlehigh.org/map/trail-section/rockport-glen-onoko/
+  - type: traillink
+    url: https://www.traillink.com/trail/dl-trail/
+  trails:
+  - name: White Haven - Lehigh Tannery
+    url: https://delawareandlehigh.org/map/trail-section/white-haven-lehigh-tannery/
+  - name: Lehigh Tannery - Rockport
+    url: https://delawareandlehigh.org/map/trail-section/lehigh-tannery-rockport/
+  - name: Rockport - Glen Onoko
+    url: https://delawareandlehigh.org/map/trail-section/rockport-glen-onoko/
+  - name: Glen Onoko - Jim Thorpe
+    url: https://delawareandlehigh.org/map/trail-section/glen-onoko-jim-thorpe/
+  - name: White Haven Downtown Section
+    url: https://delawareandlehigh.org/map/trail-section/white-haven-section/
+- key: dr-canal
+  name: D&R Canal towpath
+  where: Princeton, NJ
+  group: trail
+  kind: towpath
+  years:
+  - 2025
+  photos:
+  - dr-singletrack
+  maps: D&R Canal State Park, Turning Basin Park, Princeton, NJ
+  links:
+  - type: official
+    url: https://dep.nj.gov/parksandforests/state-park/dr-canal-state-park/
+  - type: map
+    url: https://dep.nj.gov/wp-content/uploads/parksandforests/drcanal-areamap.pdf
+  - type: traillink
+    url: https://www.traillink.com/trail/delaware-and-raritan-canal-state-park-trail/
+  trails:
+  - name: Port Mercer / Quaker Bridge Road access
+  - name: Alexander Road access
+  - name: Washington Road access
+  - name: Harrison Street access
+  - name: Millstone Aqueduct access
+  - name: Kingston Lock access
+  - name: Kingston / Mapleton Preserve trails
+    url: https://dep.nj.gov/wp-content/uploads/parksandforests/DR-Kingston-Trails.pdf
+  - name: Rocky Hill access
+  - name: Griggstown Causeway access
+- key: delaware-canal
+  name: Delaware Canal towpath
+  where: New Hope, PA
+  group: trail
+  kind: towpath
+  years:
+  - 2025
+  miles: 59
+  maps: Delaware Canal State Park towpath, New Hope, PA
+  links:
+  - type: official
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/delaware-canal-state-park
+  - type: map
+    url: https://delawareandlehigh.org/map/
+  - type: conditions
+    url: https://fodc.org/category/current-conditions/
+  - type: traillink
+    url: https://www.traillink.com/trail/dl-trail/
+  trails:
+  - name: Virginia Forrest Recreation Area - New Hope
+    url: https://delawareandlehigh.org/map/trail-section/virginia-forest-recreation-area-trailhead-new-hope/
+  - name: New Hope - Washington Crossing (Upper)
+    url: https://delawareandlehigh.org/map/trail-section/new-hope-bowmans-hill/
+  - name: New Hope trailhead
+    url: https://delawareandlehigh.org/map/trail-head/new-hope-trailhead/
+  - name: Washington Crossing (Upper) - Washington Crossing (Lower)
+    url: https://delawareandlehigh.org/map/trail-section/bowmans-hill-washington-crossing/
+  - name: Tinicum Park - Virginia Forrest Recreation Area
+    url: https://delawareandlehigh.org/map/trail-section/tinicum-park-virginia-forest-recreation-area/
+  - name: Loop bridges to New Jersey
+- key: oneida-rail-trail
+  name: Oneida Rail Trail
+  where: Oneida, NY
+  group: trail
+  kind: rail-trail
+  years:
+  - 2026
+  photos:
+  - ig:De97_3lm3oh/0
+  - ig:De97_3lm3oh/1
+  - ig:De97_3lm3oh/6
+  maps: Oneida Rail Trail, Oneida, NY
+  links:
+  - type: official
+    url: https://oneidacityny.gov/departments/parks_recreation/oneida_rail_trail.php
+  - type: map
+    url: https://www.google.com/maps/d/viewer?mid=1_Lh7vha8sQEqJN00CC_I3nROyJ4xWuA2&hl=en_US&ll=43.08296204912748%2C-75.6620787583496&z=14
+  - type: traillink
+    url: https://www.traillink.com/trail/oneida-rail-trail/
+  trails:
+  - name: 'West Shore section: North Court Street, Wampsville to Lenox Avenue'
+  - name: 'West Shore section: Sayles Street to Broad Street'
+  - name: Lenox Ave Trail
+  - name: NY Central section
+  - name: NY Ontario & Western section
+  - name: 'Connection: Lenox Rail Trail'
+  - name: 'Connection: Erie Canalway Trail'
+- key: peace-valley
+  name: Peace Valley Park
+  where: New Britain, PA
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  - 2026
+  photos:
+  - peace-boardwalk
+  miles: 6
+  maps: Peace Valley Park, New Britain, PA
+  links:
+  - type: official
+    url: https://www.buckscounty.gov/facilities/facility/details/Peace-Valley-Park-3
+  - type: map
+    url: https://www.buckscounty.gov/DocumentCenter/View/28146
+  - type: traillink
+    url: https://www.traillink.com/trail/lake-galena-hike--bike-trail
+  trails:
+  - name: Main Loop (asphalt)
+  - name: Galena Village access
+  - name: Angler's Pier access
+  - name: West Woods / Sailor's Point / Lake View North access
+  - name: Peace Valley Nature Center
+    url: https://www.peacevalleynaturecenter.org/trail-map
+- key: valley-forge
+  name: Valley Forge
+  where: King of Prussia, PA
+  group: loop
+  kind: park-loop
+  years:
+  - 2026
+  photos:
+  - valley-forge
+  miles: 5
+  maps: Valley Forge National Historical Park Visitor Center, PA
+  links:
+  - type: official
+    url: https://www.nps.gov/vafo/planyourvisit/trails.htm
+  - type: map
+    url: https://www.nps.gov/vafo/planyourvisit/upload/VAFO-Trail-Map_Jun-2025-Final_508.pdf
+  - type: conditions
+    url: https://www.nps.gov/vafo/planyourvisit/conditions.htm
+  - type: traillink
+    url: https://www.traillink.com/trail/joseph-plumb-martin-trail/
+  trails:
+  - name: Joseph Plumb Martin Trail (JPM)
+    url: https://www.nps.gov/thingstodo/bike-jpm.htm
+  - name: Fatlands Trail (formerly River Trail)
+  - name: Commissary Trail
+  - name: Chapel Trail
+  - name: Valley Creek Trail
+  - name: Schuylkill River Trail (SRT)
+  - name: Mount Misery, Wolfinger, Mount Joy, Horse-Shoe, Grand Parade trails
+- key: mercer-meadows
+  name: Mercer Meadows
+  where: Lawrence Township, NJ
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  photos:
+  - mercer-meadows
+  maps: Mercer Meadows Pole Farm, Lawrence Township, NJ
+  links:
+  - type: official
+    url: https://www.mercercounty.org/departments/mercer-county-park-commission/find-parks-facilities/mercer-meadows
+  - type: map
+    url: https://www.mercercounty.org/home/showpublisheddocument/31338/638592249485430000
+  - type: trailforks
+    url: https://www.trailforks.com/region/mercer-meadows-pole-farm-rosedale-lake--curlis-lake-woods-62567/
+  trails:
+  - name: Lawrence Hopewell Trail (through Mercer Meadows)
+    level: green
+    url: https://www.trailforks.com/trails/lawrence-hopewell-trail-720514/
+  - name: Lawrence Hopewell Trail Alternate Route
+    level: green
+    url: https://www.trailforks.com/trails/lawrence-hopewell-trail-alternate-route/
+  - name: Maidenhead Trail 2
+    level: green
+    url: https://www.trailforks.com/trails/maidenhead-trail-2/
+  - name: Twin Pines Trail
+    level: green
+    url: https://www.trailforks.com/trails/twin-pines-trail/
+  - name: Curlis Trail
+    level: green
+    url: https://www.trailforks.com/trails/curlis-trail/
+  - name: Farm History Trail
+    level: green
+    url: https://www.trailforks.com/trails/farm-history-trail-720917/
+- key: mercer-county-park
+  name: Mercer County Park
+  where: West Windsor, NJ
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  maps: Mercer County Park, West Windsor, NJ
+  links:
+  - type: official
+    url: https://www.mercercounty.org/departments/mercer-county-park-commission/find-parks-facilities/mercer-county-park
+  - type: map
+    url: https://www.mercercounty.org/home/showpublisheddocument/31020/638549265580100000
+  - type: conditions
+    url: https://www.mtbnj.com/forum/threads/mercer-county-park-conditions.16102/
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8020349/mercer-county-park
+  - type: trailforks
+    url: https://www.trailforks.com/region/mercer-county-park/
+  - type: club
+    url: https://jorba.org/parks/mercer-county-park/
+  trails:
+  - name: Blue Trail
+    level: green
+    url: https://www.trailforks.com/trails/blue-trailfull/
+  - name: Red Trail
+    level: blue
+    url: https://www.trailforks.com/trails/red-trail-73742/
+  - name: Eastern Red Loop
+    level: blue
+    url: https://www.trailforks.com/trails/eastern-red-loop/
+  - name: Orange Trail
+    level: blue
+    url: https://www.trailforks.com/trails/orange-trail-73740/
+  - name: Yellow Trail
+    level: blue
+    url: https://www.trailforks.com/trails/yellow-trail-165177/
+  - name: Marina Lot to Red/Orange Trails
+    level: blue
+    url: https://www.trailforks.com/trails/marina-lot-to-red-orange-trails/
+  - name: Paved Trail
+    level: green
+    url: https://www.mtbproject.com/trail/7049492/paved-trail
+- key: skillman
+  name: Skillman Park
+  where: Skillman, NJ
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  - 2026
+  photos:
+  - skillman-field
+  miles: 2.25
+  maps: Skillman Park, Skillman, NJ
+  links:
+  - type: official
+    url: https://www.somersetcountyparks.org/skillman-park
+  - type: map
+    url: https://www.somersetcountyparks.org/sites/g/files/vyhlif8281/f/uploads/skillman_park_map.pdf
+  trails:
+  - name: Skillman Park multi-use loop
+- key: natirar
+  name: Natirar
+  where: Peapack-Gladstone, NJ
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  photos:
+  - natirar-bench
+  maps: Natirar Park, Peapack-Gladstone, NJ
+  links:
+  - type: official
+    url: https://www.somersetcountyparks.org/natirar
+  - type: map
+    url: https://www.somersetcountyparks.org/sites/g/files/vyhlif8281/f/uploads/natirar_map_0.pdf
+  trails:
+  - name: Great Meadow Trail
+    url: https://www.somersetcountyparks.org/natirar/pages/walking-trail
+  - name: Upper Field (Nature) Trail
+    url: https://www.somersetcountyparks.org/natirar/pages/walking-trail
+- key: tyler
+  name: Tyler State Park
+  where: Newtown, PA
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  miles: 10.5
+  maps: Tyler State Park, Newtown, PA
+  links:
+  - type: official
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/tyler-state-park
+  - type: map
+    url: https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/tyler-state-park/maps
+  - type: traillink
+    url: https://www.traillink.com/trail/tyler-state-park-trails/
+  trails:
+  - name: Betz Hill Trail
+    level: green
+  - name: No. 1 Lane Trail
+    level: green
+  - name: Mill Dairy Trail
+    level: green
+  - name: Covered Bridge Trail
+    level: green
+  - name: Buckman Trail
+    level: green
+  - name: Red Oak Trail
+    level: green
+  - name: College Park Trail
+    level: green
+  - name: Woodfield Trail
+    level: green
+  - name: White Pine Trail
+    level: green
+  - name: Quarry Trail
+    level: green
+  - name: Green Lane Trail
+    level: green
+  - name: Cooper, Hay Barn Grass, Nature, Neshaminy Creek trails
+    level: black
+- key: core-creek
+  name: Core Creek Park
+  where: Langhorne, PA
+  group: loop
+  kind: park-loop
+  years:
+  - 2025
+  maps: Core Creek Park, Langhorne, PA
+  links:
+  - type: official
+    url: https://www.buckscounty.gov/facilities/facility/details/Core-Creek-Park-1
+  - type: map
+    url: https://buckscounty.gov/DocumentCenter/View/25434/Core-Creek-Park-Map-?bidId=
+  - type: mtbproject
+    url: https://www.mtbproject.com/trail/6312247/core-creek-park
+  trails:
+  - name: Core Creek Park (full route)
+    level: blue
+    url: https://www.mtbproject.com/trail/6312247/core-creek-park
+  - name: Core Creek Trail - Main Loop
+    level: green
+    url: https://www.mtbproject.com/trail/7027747/core-creek-trail-main-loop
+  - name: Lower Brokeback
+  - name: J Loop
+    url: https://www.trailforks.com/trails/j-loop/
+  - name: Bucktoe Trail
+    url: https://www.trailforks.com/trails/bucktoe-trail/
+  - name: Fishermans Loop
+    url: https://www.trailforks.com/trails/fishermans-loop/
+- key: verona-beach
+  name: Verona Beach State Park
+  where: Verona Beach, NY
+  group: loop
+  kind: park-trails
+  years:
+  - 2026
+  reels:
+  - DdeS0hmRryy
+  photos:
+  - verona-trek
+  maps: Verona Beach State Park, NY
+  links:
+  - type: official
+    url: https://parks.ny.gov/visit/state-parks/verona-beach-state-park
+  - type: map
+    url: https://parks.ny.gov/documents/parks/VeronaBeachTrailMap.pdf
+  - type: traillink
+    url: https://www.traillink.com/trail/verona-beach-state-park-rail-trail
+  trails:
+  - name: Wetlands Trail (WT)
+    level: green
+  - name: Hog's Back Trail (HB)
+    level: green
+  - name: Oneida Creek Trail (OC)
+    level: green
+  - name: Beaver Lodge Trail (BL)
+    level: green
+  - name: Pheasant Run (PR)
+    level: green
+  - name: Owl Loop Trail (OL)
+    level: green
+  - name: 9 Acre Pond Trail (9A)
+    level: green
+  - name: Access Trail (AT)
+    level: green
+  - name: Wetlands Owl Loop Cut (WOL)
+    level: green
+  - name: Access Wetlands Cut (AW)
+    level: green
+- key: greenwich-point
+  name: Greenwich Point Park
+  where: Old Greenwich, CT
+  group: loop
+  kind: park-loop
+  years:
+  - 2026
+  photos:
+  - greenwich-path
+  - greenwich-beach
+  maps: Greenwich Point Park, Old Greenwich, CT
+  links:
+  - type: official
+    url: https://www.greenwichct.gov/2185/Greenwich-Point-Park
+  - type: club
+    url: https://www.friendsofgreenwichpoint.org/safe-roads-sundays
+  trails:
+  - name: Main loop road
+    url: https://www.friendsofgreenwichpoint.org/safe-roads-sundays
+- key: cove-island
+  name: Cove Island Park
+  where: Stamford, CT
+  group: loop
+  kind: park-loop
+  years:
+  - 2026
+  reels:
+  - DgCgiCXJZl3
+  photos:
+  - cove-rocks
+  maps: Cove Island Park, Stamford, CT
+  links:
+  - type: other
+    url: https://ctvisit.com/listings/cove-island-park
+  trails:
+  - name: Roller blade/cycling path
+  - name: Walk/run trail
+wishlist:
+- key: blue-mountain
+  name: Blue Mountain Bike Park
+  where: Palmerton, PA
+  links:
+  - type: official
+    url: https://www.skibluemt.com/mountain-biking/
+  - type: map
+    url: https://www.skibluemt.com/mountain-biking/trail-map/
+  - type: conditions
+    url: https://www.skibluemt.com/wp-content/uploads/2026/10/Bike-Park-Trail-Report-3-10.29.pdf
+- key: six-mile-run
+  name: Six Mile Run
+  where: Franklin Township, NJ
+  links:
+  - type: official
+    url: https://dep.nj.gov/parksandforests/state-park/six-mile-run-reservoir-site/
+  - type: map
+    url: https://dep.nj.gov/wp-content/uploads/parksandforests/dnr_six_mile_run-trail.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/trail/7000392/six-mile-run
+  - type: trailforks
+    url: https://www.trailforks.com/region/six-mile-run/
+  - type: club
+    url: https://jorba.org/parks/six-mile-run-reservoir-site/
+  - type: conditions
+    url: https://www.trailforks.com/region/six-mile-run/status/
+- key: green-lane
+  name: Green Lane Park
+  where: Green Lane, PA
+  links:
+  - type: official
+    url: https://www.montgomerycountypa.gov/departments/parks-trails-historic-sites/parks/green-lane-park
+  - type: map
+    url: https://assets.montgomerycountypa.gov/files/2020Green-Lane-Park-Brochure-27634.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8012963/green-lane-park
+  - type: trailforks
+    url: https://www.trailforks.com/region/green-lane-park/
+  - type: conditions
+    url: https://www.trailforks.com/region/green-lane-park/status/
+- key: chimney-rock
+  name: Chimney Rock
+  where: Bridgewater, NJ
+  links:
+  - type: official
+    url: https://www.somersetcountyparks.org/washington-valley-park
+  - type: map
+    url: https://www.somersetcountyparks.org/washington-valley-park/files/washington-valley-park-map
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8014080/washington-valley-parkmiddle-brook-trail
+  - type: trailforks
+    url: https://www.trailforks.com/region/chimney-rockwashington-valley-park/
+  - type: club
+    url: https://jorba.org/parks/central-jersey/somerset-county/washington-valley-state-park/
+  - type: conditions
+    url: https://www.mtbnj.com/forum/threads/chimney-rock-conditions.19879/
+- key: allaire
+  name: Allaire State Park
+  where: Wall Township, NJ
+  links:
+  - type: official
+    url: https://dep.nj.gov/parksandforests/state-park/allaire-state-park/
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8009292/allaire-state-park
+  - type: trailforks
+    url: https://www.trailforks.com/region/allaire-state-park/
+  - type: club
+    url: https://jorba.org/parks/allaire-state-park/
+  - type: conditions
+    url: https://www.mtbnj.com/forum/threads/allaire-conditions.23607/
+- key: ringwood
+  name: Ringwood State Park
+  where: Ringwood, NJ
+  links:
+  - type: official
+    url: https://dep.nj.gov/parksandforests/state-park/ringwood-state-park/
+  - type: map
+    url: https://dep.nj.gov/wp-content/uploads/parksandforests/docs/sps/trails-maps/ringwood_brochure_web.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8009282/ringwood-state-park
+  - type: trailforks
+    url: https://www.trailforks.com/region/ringwood-state-park/
+  - type: club
+    url: https://jorba.org/parks/ringwood-state-park/
+  - type: conditions
+    url: https://www.mtbnj.com/forum/threads/ringwood-state-park-conditions.23727/
+- key: minnewaska
+  name: Minnewaska State Park Preserve
+  where: Kerhonkson, NY
+  links:
+  - type: official
+    url: https://parks.ny.gov/visit/state-parks/minnewaska-state-park-preserve
+  - type: map
+    url: https://parks.ny.gov/sites/default/files/MinnewaskaMinnewaskaStateParkPreserveTrailMap.pdf
+  - type: mtbproject
+    url: https://www.mtbproject.com/directory/8009505/minnewaska-state-park-preserve
+  - type: trailforks
+    url: https://www.trailforks.com/region/minnewaska-state-park-16484/
+city:
+- key: nyc
+  reels:
+  - Dd9Oey5RaU1
+  - DeJmRgkpVfc
+  - DeLPOkUJ2w6
+  - DeQ0VeopUD7
+  - DeQ0mVCpT8f
+  - DeQ1I06Je1b
+  - Degwb35JJPy
+  - DeguM5Epqom
+  - Ddsj54quxE9
+  - DegwpSmpZhc
+  - DeQ05eNpUHo
+  - DdpaOY3JL2F
+  photos:
+  - ig:Df9fGjPG_3y/0
+  - ig:Df9fGjPG_3y/1
+  - ig:Df9fGjPG_3y/3
+  links:
+  - type: other
+    label: Hudson River Greenway
+    url: https://empiretrail.ny.gov/new-york-city-poughkeepsie/battery-inwood-hill
+  - type: other
+    label: Central Park loop
+    url: https://www.centralparknyc.org/activities/bicycling
+  - type: other
+    label: NYC bike map
+    url: https://www.nyc.gov/html/dot/html/bicyclists/bikemaps.shtml
+  - type: other
+    label: East River bridges
+    url: https://www.nyc.gov/html/dot/html/infrastructure/bridges.shtml
+- key: jersey-city
+  reels:
+  - DfVMfeTJSk0
+  - Ddcj61RJHwQ
+  links:
+  - type: other
+    label: Hudson River Waterfront Walkway
+    url: https://www.hudsonriverwaterfront.org/faqs/
+- key: princeton
+  reels:
+  - DgvQgGmJsLF
+  - DeyzTE2JpAU
+  - Ddysu3EJ947
+  - DdzUeW1JbRW
+  links:
+  - type: other
+    label: Biking in Princeton
+    url: https://transportation.princeton.edu/getting-campus/walking-rolling/routes-resources
+- key: stamford
+  reels:
+  - DfwlbjiJdRU
+  - DfwlQTQpKoL
+  - DfwlBDGpbZV
+  - DgmfbB-pr4b
+  links:
+  - type: other
+    label: Mill River Park and Greenway
+    url: https://millriverpark.org/?p=31321
+- key: campus
+  reels:
+  - DeSXMu3pIqA
+  - DeJndQjpMqI
+  - DeVMBnzP5Iy
+  - Deq_Kg9pS9x
+  - DeJdMVRpNmP
+transit:
+- key: nyc-subway
+  name: NYC Subway
+  url: https://www.mta.info/guides/bikes
+- key: path
+  name: PATH
+  url: https://www.panynj.gov/path/en/rider-info.html
+- key: metro-north
+  name: Metro-North
+  url: https://www.mta.info/guides/bikes/bike-regulations-mnr
+- key: nj-transit
+  name: NJ Transit
+  url: https://www.njtransit.com/bikes
+bikes:
+- key: early
+  from: 2005
+  to: 2005
+  photos:
+  - bike-2005
+- key: hardrock
+  name: Specialized Hardrock 29
+  from: 2014
+  to: 2025
+  photos:
+  - bike-hardrock-2014
+  - bike-hardrock-bench
+  - bike-hardrock-2025
+  links:
+  - type: specs
+    url: https://bikeroar.com/products/specialized/hardrock-disc-29-2014/specs
+- key: hardtail
+  name: GT hardtail, 27.5
+  from: 2025
+  to: 2026
+  photos:
+  - bike-hardtail
+  - bike-hardtail-tyre
+- key: trek
+  name: Trek Fuel EX 5
+  from: 2026
+  photos:
+  - bike-trek-side
+  - bike-trek-wall
+  - bike-trek-shock
+  - verona-trek
+gear:
+- key: headcam
+  photos:
+  - gear-headcam
+  - ig:Df9fGjPG_3y/0
+  links:
+  - type: official
+    url: https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html
+- key: facecam
+  photos:
+  - gear-phone-mount
+  reels:
+  - DeQ0mVCpT8f
+- key: pedals
+  photos:
+  - bike-trek-wall
+- key: trunk
+  photos:
+  - gear-rack
+  reels:
+  - DfVMfeTJSk0
+- key: app
+  photos:
+  - ig:De97_3lm3oh/6
+- key: helmet
+- key: gloves
+- key: pack
+- key: lock
+tips:
+- key: cold
+- key: eat
+- key: hardtail
+- key: status
+- key: tubeless
+  photos:
+  - tip-flat
+- key: train
+  reels:
+  - DeQ05eNpUHo
+- key: trunk
+  reels:
+  - DfVMfeTJSk0
+- key: wash
+  reels:
+  - DenqjInpv24
+- key: film
+  reels:
+  - DerbDPdJIBk
+- key: lock
+photos:
+  sm-rock-line:
+    src: tools/mtb/src/sm-rock-line.jpg
+  sm-doubletrack:
+    src: tools/mtb/src/sm-doubletrack.jpg
+  sm-grass-climb:
+    src: tools/mtb/src/sm-grass-climb.jpg
+  sm-gate:
+    src: tools/mtb/src/sm-gate.jpg
+  perk-pov:
+    src: tools/mtb/src/perk-pov.jpg
+  mianus-pov:
+    src: tools/mtb/src/mianus-pov.jpg
+  mianus-sign:
+    src: tools/mtb/src/mianus-sign.jpg
+  peace-boardwalk:
+    src: tools/mtb/src/peace-boardwalk.jpg
+  pennypack-bench:
+    src: tools/mtb/src/pennypack-bench.jpg
+  pennypack-southampton:
+    src: tools/mtb/src/pennypack-southampton.jpg
+  skillman-field:
+    src: tools/mtb/src/skillman-field.jpg
+  natirar-bench:
+    src: tools/mtb/src/natirar-bench.jpg
+  mercer-meadows:
+    src: tools/mtb/src/mercer-meadows.jpg
+  dr-singletrack:
+    src: tools/mtb/src/dr-singletrack.jpg
+  valley-forge:
+    src: tools/mtb/src/valley-forge.jpg
+  verona-trek:
+    src: tools/mtb/src/verona-trek.jpg
+  cove-rocks:
+    src: tools/mtb/src/cove-rocks.jpg
+  greenwich-path:
+    src: tools/mtb/src/greenwich-path.jpg
+  greenwich-beach:
+    src: tools/mtb/src/greenwich-beach.jpg
+  bike-2005:
+    src: tools/mtb/src/bike-2005.jpg
+  bike-hardrock-2014:
+    src: tools/mtb/src/bike-hardrock-2014.jpg
+  bike-hardrock-2025:
+    src: tools/mtb/src/bike-hardrock-2025.jpg
+  bike-hardrock-bench:
+    src: tools/mtb/src/bike-hardrock-bench.jpg
+  bike-hardtail:
+    src: tools/mtb/src/bike-hardtail.jpg
+  bike-hardtail-tyre:
+    src: tools/mtb/src/bike-hardtail-tyre.jpg
+  bike-trek-side:
+    src: tools/mtb/src/bike-trek-side.jpg
+  bike-trek-wall:
+    src: tools/mtb/src/bike-trek-wall.jpg
+  bike-trek-shock:
+    src: tools/mtb/src/bike-trek-shock.jpg
+  gear-headcam:
+    src: tools/mtb/src/gear-headcam.jpg
+  gear-phone-mount:
+    src: tools/mtb/src/gear-phone-mount.jpg
+  gear-rack:
+    src: tools/mtb/src/gear-rack.jpg
+  tip-flat:
+    src: tools/mtb/src/tip-flat.jpg

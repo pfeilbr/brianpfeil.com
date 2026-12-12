@@ -2425,3 +2425,435 @@ other = "中文由 AI 协助翻译，读着别扭的地方欢迎告诉我。"
 # /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
 [music_region_note]
 other = "这些歌单通过 YouTube 播放，在中国大陆通常打不开；下面列出了我最常听的歌手，可以在 QQ 音乐或网易云音乐里搜到他们。"
+
+# --- BEGIN /mountain-biking/ ---
+[hub_mtb_title]
+other = "山地骑行"
+
+[hub_mtb_blurb]
+other = "我骑过的地方、每条路线的链接，还有我的车、装备和心得"
+
+[hub_mtb_count]
+other = "骑过 {{ .count }} 个地方"
+
+[mtb_intro]
+other = "我骑一辆全避震林道车，走到哪儿就骑到哪儿：Spring Mountain 满是岩石的速降路线，从它山脚经过的铁路步道，康涅狄格州的一圈单线林道，曼哈顿中城的台阶和石台。这里是我骑过的每一个地方，附上你自己去骑所需要的链接，后面是我的车、我的装备，还有一路上学到的东西。"
+
+[mtb_stat_places]
+other = "{{ .n }} 个地方"
+
+[mtb_stat_states]
+other = "{{ .n }} 个州"
+
+[mtb_stat_reels]
+other = "{{ .n }} 段骑行视频"
+
+[mtb_stat_trails]
+other = "{{ .n }} 条路线链接"
+
+[mtb_nav_where]
+other = "骑行地点"
+
+[mtb_nav_city]
+other = "城市骑行"
+
+[mtb_nav_bikes]
+other = "车"
+
+[mtb_nav_gear]
+other = "装备"
+
+[mtb_nav_tips]
+other = "心得"
+
+[mtb_nav_next]
+other = "接下来想去"
+
+[mtb_where_title]
+other = "我在哪儿骑"
+
+[mtb_where_blurb]
+other = "每个地方都附有官方页面、路线图（如果有的话）和导航。点开“全部路线”，可以看到每条有名字的路线的链接。"
+
+[mtb_city_title]
+other = "城市骑行"
+
+[mtb_city_blurb]
+other = "我有一半的骑行是在铺装路面上：台阶、石台、广场和自行车道，用别在帽子上的相机拍下来。点一下视频就能在这里播放；每段视频都链接到对应的 Instagram 帖子。"
+
+[mtb_bikes_title]
+other = "我的车"
+
+[mtb_bikes_blurb]
+other = "十几年里三辆车，每一辆都朝更崎岖的路面迈了一步。"
+
+[mtb_gear_title]
+other = "我骑车带什么"
+
+[mtb_gear_blurb]
+other = "没什么稀奇的。这些就是我身上和车上实际在用的东西。"
+
+[mtb_tips_title]
+other = "我学到的东西"
+
+[mtb_tips_blurb]
+other = "让骑行变得更好的一些小事，大多是先做错了才学会的。"
+
+[mtb_next_title]
+other = "接下来想去"
+
+[mtb_next_blurb]
+other = "还没骑过的地方。链接都放在这儿了，我没有借口了。"
+
+[mtb_transit_title]
+other = "带车坐地铁和火车：官方规定"
+
+[mtb_transit_blurb]
+other = "针对普通尺寸的自行车，以各运营方 2026 年 12 月公布的内容为准。规定会变，出发前请打开页面确认。"
+
+[mtb_trails]
+other = "全部路线（{{ .n }}）"
+
+[mtb_directions]
+other = "导航"
+
+[mtb_miles]
+other = "{{ .n }} 英里"
+
+[mtb_fav]
+other = "最爱之一"
+
+[mtb_rode]
+other = "骑过：{{ .years }}"
+
+[mtb_play]
+other = "播放视频"
+
+[mtb_on_ig]
+other = "在 Instagram 上查看"
+
+[mtb_now]
+other = "至今"
+
+[mtb_more]
+other = "还有 {{ .n }} 个"
+
+[mtb_group_dirt]
+other = "山地车公园和单线林道"
+
+[mtb_group_dirt_blurb]
+other = "动真格的地方：岩石、树根、落差和木栈桥。"
+
+[mtb_group_trail]
+other = "铁路步道和运河纤道"
+
+[mtb_group_trail_blurb]
+other = "平坦、够长，很容易喜欢上。我的大部分里程都是在这里骑出来的。"
+
+[mtb_group_loop]
+other = "公园环线和滨水小路"
+
+[mtb_group_loop_blurb]
+other = "适合随便骑一圈的短环线：湖边、草地和岸线，都离我当时住的地方不远。"
+
+[mtb_link_official]
+other = "官方网站"
+
+[mtb_link_map]
+other = "路线图"
+
+[mtb_link_trailforks]
+other = "Trailforks"
+
+[mtb_link_mtbproject]
+other = "MTB Project"
+
+[mtb_link_traillink]
+other = "TrailLink"
+
+[mtb_link_conditions]
+other = "路线状态"
+
+[mtb_link_club]
+other = "步道协会"
+
+[mtb_link_rules]
+other = "自行车规定"
+
+[mtb_link_specs]
+other = "配置"
+
+[mtb_link_other]
+other = "更多信息"
+
+[mtb_city_nyc]
+other = "纽约市"
+
+[mtb_city_nyc_blurb]
+other = "Bryant Park、第六大道、时代广场和哈德逊河边的小路。我带着车坐火车进城。"
+
+[mtb_city_jersey_city]
+other = "泽西市"
+
+[mtb_city_jersey_city_blurb]
+other = "在停车楼里把车从后备箱搬出来，骑上绿色的自行车道，再坐 PATH 或地铁进曼哈顿。"
+
+[mtb_city_princeton]
+other = "普林斯顿"
+
+[mtb_city_princeton_blurb]
+other = "Nassau Street、大学的拱门和古老的石头建筑、Streicker Bridge。在秋天的光线里慢慢绕校园一圈。"
+
+[mtb_city_stamford]
+other = "Stamford 和 Darien"
+
+[mtb_city_stamford_blurb]
+other = "骑车逛 Stamford 市中心，再一路骑到海边。"
+
+[mtb_city_campus]
+other = "大学校园"
+
+[mtb_city_campus_blurb]
+other = "Cornell、Hamilton 和 Villanova：长长的台阶、石台和方院，我头上顶着相机骑了一遍。"
+
+[mtb_transit_nyc_subway]
+other = "自行车全天都可以带上车，免费，不需要许可证。MTA 希望乘客避开高峰时段。"
+
+[mtb_transit_path]
+other = "工作日上午 6:30 至 9:30、下午 3:30 至 6:30 不能带普通尺寸的自行车。其他时间每节车厢限两辆，而且任何时候都不能进第一节车厢。"
+
+[mtb_transit_metro_north]
+other = "不需要许可证。工作日上午 6 点到 10 点之间到达 Grand Central 的列车、下午 4 点到晚上 8 点之间从那里发车的列车，以及部分节假日，都不能带自行车。"
+
+[mtb_transit_nj_transit]
+other = "免费，不需要许可证。工作日上午 6 点到 10 点之间到达纽约、Newark 或 Hoboken 的列车，以及下午 4 点到 7 点之间从这些地方发车的列车，都不能带自行车。Northeast Corridor 线在周末也有限制。"
+
+[mtb_bike_early_name]
+other = "从这里开始"
+
+[mtb_bike_early]
+other = "2005 年 8 月，我能找到的最早的骑车照片：满是石头的单线林道，戴着护膝。"
+
+[mtb_bike_hardrock]
+other = "一辆铝合金 29 寸硬尾，配短行程前叉。十多年里它是我唯一的山地车，骑过铁路步道，也上过 Spring Mountain。2025 年夏天，它在费城被偷了。"
+
+[mtb_bike_hardtail]
+other = "一辆深灰色的 GT 硬尾，27.5 寸轮组：夹在另外两辆车之间，骑了一年的铁路步道和公园环线。"
+
+[mtb_bike_trek]
+other = "一辆全避震林道车，2026 年 9 月买的，配平踏和真空胎。这个页面上每段视频里都是它：Spring Mountain 的岩石，城里的台阶和石台。"
+
+[mtb_gear_headcam]
+other = "别在帽子上的 GoPro HERO13 Black"
+
+[mtb_gear_headcam_note]
+other = "头顶机位：一台 GoPro 夹在棒球帽的帽檐上。我看到什么它就拍到什么，这个页面上几乎每段视频的主机位都是它。"
+
+[mtb_gear_facecam]
+other = "车把上的手机"
+
+[mtb_gear_facecam_note]
+other = "拍人的机位：手机装在车把支架上，镜头对着我自己。同一次骑行有两个视角，视频会好看很多。"
+
+[mtb_gear_helmet]
+other = "山地车头盔"
+
+[mtb_gear_helmet_note]
+other = "黑色，带通风孔，有帽檐。去林道的日子，GoPro 就装在它顶上。"
+
+[mtb_gear_gloves]
+other = "半指手套"
+
+[mtb_gear_gloves_note]
+other = "半指的，每次骑车都戴。"
+
+[mtb_gear_pack]
+other = "CamelBak 水袋包"
+
+[mtb_gear_pack_note]
+other = "骑得远的时候，把水背在背上。"
+
+[mtb_gear_pedals]
+other = "平踏"
+
+[mtb_gear_pedals_note]
+other = "Trek 上装的是红色平踏。脚容易落地，这在台阶和石台上很重要。"
+
+[mtb_gear_lock]
+other = "Kryptonite 车锁"
+
+[mtb_gear_lock_note]
+other = "每次进城骑车都带着。原因见下面那条心得。"
+
+[mtb_gear_trunk]
+other = "车放后备箱"
+
+[mtb_gear_trunk_note]
+other = "拆下前轮，把车放进 SUV 后面。在那之前用的是拖车钩式车架。"
+
+[mtb_gear_app]
+other = "AllTrails"
+
+[mtb_gear_app_note]
+other = "我用 AllTrails 记录骑行。Oneida Rail Trail 那次记下来是 17.99 英里，移动时间 1 小时 42 分钟。"
+
+[mtb_tip_cold]
+other = "天冷的时候去"
+
+[mtb_tip_cold_body]
+other = "在 Wissahickon 冷天骑完后我记了一笔：有点冷，但骑得不错，天凉一点挺好，因为人不会太多。热门的路线到了冷天，就像换了个地方。"
+
+[mtb_tip_eat]
+other = "挑一条终点在小镇的铁路步道"
+
+[mtb_tip_eat_body]
+other = "Jim Thorpe 的铁路步道骑起来很舒服，骑完再进镇上吃点好的。终点有午饭等着，这一趟会更好。"
+
+[mtb_tip_hardtail]
+other = "入门不需要全避震"
+
+[mtb_tip_hardtail_body]
+other = "我最初在 Spring Mountain 骑的是硬尾，只有前避震。走容易一些的线路，没把握的地方就下来推，这样的车完全够用。"
+
+[mtb_tip_status]
+other = "开车出门前先查路线状态"
+
+[mtb_tip_status_body]
+other = "山地车公园遇到下雨或办活动会关闭，土路在泥软的时候也会关闭。哪个地方有状态页面，上面它的卡片里就有链接。"
+
+[mtb_tip_tubeless]
+other = "真空胎救不了胎壁"
+
+[mtb_tip_tubeless_body]
+other = "新车刚骑没几天，后胎老是漏气：胎壁上有个洞，补胎液堵不住。所以内胎和打气筒还是要带上。"
+
+[mtb_tip_train]
+other = "带着车坐地铁和火车"
+
+[mtb_tip_train_body]
+other = "我把汽车停在泽西市，坐 PATH 或地铁过河，然后在曼哈顿骑。普通自行车任何时间都可以免费带上地铁；PATH 和通勤铁路在高峰时段不让带车。具体规定在上面的“城市骑行”里。"
+
+[mtb_tip_trunk]
+other = "拆下前轮，车进后备箱"
+
+[mtb_tip_trunk_body]
+other = "不用买车架：前轮几秒钟就能拆下来，车可以平躺在车后面。"
+
+[mtb_tip_wash]
+other = "趁泥没干就洗车"
+
+[mtb_tip_wash_body]
+other = "骑完 Center Lisle 的土赛道，我直接把车带到自助洗车场冲干净。湿泥一分钟就冲掉了。"
+
+[mtb_tip_film]
+other = "用两台相机拍"
+
+[mtb_tip_film_body]
+other = "头上的相机拍路，车把上的手机拍人。两个画面来回切，一次普通的骑行也值得一看。这段视频里能看到我的全套配置。"
+
+[mtb_tip_lock]
+other = "每次都要锁车"
+
+[mtb_tip_lock_body]
+other = "我在费城被小偷偷走过一辆车。现在每次进城骑车都带一把像样的锁，哪怕只停两分钟。"
+
+[mtb_kind_bike_park]
+other = "山地车公园"
+
+[mtb_kind_singletrack]
+other = "单线林道"
+
+[mtb_kind_rail_trail]
+other = "铁路步道"
+
+[mtb_kind_towpath]
+other = "运河纤道"
+
+[mtb_kind_park_loop]
+other = "公园环线"
+
+[mtb_kind_park_trails]
+other = "公园步道"
+
+[mtb_level_green]
+other = "简单"
+
+[mtb_level_blue]
+other = "中等"
+
+[mtb_level_black]
+other = "困难"
+
+[mtb_level_double_black]
+other = "非常困难"
+
+[mtb_place_spring_mountain]
+other = "一座小滑雪山，有短而陡、满是岩石的速降线路：岩石落差、木栈桥、乱石区和弯墙，外圈还有一条技术性的越野环线。几乎所有路线都标为困难。视频是我从上面骑下来的一趟。度假村自己的网站只讲冬季，所以去之前先确认一下，并做好自己骑上去或推上去的准备。"
+
+[mtb_place_bear_creek]
+other = "我最喜欢的路线是 Bear Creek 那儿的。那是在滑雪山上的越野骑行：一条绕山约五英里的多石环线，里面有几条短的连接线，没有缆车，也没有速降道。度假村目前只对酒店住客和持有通行证的人开放这些路线，所以开车过去之前，先看看它的路线页面。"
+
+[mtb_place_wissahickon]
+other = "Forbidden Drive 是沿着溪流的一条平坦的碎石路，不通汽车，什么自行车都能骑。它两侧的山坡上是满是岩石和树根的单线林道，有短而陡的爬坡，和徒步的人、马匹共用。市里要求在上面的林道骑行要有许可证；现行规定见公园自己的页面。"
+
+[mtb_place_mianus]
+other = "Mianus River 沿岸树林里，由旧马车道和短单线环线组成的一座迷宫。爬坡都不长，费劲的是树根、岩石和几段陡坡。只有 Stamford 一侧允许骑车，所以从 Merriebrook Lane 停车场出发。"
+
+[mtb_place_evansburg]
+other = "公园南端五英里的林间单线环线，专为自行车修建，与马道和徒步道分开。有短而陡的爬坡、倒木和石头，雨后会有泥。公园其余的路线不允许骑车。"
+
+[mtb_place_perkiomen]
+other = "我经常在 Spring Mountain 一带骑 Perkiomen Trail。它是沿 Perkiomen Creek 从 Oaks 到 Green Lane 的一条铁路步道，大部分是碎石路面，穿过树林、小镇和县立公园。它从 Spring Mountain 山脚经过，所以开一趟车，两个地方都能骑。"
+
+[mtb_place_pennypack]
+other = "沿 Pennypack Creek 的一条平坦的碎石铁路步道，从 Rockledge 经 Lorimer Park 和 Bryn Athyn 到县界。一路大多是树林和溪景，有几处要过马路。到了北端，它接着往前，成为 Newtown Rail Trail。"
+
+[mtb_place_schuylkill_river_trail]
+other = "Schuylkill 河边一条建在旧铁路线上的宽阔铺装路。Perkiomen Trail 在 Oaks 向北分出去，Betzwood 有一座桥过河通往 Valley Forge，所以它把这个页面上的三条路线连在了一起。"
+
+[mtb_place_lehigh_gorge]
+other = "Jim Thorpe 的铁路步道骑起来很舒服，骑完再进镇上吃点好的。它从 White Haven 出发，沿 Lehigh River 穿过峡谷，全长 26 英里：碎石路面，一路河景，出入口之间几乎什么都没有，所以要带水。"
+
+[mtb_place_dr_canal]
+other = "一条平坦的压实碎石运河小路，从普林斯顿边上经过，一直通到 Kingston 和 Griggstown。树荫下轻松的里程，水一路都在身边。低洼路段在洪水过后可能关闭。"
+
+[mtb_place_delaware_canal]
+other = "运河和特拉华河之间的纤道，穿过 New Hope 镇中心。有桥通到新泽西一侧的 D&R Canal 小路，可以骑成环线。路段因维修关闭的情况相当常见，所以先看状态页面。"
+
+[mtb_place_oneida_rail_trail]
+other = "Oneida 周边旧铁路路基上一条部分完工的步道：石粉、碎石和一些草地，中间由几小段安静的街道连接。我在那儿骑了 17.99 英里，爬升 194 英尺，可见它有多平。"
+
+[mtb_place_peace_valley]
+other = "环绕 Lake Galena 的一条六英里铺装环线，两岸都有停车场和洗手间。平坦、轻松，全程与步行的人共用。"
+
+[mtb_place_valley_forge]
+other = "一条五英里的铺装环线，翻过开阔起伏的丘陵，经过当年的营地遗址。自行车只能走有标记的路线。过了河，平坦的碎石路和 Schuylkill River Trail 能让这一天骑得更长。"
+
+[mtb_place_mercer_meadows]
+other = "平坦的碎石小路，穿过开阔的草地和树林，Pole Farm 一侧有观景塔，Rosedale 一侧有一个湖。是一趟轻松的碎石路骑行，算不上技术骑行。"
+
+[mtb_place_mercer_county_park]
+other = "Mercer Lake 周围树林里平坦、蜿蜒的单线林道，分成四条以颜色命名的环线，另有一条铺装路和一条自行车道，想轻松点可以走那边。适合快速刷几圈，也适合用来适应土路。"
+
+[mtb_place_skillman]
+other = "一条两英里出头的铺装环线，穿过开阔的田野，一路都有停车场和长椅。短、平，离车从来不远，所以新车的第一次爆胎我就是在这里修的。"
+
+[mtb_place_natirar]
+other = "一处从前的庄园，有两条短环线，经过河边的草坪、草地和树林。和步行的人、马匹共用，骑起来轻松，地方非常漂亮。"
+
+[mtb_place_tyler]
+other = "十英里半的铺装农场小路，穿过 Neshaminy Creek 两岸的田野和树林。比铁路步道起伏大，有几段陡坡。在这里自行车只能走铺装路：土路是留给徒步的人和马的。"
+
+[mtb_place_core_creek]
+other = "Lake Luxembourg 边树林里基本平坦的单线林道，有树根、横木和小桥，对岸还有公园的铺装路，可以轻松加一段。"
+
+[mtb_place_verona_beach]
+other = "Oneida Lake 边一座平坦的州立公园，沙滩和露营地后面有宽阔的林间和湿地小路。在草地和土路上轻松骑行，靠近沼泽的地方比较湿。我是在 Trek 到手的第一周来骑的。"
+
+[mtb_place_greenwich_point]
+other = "堤道尽头的一座镇属海滩公园。沿着公园里的路骑过一片片海滩，三面都是 Long Island Sound。旺季游客要付费入园；11 月到次年 4 月免费。"
+
+[mtb_place_cove_island]
+other = "Long Island Sound 边的一座小型市立公园，有铺装的自行车道、一片沙滩和可以坐的礁石。短而轻松的一小圈，日落时最好。夏天，没有市里许可证的车要交一笔不低的停车费。"
+
+# --- END /mountain-biking/ ---

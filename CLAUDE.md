@@ -290,6 +290,7 @@ touching a template:
 | `/github/` | `data/github.json` (`make github-refresh`) | `layouts/_default/github.html` |
 | `/apps/` | `data/apps.json` (hand-edited) | `layouts/_default/apps.html` |
 | `/food/` | `data/food.json` (`make food-publish KEY=…`) | `layouts/_default/food.html` |
+| `/mountain-biking/` | `data/mtb.json` (`make mtb-build`, from `tools/mtb/page.yaml`) | `layouts/_default/mtb.html` |
 | `/tech-digest/` | `data/techdigest.json` + `static/tech-digest/` (written by `pfeilbr/twitter`) | `layouts/tech-digest/` |
 
 - **Every data-driven page is drawn in the browser from `/data/<name>.json`.**
@@ -317,6 +318,22 @@ touching a template:
   else"): `make food-publish` ends with `make food-combine`, which folds every collection into
   `everything-i-eat` (sections merged by key, `other` last, each photo once, every montage kept in `videos`,
   shown side by side). Files stay under their original `food/<KEY>/` CDN paths.
+- **/mountain-biking/** (B, 2026-12-12: "where I've mountain biked ... links to all trails ... tips, maybe my
+  gear, bikes over the past ... for the urban riding in New York City ... links to the Instagram posts"): where B
+  rides (by kind of riding, each place with its official page, map, directions and every named trail), city riding
+  (his reels, played from this site's CDN, each linking its post, plus the transit operators' bike rules), bikes,
+  gear, tips and a wish list. `tools/mtb/page.yaml` is the hand-edited source: names, links, trails, ride years,
+  which reel (Instagram shortcode, already on /media/) and photo goes where. `make mtb-build` joins it with
+  `data/media.yaml`, makes WebP sizes of the page's own photos (`tools/mtb/src/`, not in git) and writes
+  `data/mtb.json` as a **preview** (`"local": true`, photos under `static/mtb-local/`, git-ignored);
+  `make mtb-release` uploads the photos to the CDN under `mtb/` and drops the flag. `make test-mtb` (verify and CI)
+  fails on a preview build, so one can never ship. Every sentence is i18n, keyed by the yaml's keys
+  (`mtb_place_<key>`, `mtb_bike_<key>`, `mtb_gear_<key>[_note]`, `mtb_tip_<key>[_body]`, `mtb_city_<key>[_blurb]`,
+  `mtb_transit_<key>`, `mtb_kind_*`, `mtb_level_*`, `mtb_link_*`), in all nine files between the
+  `/mountain-biking/` markers. A place goes under "where I ride" only with evidence B rode it (his photos, GPS,
+  posts or words); `years` lists only proven years. Only B alone, bikes or scenery in photos: no family, no other
+  riders, no plates. No coordinates in the yaml (the builder strips them anyway); directions are a Google Maps
+  search by name. It is in the home grid (`#hub-mtb`), the footer map and Off the clock, not the nav row.
 - **/tech-digest/** (B, 2026-11-16: "a new top level section named tech digest ... public ... the full
   list for each day ... keep the twitter look and feel but make it blend"): the tech posts from B's X
   timelines, one page per day (`content/tech-digest/<date>.md`, English, like posts) plus the translated

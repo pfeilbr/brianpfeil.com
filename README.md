@@ -122,6 +122,8 @@ See [`tools/instagram-media/README.md`](tools/instagram-media/README.md).
 | `make twitch-refresh` | Refresh follower counts in `data/twitch.yaml` from Twitch's public GraphQL (the lists themselves need the account's sign-in) |
 | `make apps-icon` | Write an app's tile for `/apps/` to `static/images/apps/<KEY>.webp`, from its own icon (`FROM=`) or an emoji (`EMOJI=`) |
 | `make food-publish` | Publish a food gallery to `/food/` (`KEY=` collection id; reads the media library's export from S3, uploads web sizes, writes `data/food.json`) |
+| `make mtb-build` | Rebuild `data/mtb.json` for `/mountain-biking/` from `tools/mtb/page.yaml` as a local preview (photos under `static/mtb-local/`, never committed; `DRY_RUN=1`) |
+| `make mtb-release` | The same, with the photos uploaded to the CDN and the data pointed at it (`DATA_ONLY=1`, `DRY_RUN=1`; `aws sso login` first) |
 | `make food-combine` | Fold every `/food/` collection into the one "everything i eat" (sushi, chinese, everything else; every video kept). `food-publish` runs it |
 | `make og-photos` | Share-card backdrops for `/media/`, `/food/` and `/movies/` with four of each page's photos (`assets/og/base-*.jpg`). `food-combine` and `make refresh` run it |
 | `make movies-refresh` | Fill in and refresh `data/movies.json`: posters, scores, trailers, US streaming, nine languages |
@@ -159,6 +161,7 @@ See [`tools/instagram-media/README.md`](tools/instagram-media/README.md).
 | `make test-music` | Tests for the music page's playlist refresher |
 | `make test-subscriptions` | Tests for the YouTube and Twitch subscription refreshers |
 | `make test-apps` | Tests for the `/apps/` check, and a check of `data/apps.json` (verify also checks the built page and the `/apps/<key>/` short links) |
+| `make test-mtb` | Tests for the `/mountain-biking/` builder and its data check, and a check of `data/mtb.json` (strings in all nine languages; fails on a preview build) |
 | `make test-food` | Tests for the `/food/` publisher, and a check of `data/food.json` |
 | `make test-profiles` | Tests for the social-profile check (`tools/profiles/`) and the TikTok handle switch (`tiktok_handle.py`, run daily by `tiktok-handle.yml`); verify also checks every profile is linked on `/about/`, the home hero, the `sameAs` and the footer in all nine languages |
 | `make test-movies` | Tests for the check that `/data/movies.<lang>.json` matches `movies.json` (verify runs the check on the build) |

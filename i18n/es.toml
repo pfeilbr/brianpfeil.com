@@ -2425,3 +2425,435 @@ other = "The Chinese was translated with AI help; tell me where it reads awkward
 # /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
 [music_region_note]
 other = "These playlists play from YouTube, which is blocked in some countries; the artists I play most are listed below, so you can find them on your local music service."
+
+# --- BEGIN /mountain-biking/ ---
+[hub_mtb_title]
+other = "Bici de montaña"
+
+[hub_mtb_blurb]
+other = "Dónde ruedo, todos los senderos enlazados, mis bicis, equipo y consejos"
+
+[hub_mtb_count]
+other = "{{ .count }} lugares recorridos"
+
+[mtb_intro]
+other = "Ruedo con una bici de trail de doble suspensión allá donde esté: las bajadas de roca de Spring Mountain, la vía verde que pasa a su lado, un circuito de singletrack en Connecticut, las escaleras y los muretes del Midtown de Manhattan. Aquí están todos los lugares donde he rodado, con los enlaces que necesitas para ir a rodarlos tú, y después mis bicis, mi equipo y lo que he aprendido por el camino."
+
+[mtb_stat_places]
+other = "{{ .n }} lugares"
+
+[mtb_stat_states]
+other = "{{ .n }} estados"
+
+[mtb_stat_reels]
+other = "{{ .n }} videos de salidas"
+
+[mtb_stat_trails]
+other = "{{ .n }} senderos enlazados"
+
+[mtb_nav_where]
+other = "Dónde ruedo"
+
+[mtb_nav_city]
+other = "Ciudad"
+
+[mtb_nav_bikes]
+other = "Bicis"
+
+[mtb_nav_gear]
+other = "Equipo"
+
+[mtb_nav_tips]
+other = "Consejos"
+
+[mtb_nav_next]
+other = "Pendientes"
+
+[mtb_where_title]
+other = "Dónde ruedo"
+
+[mtb_where_blurb]
+other = "Cada lugar tiene su página oficial, un mapa de senderos cuando existe y cómo llegar. Abre “Todos los senderos” para ver un enlace a cada sendero con nombre."
+
+[mtb_city_title]
+other = "Rodar por la ciudad"
+
+[mtb_city_blurb]
+other = "La mitad de lo que ruedo es sobre asfalto: escaleras, muretes, plazas y carriles bici, grabado con una cámara en la gorra. Toca un video para reproducirlo aquí; cada uno enlaza a su publicación de Instagram."
+
+[mtb_bikes_title]
+other = "Mis bicis"
+
+[mtb_bikes_blurb]
+other = "Tres bicis en una docena de años, cada una un paso hacia terreno más duro."
+
+[mtb_gear_title]
+other = "Con qué ruedo"
+
+[mtb_gear_blurb]
+other = "Nada exótico. Esto es lo que de verdad llevo encima y en la bici."
+
+[mtb_tips_title]
+other = "Lo que he aprendido"
+
+[mtb_tips_blurb]
+other = "Detalles que mejoraron mis salidas, casi todos aprendidos después de hacerlo mal."
+
+[mtb_next_title]
+other = "Lo siguiente en mi lista"
+
+[mtb_next_blurb]
+other = "Lugares donde aún no he rodado. Los enlaces están aquí para que no tenga excusa."
+
+[mtb_transit_title]
+other = "Bicis en el tren: las normas oficiales"
+
+[mtb_transit_blurb]
+other = "Para una bici de tamaño normal, tal como las publicó cada operador en diciembre de 2026. Las normas cambian, así que abre la página antes de salir."
+
+[mtb_trails]
+other = "Todos los senderos ({{ .n }})"
+
+[mtb_directions]
+other = "Cómo llegar"
+
+[mtb_miles]
+other = "{{ .n }} mi"
+
+[mtb_fav]
+other = "Un favorito"
+
+[mtb_rode]
+other = "Rodé aquí: {{ .years }}"
+
+[mtb_play]
+other = "Reproducir video"
+
+[mtb_on_ig]
+other = "Ver en Instagram"
+
+[mtb_now]
+other = "hoy"
+
+[mtb_more]
+other = "+{{ .n }} más"
+
+[mtb_group_dirt]
+other = "Bike parks y singletrack"
+
+[mtb_group_dirt_blurb]
+other = "Lo de verdad: roca, raíces, drops y pasarelas de madera."
+
+[mtb_group_trail]
+other = "Vías verdes y caminos de sirga"
+
+[mtb_group_trail_blurb]
+other = "Llanos, largos y fáciles de querer. De aquí sale la mayoría de mis millas."
+
+[mtb_group_loop]
+other = "Circuitos de parque y paseos junto al agua"
+
+[mtb_group_loop_blurb]
+other = "Circuitos cortos para una vuelta rápida: lagos, praderas y costa, cerca de donde me esté quedando."
+
+[mtb_link_official]
+other = "Sitio oficial"
+
+[mtb_link_map]
+other = "Mapa de senderos"
+
+[mtb_link_trailforks]
+other = "Trailforks"
+
+[mtb_link_mtbproject]
+other = "MTB Project"
+
+[mtb_link_traillink]
+other = "TrailLink"
+
+[mtb_link_conditions]
+other = "Estado de senderos"
+
+[mtb_link_club]
+other = "Club de senderos"
+
+[mtb_link_rules]
+other = "Normas para bicis"
+
+[mtb_link_specs]
+other = "Ficha técnica"
+
+[mtb_link_other]
+other = "Más información"
+
+[mtb_city_nyc]
+other = "Nueva York"
+
+[mtb_city_nyc_blurb]
+other = "Bryant Park, la Sexta Avenida, Times Square y el paseo junto al Hudson. Llego en tren con la bici."
+
+[mtb_city_jersey_city]
+other = "Jersey City"
+
+[mtb_city_jersey_city_blurb]
+other = "Saco la bici del maletero en un estacionamiento, tomo los carriles bici verdes y luego el PATH o el metro hasta Manhattan."
+
+[mtb_city_princeton]
+other = "Princeton"
+
+[mtb_city_princeton_blurb]
+other = "Nassau Street, los arcos y la piedra antigua de la universidad, el Streicker Bridge. Una vuelta tranquila por el campus con luz de otoño."
+
+[mtb_city_stamford]
+other = "Stamford y Darien"
+
+[mtb_city_stamford_blurb]
+other = "El centro de Stamford en bici y después hasta la costa."
+
+[mtb_city_campus]
+other = "Campus universitarios"
+
+[mtb_city_campus_blurb]
+other = "Cornell, Hamilton y Villanova: escaleras largas, muretes y patios, rodados con una cámara en la cabeza."
+
+[mtb_transit_nyc_subway]
+other = "Se admiten bicis a cualquier hora, gratis y sin permiso. La MTA pide evitar la hora punta."
+
+[mtb_transit_path]
+other = "No se admiten bicis de tamaño normal los días laborables de 6:30 a 9:30 a. m. y de 3:30 a 6:30 p. m. El resto del tiempo, dos por vagón y nunca en el primero."
+
+[mtb_transit_metro_north]
+other = "No hace falta permiso. No se admiten bicis en los trenes de días laborables que llegan a Grand Central entre las 6 y las 10 a. m. o salen de allí entre las 4 y las 8 p. m., ni en algunos festivos."
+
+[mtb_transit_nj_transit]
+other = "Gratis, sin permiso. No se admiten bicis en los trenes de días laborables que llegan a Nueva York, Newark o Hoboken entre las 6 y las 10 a. m. o salen entre las 4 y las 7 p. m. El Northeast Corridor también tiene restricciones los fines de semana."
+
+[mtb_bike_early_name]
+other = "Donde empezó todo"
+
+[mtb_bike_early]
+other = "Agosto de 2005, la foto más antigua que encuentro de mí en bici: singletrack rocoso, con rodilleras puestas."
+
+[mtb_bike_hardrock]
+other = "Una rígida de aluminio con ruedas de 29 y horquilla de recorrido corto. Durante más de diez años fue mi única bici de montaña, en vías verdes y en Spring Mountain. Me la robaron en Filadelfia en el verano de 2025."
+
+[mtb_bike_hardtail]
+other = "Una GT rígida gris oscuro con ruedas de 27.5 pulgadas: un año de vías verdes y circuitos de parque entre las otras dos."
+
+[mtb_bike_trek]
+other = "Una bici de trail de doble suspensión, comprada en septiembre de 2026, con pedales de plataforma y neumáticos tubeless. Es la bici de todos los videos de esta página: roca en Spring Mountain, escaleras y muretes en la ciudad."
+
+[mtb_gear_headcam]
+other = "GoPro HERO13 Black en una gorra"
+
+[mtb_gear_headcam_note]
+other = "La cámara de cabeza: una GoPro sujeta a la visera de una gorra de béisbol. Ve lo que yo veo y es la cámara principal en casi todos los videos de esta página."
+
+[mtb_gear_facecam]
+other = "Teléfono en el manillar"
+
+[mtb_gear_facecam_note]
+other = "La cámara de cara: mi teléfono en un soporte de manillar, apuntando hacia mí. Dos vistas de una misma salida hacen un video mucho mejor."
+
+[mtb_gear_helmet]
+other = "Casco de trail"
+
+[mtb_gear_helmet_note]
+other = "Negro, ventilado y con visera. Los días de sendero, la GoPro va encima."
+
+[mtb_gear_gloves]
+other = "Guantes sin dedos"
+
+[mtb_gear_gloves_note]
+other = "Sin dedos, en todas las salidas."
+
+[mtb_gear_pack]
+other = "Mochila CamelBak"
+
+[mtb_gear_pack_note]
+other = "Agua a la espalda para las salidas más largas."
+
+[mtb_gear_pedals]
+other = "Pedales de plataforma"
+
+[mtb_gear_pedals_note]
+other = "Plataformas rojas en la Trek. Es fácil bajar el pie, y eso importa en escaleras y muretes."
+
+[mtb_gear_lock]
+other = "Candado Kryptonite"
+
+[mtb_gear_lock_note]
+other = "Viene conmigo en todas las salidas por ciudad. Mira el consejo sobre eso."
+
+[mtb_gear_trunk]
+other = "La bici en el maletero"
+
+[mtb_gear_trunk_note]
+other = "Rueda delantera fuera y la bici en la parte de atrás de la SUV. Antes usaba un portabicis de enganche."
+
+[mtb_gear_app]
+other = "AllTrails"
+
+[mtb_gear_app_note]
+other = "Grabo mis salidas con AllTrails. El Oneida Rail Trail me salió en 17.99 millas y 1 hora 42 minutos de tiempo en movimiento."
+
+[mtb_tip_cold]
+other = "Sal cuando hace frío"
+
+[mtb_tip_cold_body]
+other = "Mi nota después de una salida fría en el Wissahickon: algo fresco, pero buena salida, y se agradece que haga más frío porque no hay tanta gente. Un sendero popular es otro lugar en un día frío."
+
+[mtb_tip_eat]
+other = "Elige una vía verde que acabe en un pueblo"
+
+[mtb_tip_eat_body]
+other = "La vía verde de Jim Thorpe es agradable de rodar, y después te vas al pueblo a comer bien. La salida es mejor cuando el almuerzo está al final."
+
+[mtb_tip_hardtail]
+other = "No necesitas doble suspensión para empezar"
+
+[mtb_tip_hardtail_body]
+other = "Mis primeras salidas en Spring Mountain fueron con una rígida, solo con suspensión delantera. Elige las líneas más fáciles, baja a pie lo que no veas claro y la bici aguanta bien."
+
+[mtb_tip_status]
+other = "Consulta el estado de los senderos antes de subirte al coche"
+
+[mtb_tip_status_body]
+other = "Los bike parks cierran por lluvia y por eventos, y los senderos de tierra cierran cuando están blandos. Si un lugar tiene página de estado, está enlazada en su tarjeta, más arriba."
+
+[mtb_tip_tubeless]
+other = "El tubeless no arregla un flanco"
+
+[mtb_tip_tubeless_body]
+other = "En mis primeros días con la bici nueva, la rueda trasera se desinflaba una y otra vez: un agujero en el flanco del neumático, que el líquido sellante no cierra. Lleva una cámara y una bomba de todos modos."
+
+[mtb_tip_train]
+other = "Sube al tren con tu bici"
+
+[mtb_tip_train_body]
+other = "Estaciono en Jersey City, cruzo en el PATH o en el metro y ruedo por Manhattan. Una bici normal viaja gratis en el metro a cualquier hora; el PATH y las líneas de cercanías no admiten bicis en hora punta. Las normas están arriba, en Rodar por la ciudad."
+
+[mtb_tip_trunk]
+other = "Rueda delantera fuera, bici al maletero"
+
+[mtb_tip_trunk_body]
+other = "No hay que comprar portabicis: la rueda delantera se quita en segundos y la bici cabe tumbada en la parte de atrás del coche."
+
+[mtb_tip_wash]
+other = "Lávala antes de que se seque el barro"
+
+[mtb_tip_wash_body]
+other = "Después de la pista de tierra de Center Lisle llevé la bici directamente a un autolavado de autoservicio y la limpié con la manguera. El barro húmedo se va en un minuto."
+
+[mtb_tip_film]
+other = "Graba con dos cámaras"
+
+[mtb_tip_film_body]
+other = "Una cámara en la cabeza muestra el sendero; un teléfono en el manillar muestra a quien rueda. Alterna entre las dos y una salida cualquiera merece verse. Este video muestra todo mi montaje."
+
+[mtb_tip_lock]
+other = "Ponle candado, siempre"
+
+[mtb_tip_lock_body]
+other = "Un ladrón me quitó una bici en Filadelfia. Ahora llevo un candado de verdad en todas las salidas por ciudad, incluso para una parada de dos minutos."
+
+[mtb_kind_bike_park]
+other = "Bike park"
+
+[mtb_kind_singletrack]
+other = "Singletrack"
+
+[mtb_kind_rail_trail]
+other = "Vía verde"
+
+[mtb_kind_towpath]
+other = "Camino de sirga"
+
+[mtb_kind_park_loop]
+other = "Circuito de parque"
+
+[mtb_kind_park_trails]
+other = "Senderos de parque"
+
+[mtb_level_green]
+other = "Fácil"
+
+[mtb_level_blue]
+other = "Intermedio"
+
+[mtb_level_black]
+other = "Difícil"
+
+[mtb_level_double_black]
+other = "Muy difícil"
+
+[mtb_place_spring_mountain]
+other = "Una pequeña estación de esquí con líneas de descenso cortas, empinadas y rocosas: drops de roca, pasarelas de madera, tramos de piedras y peraltes, con un circuito técnico de cross-country por el exterior. Casi todo está clasificado como difícil. El video es mi bajada. El sitio web de la estación solo habla del invierno, así que infórmate antes de ir y cuenta con subir pedaleando o empujando la bici."
+
+[mtb_place_bear_creek]
+other = "Mis senderos favoritos son los de Bear Creek. Es cross-country en una montaña de esquí: un circuito rocoso de unas cinco millas alrededor de la montaña con conectores cortos por dentro, sin remonte y sin pistas de descenso. Ahora mismo la estación reserva los senderos para huéspedes del hotel y titulares de pase, así que lee su página de senderos antes de ir hasta allí."
+
+[mtb_place_wissahickon]
+other = "Forbidden Drive es un camino de grava llano y sin coches junto al arroyo, apto para cualquier bici. Por encima, a ambos lados, hay singletrack con rocas y raíces y subidas cortas y empinadas, compartido con senderistas y caballos. La ciudad pide un permiso para los senderos altos; la página del parque tiene las normas vigentes."
+
+[mtb_place_mianus]
+other = "Un laberinto de antiguos caminos de carruajes y circuitos cortos de singletrack en el bosque junto al Mianus River. Las subidas son cortas; lo que cuesta son las raíces, las rocas y alguna rampa empinada. Las bicis solo se permiten en el lado de Stamford, así que sal desde el estacionamiento de Merriebrook Lane."
+
+[mtb_place_evansburg]
+other = "Cinco millas de circuitos de singletrack entre árboles en el extremo sur del parque, hechos para bicis y separados de los senderos para caballos y senderistas. Subidas cortas y empinadas, troncos y rocas, y barro después de la lluvia. En el resto de los senderos del parque no se permiten bicis."
+
+[mtb_place_perkiomen]
+other = "Ruedo bastante por el Perkiomen Trail en la zona de Spring Mountain. Es una vía verde a lo largo del Perkiomen Creek, de Oaks a Green Lane, casi toda de piedra triturada, entre bosques, pueblos pequeños y parques del condado. Pasa al pie de Spring Mountain, así que con un solo viaje tienes los dos."
+
+[mtb_place_pennypack]
+other = "Una vía verde llana de piedra triturada junto al Pennypack Creek, desde Rockledge, pasando por Lorimer Park y Bryn Athyn, hasta el límite del condado. Bosque y vistas del arroyo casi todo el camino, con algunos cruces de carretera. En el extremo norte continúa como Newtown Rail Trail."
+
+[mtb_place_schuylkill_river_trail]
+other = "Un camino ancho y asfaltado sobre una antigua línea de tren junto al Schuylkill. En Oaks el Perkiomen Trail se desvía hacia el norte, y en Betzwood un puente cruza el río hasta Valley Forge, así que une tres de las rutas de esta página."
+
+[mtb_place_lehigh_gorge]
+other = "La vía verde de Jim Thorpe es agradable de rodar, y después te vas al pueblo a comer bien. Sigue el Lehigh River por el desfiladero durante 26 millas desde White Haven: piedra triturada, vistas del río y casi nada entre los puntos de acceso, así que lleva agua."
+
+[mtb_place_dr_canal]
+other = "Un camino llano de piedra compactada junto al canal que pasa por el borde de Princeton y sigue por Kingston y Griggstown. Millas fáciles bajo los árboles, con agua a tu lado todo el camino. Los tramos bajos pueden cerrar después de inundaciones."
+
+[mtb_place_delaware_canal]
+other = "El camino de sirga entre el canal y el Delaware River, por el centro de New Hope. Hay puentes que cruzan al camino del D&R Canal en el lado de Nueva Jersey, lo que permite hacer rutas circulares. Cierran tramos por reparaciones con bastante frecuencia, así que consulta primero la página de estado."
+
+[mtb_place_oneida_rail_trail]
+other = "Un sendero a medio terminar sobre antiguos trazados de tren alrededor de Oneida: polvo de piedra, grava y algo de hierba, unidos por tramos cortos de calles tranquilas. Mi salida allí fue de 17.99 millas con 194 pies de desnivel, lo que te dice lo llano que es."
+
+[mtb_place_peace_valley]
+other = "Un circuito asfaltado de seis millas alrededor de Lake Galena, con estacionamientos y baños en ambas orillas. Llano, fácil y compartido con caminantes en toda la vuelta."
+
+[mtb_place_valley_forge]
+other = "Un circuito asfaltado de cinco millas por colinas abiertas y suaves, junto a los lugares del campamento. Las bicis no salen de los senderos señalizados. Al otro lado del río, la grava llana y el Schuylkill River Trail alargan el día."
+
+[mtb_place_mercer_meadows]
+other = "Caminos llanos de grava por pradera abierta y bosque, con torres de observación en el lado de Pole Farm y un lago en el lado de Rosedale. Una salida tranquila de gravel, nada técnica."
+
+[mtb_place_mercer_county_park]
+other = "Singletrack llano y sinuoso en el bosque alrededor de Mercer Lake, trazado en cuatro circuitos con nombres de colores, más un sendero asfaltado y un carril bici para una vuelta más fácil. Bueno para vueltas rápidas y para acostumbrarse a la tierra."
+
+[mtb_place_skillman]
+other = "Un circuito asfaltado de algo más de dos millas por campos abiertos, con estacionamientos y bancos en todo el recorrido. Corto, llano y nunca lejos del coche, y por eso arreglé aquí mi primer pinchazo con la bici nueva."
+
+[mtb_place_natirar]
+other = "Una antigua finca con dos circuitos cortos por césped, pradera y bosque junto al río. Una vuelta fácil compartida con caminantes y caballos, en un lugar muy bonito."
+
+[mtb_place_tyler]
+other = "Diez millas y media de caminos rurales asfaltados entre campos y bosques a ambos lados del Neshaminy Creek. Tiene más cuestas que una vía verde, con algunas rampas empinadas. Aquí las bicis no salen del asfalto: los senderos de tierra son para senderistas y caballos."
+
+[mtb_place_core_creek]
+other = "Singletrack casi todo llano por el bosque junto a Lake Luxembourg, con raíces, troncos que pasar por encima y puentes pequeños, además de caminos asfaltados del parque en la otra orilla para alargar sin esfuerzo."
+
+[mtb_place_verona_beach]
+other = "Un parque estatal llano en Oneida Lake, con senderos anchos de bosque y humedal detrás de la playa y el camping. Terreno fácil de hierba y tierra, mojado cerca del pantano. Lo rodé en la primera semana de la Trek."
+
+[mtb_place_greenwich_point]
+other = "Un parque de playa municipal al final de una calzada sobre el agua. Se rueda por las propias calles del parque, pasando por las playas, con Long Island Sound en tres lados. En temporada los visitantes pagan por entrar; de noviembre a abril es gratis."
+
+[mtb_place_cove_island]
+other = "Un pequeño parque municipal en Long Island Sound con un carril bici asfaltado, una playa y rocas para sentarse. Una vuelta corta y fácil, mejor al atardecer. En verano, un coche sin permiso municipal paga una tarifa de estacionamiento elevada."
+
+# --- END /mountain-biking/ ---

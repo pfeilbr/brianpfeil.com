@@ -2425,3 +2425,435 @@ other = "The Chinese was translated with AI help; tell me where it reads awkward
 # /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
 [music_region_note]
 other = "These playlists play from YouTube, which is blocked in some countries; the artists I play most are listed below, so you can find them on your local music service."
+
+# --- BEGIN /mountain-biking/ ---
+[hub_mtb_title]
+other = "산악자전거"
+
+[hub_mtb_blurb]
+other = "제가 타는 곳, 모든 트레일 링크, 자전거와 장비, 그리고 팁"
+
+[hub_mtb_count]
+other = "다녀온 곳 {{ .count }}곳"
+
+[mtb_intro]
+other = "저는 어디에 있든 풀서스펜션 트레일 바이크를 탑니다. Spring Mountain의 바위투성이 다운힐 라인, 그 옆을 지나는 레일 트레일, 코네티컷의 싱글트랙 루프, 맨해튼 미드타운의 계단과 턱까지 가리지 않습니다. 이 페이지에는 제가 달려 본 모든 곳과 직접 가서 탈 때 필요한 링크를 모았고, 이어서 제 자전거와 장비, 그동안 배운 것들을 적었습니다."
+
+[mtb_stat_places]
+other = "{{ .n }}곳"
+
+[mtb_stat_states]
+other = "{{ .n }}개 주"
+
+[mtb_stat_reels]
+other = "라이딩 영상 {{ .n }}편"
+
+[mtb_stat_trails]
+other = "링크된 트레일 {{ .n }}개"
+
+[mtb_nav_where]
+other = "타는 곳"
+
+[mtb_nav_city]
+other = "도심 라이딩"
+
+[mtb_nav_bikes]
+other = "자전거"
+
+[mtb_nav_gear]
+other = "장비"
+
+[mtb_nav_tips]
+other = "팁"
+
+[mtb_nav_next]
+other = "다음에 갈 곳"
+
+[mtb_where_title]
+other = "제가 타는 곳"
+
+[mtb_where_blurb]
+other = "모든 장소에 공식 페이지와 길찾기 링크가 있고, 트레일 지도가 있는 곳은 지도도 붙였습니다. ‘전체 트레일’을 열면 이름이 있는 트레일마다 링크가 나옵니다."
+
+[mtb_city_title]
+other = "도심 라이딩"
+
+[mtb_city_blurb]
+other = "제 라이딩의 절반은 포장도로 위입니다. 계단, 턱, 광장, 자전거 도로를 모자에 단 카메라로 찍었습니다. 영상을 누르면 여기서 재생되고, 영상마다 Instagram 게시물 링크가 있습니다."
+
+[mtb_bikes_title]
+other = "제 자전거"
+
+[mtb_bikes_blurb]
+other = "십여 년 동안 세 대를 탔습니다. 한 대씩 바꿀 때마다 더 거친 길로 한 걸음 나아갔습니다."
+
+[mtb_gear_title]
+other = "함께 타는 장비"
+
+[mtb_gear_blurb]
+other = "특별한 건 없습니다. 실제로 제 몸과 자전거에 달려 있는 것들입니다."
+
+[mtb_tips_title]
+other = "배운 것들"
+
+[mtb_tips_blurb]
+other = "라이딩을 더 좋게 만들어 준 작은 것들입니다. 대부분은 먼저 실수를 하고 나서 배웠습니다."
+
+[mtb_next_title]
+other = "다음에 갈 곳"
+
+[mtb_next_blurb]
+other = "아직 타 보지 못한 곳들입니다. 핑계를 댈 수 없도록 링크를 여기 걸어 둡니다."
+
+[mtb_transit_title]
+other = "기차에 자전거 싣기: 공식 규정"
+
+[mtb_transit_blurb]
+other = "일반 크기 자전거 기준으로, 각 운영 기관이 2026년 12월에 공지한 내용입니다. 규정은 바뀌므로 출발 전에 해당 페이지를 확인하세요."
+
+[mtb_trails]
+other = "전체 트레일 ({{ .n }})"
+
+[mtb_directions]
+other = "길찾기"
+
+[mtb_miles]
+other = "{{ .n }}마일"
+
+[mtb_fav]
+other = "즐겨 찾는 곳"
+
+[mtb_rode]
+other = "탄 해: {{ .years }}"
+
+[mtb_play]
+other = "영상 재생"
+
+[mtb_on_ig]
+other = "Instagram에서 보기"
+
+[mtb_now]
+other = "현재"
+
+[mtb_more]
+other = "+{{ .n }}개 더"
+
+[mtb_group_dirt]
+other = "바이크 파크와 싱글트랙"
+
+[mtb_group_dirt_blurb]
+other = "진짜배기입니다. 바위, 나무뿌리, 드롭, 래더 브리지가 있습니다."
+
+[mtb_group_trail]
+other = "레일 트레일과 운하 둑길"
+
+[mtb_group_trail_blurb]
+other = "평탄하고 길고, 누구나 좋아할 만합니다. 제 주행 거리의 대부분이 여기서 나옵니다."
+
+[mtb_group_loop]
+other = "공원 루프와 수변 길"
+
+[mtb_group_loop_blurb]
+other = "가볍게 한 바퀴 돌기 좋은 짧은 루프입니다. 호수, 초원, 해안가까지, 그때그때 머무는 곳 가까이에 있습니다."
+
+[mtb_link_official]
+other = "공식 사이트"
+
+[mtb_link_map]
+other = "트레일 지도"
+
+[mtb_link_trailforks]
+other = "Trailforks"
+
+[mtb_link_mtbproject]
+other = "MTB Project"
+
+[mtb_link_traillink]
+other = "TrailLink"
+
+[mtb_link_conditions]
+other = "트레일 상태"
+
+[mtb_link_club]
+other = "트레일 클럽"
+
+[mtb_link_rules]
+other = "자전거 규정"
+
+[mtb_link_specs]
+other = "제원"
+
+[mtb_link_other]
+other = "추가 정보"
+
+[mtb_city_nyc]
+other = "뉴욕"
+
+[mtb_city_nyc_blurb]
+other = "Bryant Park, Sixth Avenue, Times Square, 그리고 Hudson 강변 길입니다. 자전거를 가지고 기차로 들어갑니다."
+
+[mtb_city_jersey_city]
+other = "저지시티"
+
+[mtb_city_jersey_city_blurb]
+other = "주차 빌딩에서 트렁크의 자전거를 꺼내 초록색 자전거 도로를 타고, PATH나 지하철로 맨해튼에 들어갑니다."
+
+[mtb_city_princeton]
+other = "프린스턴"
+
+[mtb_city_princeton_blurb]
+other = "Nassau Street, 대학의 아치와 오래된 석조 건물, Streicker Bridge. 가을 햇살 속에서 캠퍼스를 천천히 한 바퀴 돕니다."
+
+[mtb_city_stamford]
+other = "Stamford와 Darien"
+
+[mtb_city_stamford_blurb]
+other = "자전거로 Stamford 시내를 돌고, 바닷가까지 나갑니다."
+
+[mtb_city_campus]
+other = "대학 캠퍼스"
+
+[mtb_city_campus_blurb]
+other = "Cornell, Hamilton, Villanova입니다. 긴 계단과 턱, 잔디 광장을 머리에 카메라를 달고 달렸습니다."
+
+[mtb_transit_nyc_subway]
+other = "자전거는 시간 제한 없이 무료로, 허가증 없이 실을 수 있습니다. MTA는 출퇴근 시간대를 피해 달라고 안내합니다."
+
+[mtb_transit_path]
+other = "평일 오전 6시 30분~9시 30분과 오후 3시 30분~6시 30분에는 일반 크기 자전거를 실을 수 없습니다. 그 외 시간에는 객차당 두 대까지이며, 첫 번째 객차에는 언제나 실을 수 없습니다."
+
+[mtb_transit_metro_north]
+other = "허가증은 필요 없습니다. 평일 오전 6시~10시에 Grand Central에 도착하는 열차와 오후 4시~8시에 Grand Central을 출발하는 열차, 그리고 일부 공휴일에는 자전거를 실을 수 없습니다."
+
+[mtb_transit_nj_transit]
+other = "무료이며 허가증도 필요 없습니다. 평일 오전 6시~10시에 뉴욕, Newark, Hoboken에 도착하는 열차와 오후 4시~7시에 출발하는 열차에는 자전거를 실을 수 없습니다. Northeast Corridor 노선은 주말에도 제한이 있습니다."
+
+[mtb_bike_early_name]
+other = "모든 것의 시작"
+
+[mtb_bike_early]
+other = "2005년 8월, 제가 찾을 수 있는 가장 오래된 라이딩 사진입니다. 바위투성이 싱글트랙에서 무릎 보호대를 차고 있습니다."
+
+[mtb_bike_hardrock]
+other = "트래블이 짧은 포크를 단 알루미늄 29er 하드테일입니다. 10년 넘게 제 유일한 산악자전거였고, 레일 트레일과 Spring Mountain에서 탔습니다. 2025년 여름 필라델피아에서 도난당했습니다."
+
+[mtb_bike_hardtail]
+other = "27.5인치 휠의 짙은 회색 GT 하드테일입니다. 다른 두 대 사이의 1년 동안 레일 트레일과 공원 루프를 달렸습니다."
+
+[mtb_bike_trek]
+other = "2026년 9월에 산 풀서스펜션 트레일 바이크로, 평페달과 튜블리스 타이어를 달았습니다. 이 페이지의 모든 영상에 나오는 자전거입니다. Spring Mountain의 바윗길도, 도심의 계단과 턱도 이 자전거로 탔습니다."
+
+[mtb_gear_headcam]
+other = "모자에 단 GoPro HERO13 Black"
+
+[mtb_gear_headcam_note]
+other = "헤드캠입니다. 야구 모자 챙에 GoPro를 클립으로 고정했습니다. 제가 보는 것을 그대로 담고, 이 페이지 거의 모든 영상의 메인 카메라입니다."
+
+[mtb_gear_facecam]
+other = "핸들바에 단 휴대폰"
+
+[mtb_gear_facecam_note]
+other = "페이스캠입니다. 핸들바 거치대에 휴대폰을 끼워 저를 향하게 했습니다. 한 번의 라이딩을 두 시점으로 담으면 영상이 훨씬 좋아집니다."
+
+[mtb_gear_helmet]
+other = "트레일 헬멧"
+
+[mtb_gear_helmet_note]
+other = "검은색이고 통풍구와 바이저가 있습니다. 트레일을 타는 날에는 GoPro를 헬멧 위에 답니다."
+
+[mtb_gear_gloves]
+other = "반장갑"
+
+[mtb_gear_gloves_note]
+other = "탈 때마다 반장갑을 낍니다."
+
+[mtb_gear_pack]
+other = "CamelBak 배낭"
+
+[mtb_gear_pack_note]
+other = "긴 라이딩에는 물을 등에 지고 갑니다."
+
+[mtb_gear_pedals]
+other = "평페달"
+
+[mtb_gear_pedals_note]
+other = "Trek에는 빨간 평페달을 달았습니다. 발을 바로 뗄 수 있는데, 계단과 턱에서는 그게 중요합니다."
+
+[mtb_gear_lock]
+other = "Kryptonite 자물쇠"
+
+[mtb_gear_lock_note]
+other = "도심 라이딩에는 항상 가지고 갑니다. 관련 팁을 참고하세요."
+
+[mtb_gear_trunk]
+other = "트렁크에 실은 자전거"
+
+[mtb_gear_trunk_note]
+other = "앞바퀴를 빼고 SUV 뒤 칸에 싣습니다. 그전에는 히치 랙을 썼습니다."
+
+[mtb_gear_app]
+other = "AllTrails"
+
+[mtb_gear_app_note]
+other = "라이딩은 AllTrails로 기록합니다. Oneida Rail Trail은 17.99마일, 이동 시간 1시간 42분으로 나왔습니다."
+
+[mtb_tip_cold]
+other = "추울 때 가세요"
+
+[mtb_tip_cold_body]
+other = "추운 날 Wissahickon을 타고 나서 적은 메모입니다. 조금 쌀쌀했지만 좋은 라이딩이었고, 날이 선선하면 사람이 많지 않아서 좋다고 썼습니다. 인기 있는 트레일도 추운 날에는 전혀 다른 곳이 됩니다."
+
+[mtb_tip_eat]
+other = "마을에서 끝나는 레일 트레일을 고르세요"
+
+[mtb_tip_eat_body]
+other = "Jim Thorpe의 레일 트레일은 타기 좋은 길이고, 다 타고 나면 마을로 들어가 맛있는 걸 먹을 수 있습니다. 끝에 점심이 기다리고 있으면 라이딩이 더 좋아집니다."
+
+[mtb_tip_hardtail]
+other = "풀서스펜션이 없어도 시작할 수 있습니다"
+
+[mtb_tip_hardtail_body]
+other = "Spring Mountain에서의 첫 라이딩은 앞 서스펜션만 있는 하드테일로 했습니다. 쉬운 라인을 고르고 자신 없는 곳은 끌고 가면, 그 자전거로도 충분합니다."
+
+[mtb_tip_status]
+other = "출발 전에 트레일 상태를 확인하세요"
+
+[mtb_tip_status_body]
+other = "바이크 파크는 비가 오거나 행사가 있으면 문을 닫고, 흙길 트레일은 땅이 무르면 닫습니다. 상태 페이지가 있는 곳은 위의 해당 카드에 링크를 걸어 두었습니다."
+
+[mtb_tip_tubeless]
+other = "튜블리스도 사이드월은 못 막습니다"
+
+[mtb_tip_tubeless_body]
+other = "새 자전거를 탄 첫 며칠 동안 뒷타이어 바람이 계속 빠졌습니다. 사이드월에 구멍이 났는데, 이건 실란트로 막히지 않습니다. 튜블리스라도 튜브와 펌프는 챙기세요."
+
+[mtb_tip_train]
+other = "자전거를 가지고 기차를 타세요"
+
+[mtb_tip_train_body]
+other = "저는 저지시티에 주차하고 PATH나 지하철로 건너가 맨해튼을 탑니다. 일반 자전거는 지하철에 언제든 무료로 실을 수 있고, PATH와 통근 열차는 출퇴근 시간대에 자전거를 받지 않습니다. 규정은 위의 도심 라이딩 항목에 있습니다."
+
+[mtb_tip_trunk]
+other = "앞바퀴를 빼서 트렁크에 실으세요"
+
+[mtb_tip_trunk_body]
+other = "랙을 살 필요가 없습니다. 앞바퀴는 몇 초면 빠지고, 자전거는 차 뒤 칸에 눕혀 실으면 됩니다."
+
+[mtb_tip_wash]
+other = "진흙이 마르기 전에 씻으세요"
+
+[mtb_tip_wash_body]
+other = "Center Lisle의 더트 트랙을 타고 나서 자전거를 곧장 셀프 세차장으로 가져가 물로 씻어 냈습니다. 젖은 진흙은 1분이면 없어집니다."
+
+[mtb_tip_film]
+other = "카메라 두 대로 찍으세요"
+
+[mtb_tip_film_body]
+other = "머리에 단 카메라는 트레일을, 핸들바의 휴대폰은 타는 사람을 보여 줍니다. 두 화면을 번갈아 편집하면 평범한 라이딩도 볼 만한 영상이 됩니다. 이 영상에 제 세팅 전체가 나옵니다."
+
+[mtb_tip_lock]
+other = "매번 잠그세요"
+
+[mtb_tip_lock_body]
+other = "필라델피아에서 자전거를 도둑맞았습니다. 이제는 도심 라이딩마다 제대로 된 자물쇠를 가지고 다니고, 2분만 세워 둘 때도 잠급니다."
+
+[mtb_kind_bike_park]
+other = "바이크 파크"
+
+[mtb_kind_singletrack]
+other = "싱글트랙"
+
+[mtb_kind_rail_trail]
+other = "레일 트레일"
+
+[mtb_kind_towpath]
+other = "운하 둑길"
+
+[mtb_kind_park_loop]
+other = "공원 루프"
+
+[mtb_kind_park_trails]
+other = "공원 트레일"
+
+[mtb_level_green]
+other = "초급"
+
+[mtb_level_blue]
+other = "중급"
+
+[mtb_level_black]
+other = "상급"
+
+[mtb_level_double_black]
+other = "최상급"
+
+[mtb_place_spring_mountain]
+other = "작은 스키장 언덕에 짧고 가파른 바위투성이 다운힐 라인이 나 있습니다. 바위 드롭, 래더 브리지, 록 가든, 뱅크가 있고, 바깥쪽으로는 테크니컬한 크로스컨트리 루프가 둘러 있습니다. 거의 모든 코스가 상급입니다. 영상은 제가 내려온 주행입니다. 리조트 공식 사이트에는 겨울 이야기만 있으니 가기 전에 확인하고, 올라갈 때는 페달을 밟거나 끌고 올라갈 각오를 하세요."
+
+[mtb_place_bear_creek]
+other = "제가 가장 좋아하는 트레일은 Bear Creek에 있는 트레일입니다. 스키장 언덕에서 타는 크로스컨트리로, 산을 한 바퀴 도는 약 5마일의 바위 많은 루프 하나와 그 안쪽의 짧은 연결로가 있고, 리프트나 다운힐 코스는 없습니다. 현재 리조트는 트레일 이용을 호텔 투숙객과 패스 소지자로 제한하고 있으니, 출발하기 전에 리조트의 트레일 페이지를 읽어 보세요."
+
+[mtb_place_wissahickon]
+other = "Forbidden Drive는 개울을 따라 난 평탄한 자갈길로, 차가 다니지 않고 어떤 자전거로도 달릴 수 있습니다. 그 위쪽 양편에는 바위와 뿌리가 많고 짧고 가파른 오르막이 있는 싱글트랙이 있으며, 하이커와 말도 함께 씁니다. 위쪽 트레일은 시에서 트레일 허가증을 요구합니다. 현재 규정은 공원 공식 페이지에 있습니다."
+
+[mtb_place_mianus]
+other = "Mianus River를 따라 펼쳐진 숲속에 옛 마찻길과 짧은 싱글트랙 루프가 미로처럼 얽혀 있습니다. 오르막은 짧고, 힘든 부분은 뿌리와 바위, 그리고 몇 군데의 가파른 구간입니다. 자전거는 Stamford 쪽에서만 탈 수 있으니 Merriebrook Lane 주차장에서 출발하세요."
+
+[mtb_place_evansburg]
+other = "공원 남쪽 끝에 있는 5마일의 숲속 싱글트랙 루프로, 자전거용으로 만들어져 승마 트레일이나 하이킹 트레일과 분리되어 있습니다. 짧고 가파른 오르막, 통나무와 바위가 있고 비가 온 뒤에는 진흙이 생깁니다. 공원의 나머지 트레일에서는 자전거를 탈 수 없습니다."
+
+[mtb_place_perkiomen]
+other = "Spring Mountain 근처의 Perkiomen Trail은 꽤 자주 탑니다. Perkiomen Creek을 따라 Oaks에서 Green Lane까지 이어지는 레일 트레일로, 대부분 쇄석 노면이며 숲과 작은 마을, 카운티 공원을 지납니다. Spring Mountain 기슭을 지나가기 때문에 한 번 운전해서 가면 두 곳을 모두 탈 수 있습니다."
+
+[mtb_place_pennypack]
+other = "Pennypack Creek을 따라 Rockledge에서 Lorimer Park와 Bryn Athyn을 거쳐 카운티 경계까지 이어지는 평탄한 쇄석 레일 트레일입니다. 거의 내내 숲과 개울 풍경이 이어지고, 도로를 건너는 곳이 몇 군데 있습니다. 북쪽 끝에서는 Newtown Rail Trail로 이어집니다."
+
+[mtb_place_schuylkill_river_trail]
+other = "Schuylkill 강 옆 옛 철길 위에 놓인 넓은 포장 길입니다. Oaks에서는 Perkiomen Trail이 북쪽으로 갈라지고, Betzwood에서는 다리가 강을 건너 Valley Forge로 이어져서, 이 페이지의 라이딩 코스 세 곳을 연결합니다."
+
+[mtb_place_lehigh_gorge]
+other = "Jim Thorpe의 레일 트레일은 타기 좋은 길이고, 다 타고 나면 마을로 들어가 맛있는 걸 먹을 수 있습니다. White Haven에서부터 Lehigh River를 따라 협곡 속을 26마일 달립니다. 쇄석 노면에 강 풍경이 이어지고 진입 지점 사이에는 거의 아무것도 없으니 물을 챙기세요."
+
+[mtb_place_dr_canal]
+other = "프린스턴 가장자리를 지나 Kingston과 Griggstown으로 이어지는, 돌을 다져 만든 평탄한 운하 길입니다. 나무 그늘 아래로 내내 물을 옆에 두고 편하게 달릴 수 있습니다. 낮은 구간은 홍수 뒤에 폐쇄될 수 있습니다."
+
+[mtb_place_delaware_canal]
+other = "운하와 Delaware River 사이로 난 둑길로, New Hope 한가운데를 지납니다. 다리를 건너면 뉴저지 쪽 D&R Canal 길로 이어져서 순환 코스를 짤 수 있습니다. 보수 공사로 구간이 꽤 자주 폐쇄되니 먼저 상태 페이지를 확인하세요."
+
+[mtb_place_oneida_rail_trail]
+other = "Oneida 주변의 옛 철길 노반을 따라 일부만 완성된 트레일입니다. 석분, 자갈, 약간의 풀밭 구간이 조용한 도로의 짧은 구간으로 이어져 있습니다. 제가 그곳에서 탄 거리는 17.99마일, 오르막은 194피트였으니 얼마나 평탄한지 알 수 있습니다."
+
+[mtb_place_peace_valley]
+other = "Lake Galena를 한 바퀴 도는 6마일의 포장 루프로, 양쪽 호숫가에 주차장과 화장실이 있습니다. 평탄하고 쉬우며, 도는 내내 걷는 사람들과 길을 함께 씁니다."
+
+[mtb_place_valley_forge]
+other = "탁 트인 완만한 언덕을 넘어 야영지 유적을 지나는 5마일의 포장 루프입니다. 자전거는 표시된 트레일로만 다녀야 합니다. 강 건너편의 평탄한 자갈길과 Schuylkill River Trail을 더하면 더 긴 하루 코스가 됩니다."
+
+[mtb_place_mercer_meadows]
+other = "탁 트인 초원과 숲을 지나는 평탄한 자갈길로, Pole Farm 쪽에는 전망대가, Rosedale 쪽에는 호수가 있습니다. 테크니컬한 라이딩이 아니라 여유로운 그래블 라이딩입니다."
+
+[mtb_place_mercer_county_park]
+other = "Mercer Lake 주변 숲속의 평탄하고 구불구불한 싱글트랙으로, 색 이름이 붙은 네 개의 루프로 짜여 있고, 더 쉽게 돌 수 있는 포장 트레일과 자전거 길도 있습니다. 빠르게 몇 바퀴 돌거나 흙길에 익숙해지기에 좋습니다."
+
+[mtb_place_skillman]
+other = "탁 트인 들판을 지나는 2마일 남짓한 포장 루프 하나로, 도는 내내 주차장과 벤치가 있습니다. 짧고 평탄하며 차에서 멀어질 일이 없어서, 새 자전거의 첫 펑크를 여기서 고쳤습니다."
+
+[mtb_place_natirar]
+other = "옛 사유지였던 곳으로, 강을 따라 잔디밭과 초원, 숲을 지나는 짧은 루프가 두 개 있습니다. 걷는 사람들, 말과 함께 쓰는 길을 가볍게 도는 코스이고, 아주 아름다운 곳입니다."
+
+[mtb_place_tyler]
+other = "Neshaminy Creek 양쪽의 들판과 숲을 지나는, 옛 농장 길을 포장한 10.5마일의 길입니다. 레일 트레일보다 언덕이 많고 가파른 구간도 몇 군데 있습니다. 여기서 자전거는 포장 길로만 다닙니다. 흙길 트레일은 하이커와 말을 위한 길입니다."
+
+[mtb_place_core_creek]
+other = "Lake Luxembourg를 따라 숲속으로 이어지는 대체로 평탄한 싱글트랙으로, 뿌리와 넘어가야 하는 통나무, 작은 다리가 있습니다. 건너편 호숫가의 포장된 공원 길을 더해 가볍게 거리를 늘릴 수 있습니다."
+
+[mtb_place_verona_beach]
+other = "Oneida Lake에 있는 평탄한 주립공원으로, 해변과 캠핑장 뒤로 숲과 습지를 지나는 넓은 트레일이 있습니다. 풀밭과 흙길을 편하게 달릴 수 있고, 늪 근처는 젖어 있습니다. Trek을 산 첫 주에 이곳을 탔습니다."
+
+[mtb_place_greenwich_point]
+other = "둑길 끝에 있는 타운 해변 공원입니다. 해변을 지나는 공원 안 도로를 달리며, 세 면이 Long Island Sound입니다. 성수기에는 방문객이 입장료를 내고, 11월부터 4월까지는 무료입니다."
+
+[mtb_place_cove_island]
+other = "Long Island Sound에 면한 작은 시립 공원으로, 포장된 자전거 길과 해변, 앉아 쉴 수 있는 바위가 있습니다. 짧고 쉬운 코스이고 해 질 녘이 가장 좋습니다. 여름에는 시 주차 허가증이 없는 차는 비싼 주차 요금을 냅니다."
+
+# --- END /mountain-biking/ ---

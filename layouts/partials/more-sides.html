@@ -11,6 +11,7 @@
     (dict "key" "food" "path" "food/")
     (dict "key" "movies" "path" "movies/")
     (dict "key" "music" "path" "music/")
+    (dict "key" "mtb" "path" "mountain-biking/")
     (dict "key" "skiing" "url" "https://skiing.brianpfeil.com/") -}}
 {{- $work := slice
     (dict "key" "architecture" "path" "architecture/")
@@ -21,7 +22,7 @@
 {{- if and .IsPage (in (slice "post" "architecture" "projects") .Section) -}}
   {{- $here = .Section -}}{{- $side = "work" -}}
   {{- if eq $here "post" }}{{ $here = "posts" }}{{ end -}}
-{{- else if and (eq .Kind "page") (in (slice "media" "food" "movies" "music") .Layout) -}}
+{{- else if and (eq .Kind "page") (in (slice "media" "food" "movies" "music" "mtb") .Layout) -}}
   {{- $here = .Layout -}}{{- $side = "life" -}}
 {{- end -}}
 {{- with $side -}}

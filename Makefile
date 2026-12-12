@@ -4,7 +4,7 @@ dev: ## Hugo dev server with live reload
 build: ## Production build (hugo --minify)
 	hugo --minify
 
-verify: test-tools test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs test-github test-music test-subscriptions test-ai test-ai-page test-social test-newsletter test-ig-carousel test-drafts-extract test-movies test-apps test-food test-profiles test-ci ## Every test suite, then a production build and the i18n fallback check
+verify: test-tools test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs test-github test-music test-subscriptions test-ai test-ai-page test-social test-newsletter test-ig-carousel test-drafts-extract test-movies test-apps test-food test-mtb test-profiles test-ci ## Every test suite, then a production build and the i18n fallback check
 	hugo --minify --printI18nWarnings --printPathWarnings
 	python3 tools/i18n-check/check_i18n.py --public public
 	python3 tools/site-check/check_site.py --public public
@@ -183,6 +183,19 @@ og-photos: ## Share-card backdrops for /media/, /food/, /movies/ with four of th
 
 test-food: ## Tests for the /food/ publisher, and a check of data/food.json
 	python3 -m unittest discover -s tools/food -p 'test_*.py'
+
+# /mountain-biking/ is drawn from data/mtb.json: the hand-edited tools/mtb/page.yaml joined with the Instagram
+# items in data/media.yaml, plus web sizes of the page's own photos. A plain build is a preview (photos in
+# static/mtb-local/, "local": true), which test-mtb refuses to let ship; mtb-release puts the photos on the CDN.
+mtb-build: ## Rebuild data/mtb.json for /mountain-biking/ from tools/mtb/page.yaml (preview: photos stay local) ([DRY_RUN=1])
+	uv run --with pillow --with pyyaml tools/mtb/build.py $(if $(DRY_RUN),--dry-run,)
+
+mtb-release: ## Rebuild data/mtb.json for /mountain-biking/ from tools/mtb/page.yaml and upload its photos to the CDN ([DATA_ONLY=1] [DRY_RUN=1]; aws sso login first)
+	uv run --with pillow --with pyyaml tools/mtb/build.py --release $(if $(DATA_ONLY),--data-only,) $(if $(DRY_RUN),--dry-run,)
+
+test-mtb: ## Tests for the /mountain-biking/ builder and its data check, and a check of data/mtb.json (strings in all nine languages, no preview build)
+	python3 -m unittest discover -s tools/mtb -p 'test_*.py'
+	python3 tools/mtb/check_data.py
 
 test-profiles: ## Tests for the social-profile check and the TikTok handle switch (verify runs it against the built site)
 	python3 -m unittest discover -s tools/profiles -p 'test_*.py'

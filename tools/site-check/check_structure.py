@@ -43,7 +43,7 @@ NAV = ("media", "food", "movies", "music", "architecture", "courses", "post", "a
 # Sections that left the nav row are in the footer's site map instead.
 FOOTER_MAP = ("learn", "projects", "off-the-clock")
 # /off-the-clock/ (the nav's "Off the clock") links each of these pages.
-OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest")
+OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest", "mountain-biking")
 # ...and these other sites of B's, by full URL (B, 2026-12-02: skiing under Off the clock).
 OFF_THE_CLOCK_SITES = ("https://skiing.brianpfeil.com/",)
 
@@ -51,7 +51,7 @@ OFF_THE_CLOCK_SITES = ("https://skiing.brianpfeil.com/",)
 # of these, in every language, plus the skiing site.
 HOME_TILES = ("about", "architecture", "food", "movies", "media", "music", "apps", "projects", "courses",
               "post", "notes", "github", "learn", "ai", "subscriptions", "tech-digest", "resume-full",
-              "off-the-clock")
+              "off-the-clock", "mountain-biking")
 HOME_CHIPS = 5
 
 FRONT = re.compile(r"\A\+\+\+\n(.*?)\n\+\+\+", re.S)

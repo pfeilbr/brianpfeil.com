@@ -258,17 +258,21 @@
   </article>
   {{ end }}
 
+  {{- /* Courses, articles, skiing and mountain biking share one row: four
+     tiles of three columns (three of four while there is no mountain biking data). */}}
+  {{ $mtb := hugo.Data.mtb }}
+  {{ $rowc := cond (not $mtb) "c4" "c3" }}
   {{- /* Courses: the ones with the most lessons first. */}}
   {{ with hugo.Data.courses }}{{ with .courses }}
   {{ $deep := slice }}{{ range . }}{{ $deep = $deep | append (merge . (dict "n" (len .lessons))) }}{{ end }}
-  <article class="bt c4 r4" data-f="work">
+  <article class="bt {{ $rowc }} r4" data-f="work">
     {{ partial "hub/head.html" (dict "href" (printf "%scourses/" $prefix) "k" (i18n "hub_courses_title") "t" (i18n "hub_courses_blurb")) }}
     <p class="bt-tags">{{ range first 8 (sort $deep "n" "desc") }}<a href="/courses/{{ .slug }}/">{{ .title }}</a>{{ end }}</p>
     {{ partial "hub/foot.html" (i18n "hub_courses_count" (dict "count" (len .))) }}
   </article>
   {{ end }}{{ end }}
 
-  <article class="bt c4 r4" data-f="work">
+  <article class="bt {{ $rowc }} r4" data-f="work">
     {{ partial "hub/head.html" (dict "href" (printf "%spost/" $prefix) "k" (i18n "hub_posts_title") "t" (i18n "hub_posts_blurb")) }}
     <ul class="bt-list">
       {{ range first 3 $articles }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
@@ -278,12 +282,27 @@
 
   {{- /* Skiing has its own site; the photo is the first skiing pick. */}}
   {{ $ski := false }}{{ if and $photos $photos.items }}{{ range first 1 (where $photos.items "category" "skiing") }}{{ $ski = . }}{{ end }}{{ end }}
-  <article class="bt{{ if $ski }} bt-photo{{ end }} c4 r4" data-f="out">
+  <article class="bt{{ if $ski }} bt-photo{{ end }} {{ $rowc }} r4{{ if $mtb }} bt-half{{ end }}" data-f="out">
     {{ with $ski }}{{ $m := index .media 0 }}<img class="bt-bg" src="{{ $photos.base_url }}{{ index $m.grid 1 }}" alt="" loading="lazy" decoding="async" width="720" height="960">{{ end }}
     <div class="bt-cap">
       {{ partial "hub/head.html" (dict "href" "https://skiing.brianpfeil.com/" "ext" true "k" (i18n "hub_skiing_title") "t" (i18n "hub_skiing_blurb")) }}
     </div>
   </article>
+
+  {{- /* Mountain biking: the first photo of the first place on the page (its reel's poster when it has none). */}}
+  {{ with $mtb }}
+  {{ $src := "" }}
+  {{ range first 1 .places }}
+    {{ range first 1 .photos }}{{ $src = printf "%s%s" (cond (default false .m) $mtb.media_base $mtb.photo_base) (index .g (sub (len .g) 1)) }}{{ end }}
+  {{ end }}
+  {{ if not $src }}{{ with .hero }}{{ $src = printf "%s%s" $mtb.media_base .poster }}{{ end }}{{ end }}
+  <article class="bt{{ if $src }} bt-photo{{ end }} c3 r4 bt-half" data-f="out" id="hub-mtb">
+    {{ with $src }}<img class="bt-bg" src="{{ . }}" alt="" loading="lazy" decoding="async">{{ end }}
+    <div class="bt-cap">
+      {{ partial "hub/head.html" (dict "href" (printf "%smountain-biking/" $prefix) "k" (i18n "hub_mtb_title") "t" (i18n "hub_mtb_blurb")) }}
+    </div>
+  </article>
+  {{ end }}
 
   {{- /* The rest: one small tile each. */}}
   {{ $ai := i18n "hub_ai_blurb" }}

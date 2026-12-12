@@ -2426,3 +2426,435 @@ other = "The Chinese was translated with AI help; tell me where it reads awkward
 # /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
 [music_region_note]
 other = "These playlists play from YouTube, which is blocked in some countries; the artists I play most are listed below, so you can find them on your local music service."
+
+# --- BEGIN /mountain-biking/ ---
+[hub_mtb_title]
+other = "Mountain biking"
+
+[hub_mtb_blurb]
+other = "Where I ride, every trail linked, my bikes, gear and tips"
+
+[hub_mtb_count]
+other = "{{ .count }} places ridden"
+
+[mtb_intro]
+other = "I ride a full-suspension trail bike wherever I happen to be: the rocky downhill lines at Spring Mountain, the rail trail that runs past it, a singletrack loop in Connecticut, the steps and ledges of Midtown Manhattan. This is every place I have ridden, with the links you need to go and ride it yourself, then my bikes, my gear and what I have learned along the way."
+
+[mtb_stat_places]
+other = "{{ .n }} places"
+
+[mtb_stat_states]
+other = "{{ .n }} states"
+
+[mtb_stat_reels]
+other = "{{ .n }} ride videos"
+
+[mtb_stat_trails]
+other = "{{ .n }} trails linked"
+
+[mtb_nav_where]
+other = "Where I ride"
+
+[mtb_nav_city]
+other = "City riding"
+
+[mtb_nav_bikes]
+other = "Bikes"
+
+[mtb_nav_gear]
+other = "Gear"
+
+[mtb_nav_tips]
+other = "Tips"
+
+[mtb_nav_next]
+other = "Next on my list"
+
+[mtb_where_title]
+other = "Where I ride"
+
+[mtb_where_blurb]
+other = "Every place has its official page, a trail map where there is one, and directions. Open “All trails” for a link to each named trail."
+
+[mtb_city_title]
+other = "City riding"
+
+[mtb_city_blurb]
+other = "Half of my riding is on pavement: stairs, ledges, plazas and bike lanes, filmed from a camera on my cap. Tap a video to play it here; each one links to its Instagram post."
+
+[mtb_bikes_title]
+other = "My bikes"
+
+[mtb_bikes_blurb]
+other = "Three bikes in a dozen years, each one a step toward rougher ground."
+
+[mtb_gear_title]
+other = "What I ride with"
+
+[mtb_gear_blurb]
+other = "Nothing exotic. This is what is actually on me and on the bike."
+
+[mtb_tips_title]
+other = "What I have learned"
+
+[mtb_tips_blurb]
+other = "Small things that made rides better, most of them learned by getting it wrong first."
+
+[mtb_next_title]
+other = "Next on my list"
+
+[mtb_next_blurb]
+other = "Places I have not ridden yet. The links are here so I have no excuse."
+
+[mtb_transit_title]
+other = "Bikes on trains: the official rules"
+
+[mtb_transit_blurb]
+other = "For a full-size bike, as each operator published them in December 2026. Rules change, so open the page before you go."
+
+[mtb_trails]
+other = "All trails ({{ .n }})"
+
+[mtb_directions]
+other = "Directions"
+
+[mtb_miles]
+other = "{{ .n }} mi"
+
+[mtb_fav]
+other = "A favorite"
+
+[mtb_rode]
+other = "Rode it: {{ .years }}"
+
+[mtb_play]
+other = "Play video"
+
+[mtb_on_ig]
+other = "View on Instagram"
+
+[mtb_now]
+other = "now"
+
+[mtb_more]
+other = "+{{ .n }} more"
+
+[mtb_group_dirt]
+other = "Singletrack and downhill"
+
+[mtb_group_dirt_blurb]
+other = "The real thing: rock, roots, drops and ladder bridges."
+
+[mtb_group_trail]
+other = "Rail trails and towpaths"
+
+[mtb_group_trail_blurb]
+other = "Flat, long and easy to like. This is where most of my miles come from."
+
+[mtb_group_loop]
+other = "Park loops and waterfront paths"
+
+[mtb_group_loop_blurb]
+other = "Short loops for a quick spin: lakes, meadows and shoreline, close to wherever I am staying."
+
+[mtb_link_official]
+other = "Official site"
+
+[mtb_link_map]
+other = "Trail map"
+
+[mtb_link_trailforks]
+other = "Trailforks"
+
+[mtb_link_mtbproject]
+other = "MTB Project"
+
+[mtb_link_traillink]
+other = "TrailLink"
+
+[mtb_link_conditions]
+other = "Trail status"
+
+[mtb_link_club]
+other = "Trail club"
+
+[mtb_link_rules]
+other = "Bike rules"
+
+[mtb_link_specs]
+other = "Specs"
+
+[mtb_link_other]
+other = "More info"
+
+[mtb_city_nyc]
+other = "New York City"
+
+[mtb_city_nyc_blurb]
+other = "Bryant Park, Sixth Avenue, Times Square and the path along the Hudson. I take the train in with the bike."
+
+[mtb_city_jersey_city]
+other = "Jersey City"
+
+[mtb_city_jersey_city_blurb]
+other = "Bike out of the trunk in a parking garage, onto the green bike lanes, then PATH or the subway into Manhattan."
+
+[mtb_city_princeton]
+other = "Princeton"
+
+[mtb_city_princeton_blurb]
+other = "Nassau Street, the university’s arches and old stone, Streicker Bridge. A slow lap of campus in fall light."
+
+[mtb_city_stamford]
+other = "Stamford and Darien"
+
+[mtb_city_stamford_blurb]
+other = "Downtown Stamford by bike, then out to the shore."
+
+[mtb_city_campus]
+other = "College campuses"
+
+[mtb_city_campus_blurb]
+other = "Cornell, Hamilton and Villanova: long stairs, ledges and quads, ridden with a camera on my head."
+
+[mtb_transit_nyc_subway]
+other = "Bikes are allowed at all hours, free, with no permit. The MTA asks riders to avoid rush hour."
+
+[mtb_transit_path]
+other = "No full-size bikes on weekdays from 6:30 to 9:30 a.m. and 3:30 to 6:30 p.m. Otherwise two per car, and never in the first car."
+
+[mtb_transit_metro_north]
+other = "No permit needed. No bikes on weekday trains that reach Grand Central between 6 and 10 a.m. or leave it between 4 and 8 p.m., or on some holidays."
+
+[mtb_transit_nj_transit]
+other = "Free, no permit. No bikes on weekday trains that reach New York, Newark or Hoboken between 6 and 10 a.m. or leave between 4 and 7 p.m. The Northeast Corridor has weekend limits too."
+
+[mtb_bike_early_name]
+other = "Where it started"
+
+[mtb_bike_early]
+other = "August 2005, the oldest riding photo I can find: rocky singletrack, knee pads on."
+
+[mtb_bike_hardrock]
+other = "An aluminum 29er hardtail with a short-travel fork. For more than ten years it was my only mountain bike, on rail trails and at Spring Mountain. It was stolen in Philadelphia in the summer of 2025."
+
+[mtb_bike_hardtail]
+other = "A dark grey GT hardtail on 27.5-inch wheels: a year of rail trails and park loops between the other two."
+
+[mtb_bike_trek]
+other = "A full-suspension trail bike, bought in September 2026, with flat pedals and tubeless tires. It is the bike in every video on this page: rock at Spring Mountain, stairs and ledges in the city."
+
+[mtb_gear_headcam]
+other = "GoPro HERO13 Black on a cap"
+
+[mtb_gear_headcam_note]
+other = "The head cam: a GoPro clipped to the brim of a baseball cap. It sees what I see, and it is the main camera in almost every video on this page."
+
+[mtb_gear_facecam]
+other = "Phone on the handlebars"
+
+[mtb_gear_facecam_note]
+other = "The face cam: my phone in a bar mount, pointed back at me. Two views of one ride make a much better video."
+
+[mtb_gear_helmet]
+other = "Trail helmet"
+
+[mtb_gear_helmet_note]
+other = "Black, vented, with a visor. On trail days the GoPro goes on top of it."
+
+[mtb_gear_gloves]
+other = "Fingerless gloves"
+
+[mtb_gear_gloves_note]
+other = "Fingerless, on every ride."
+
+[mtb_gear_pack]
+other = "CamelBak pack"
+
+[mtb_gear_pack_note]
+other = "Water on my back for the longer rides."
+
+[mtb_gear_pedals]
+other = "Flat pedals"
+
+[mtb_gear_pedals_note]
+other = "Red flats on the Trek. Easy to step off, which matters on stairs and ledges."
+
+[mtb_gear_lock]
+other = "Kryptonite lock"
+
+[mtb_gear_lock_note]
+other = "It comes on every city ride. See the tip about that."
+
+[mtb_gear_trunk]
+other = "Bike in the trunk"
+
+[mtb_gear_trunk_note]
+other = "Front wheel off, bike in the back of the SUV. Before that, a hitch rack."
+
+[mtb_gear_app]
+other = "AllTrails"
+
+[mtb_gear_app_note]
+other = "I record rides with AllTrails. The Oneida Rail Trail came out at 17.99 miles in 1 hour 42 minutes of moving time."
+
+[mtb_tip_cold]
+other = "Go when it is cold"
+
+[mtb_tip_cold_body]
+other = "My note after a cold ride at the Wissahickon: a bit chilly, but a good ride, and nice when it is cooler because it is not too crowded. A popular trail is a different place on a cold day."
+
+[mtb_tip_eat]
+other = "Pick a rail trail that ends in a town"
+
+[mtb_tip_eat_body]
+other = "The rail trail at Jim Thorpe is a nice one to ride, and then you head into town for some good eats. The ride is better when lunch is at the end of it."
+
+[mtb_tip_hardtail]
+other = "You do not need full suspension to start"
+
+[mtb_tip_hardtail_body]
+other = "My first rides at Spring Mountain were on a hardtail, front suspension only. Take the easier lines, walk what you are not sure about, and the bike is fine."
+
+[mtb_tip_status]
+other = "Check the trail status before you drive"
+
+[mtb_tip_status_body]
+other = "Bike parks close for rain and for events, and dirt trails close when they are soft. Where a place has a status page, it is linked on its card above."
+
+[mtb_tip_tubeless]
+other = "Tubeless does not fix a sidewall"
+
+[mtb_tip_tubeless_body]
+other = "In my first days on the new bike the rear tire kept going flat: a hole in the sidewall, which sealant will not close. Carry a tube and a pump anyway."
+
+[mtb_tip_train]
+other = "Take the train with your bike"
+
+[mtb_tip_train_body]
+other = "I park in Jersey City, take PATH or the subway across and ride Manhattan. A regular bike rides free on the subway at any hour; PATH and the commuter lines bar bikes at rush hour. The rules are under City riding, above."
+
+[mtb_tip_trunk]
+other = "Front wheel off, bike in the trunk"
+
+[mtb_tip_trunk_body]
+other = "No rack to buy: the front wheel comes off in seconds and the bike lies flat in the back of the car."
+
+[mtb_tip_wash]
+other = "Wash it before the mud dries"
+
+[mtb_tip_wash_body]
+other = "After the dirt track in Center Lisle I took the bike straight to a self-serve car wash and hosed it off. Wet mud is gone in a minute."
+
+[mtb_tip_film]
+other = "Film with two cameras"
+
+[mtb_tip_film_body]
+other = "A camera on my head shows the trail; a phone on the bars shows the rider. Cut between the two and an ordinary ride is worth watching. This video shows my whole setup."
+
+[mtb_tip_lock]
+other = "Lock it, every time"
+
+[mtb_tip_lock_body]
+other = "I lost a bike to a thief in Philadelphia. Now a real lock comes on every city ride, even for a two-minute stop."
+
+[mtb_kind_bike_park]
+other = "Bike park"
+
+[mtb_kind_singletrack]
+other = "Singletrack"
+
+[mtb_kind_rail_trail]
+other = "Rail trail"
+
+[mtb_kind_towpath]
+other = "Canal towpath"
+
+[mtb_kind_park_loop]
+other = "Park loop"
+
+[mtb_kind_park_trails]
+other = "Park trails"
+
+[mtb_level_green]
+other = "Easy"
+
+[mtb_level_blue]
+other = "Intermediate"
+
+[mtb_level_black]
+other = "Difficult"
+
+[mtb_level_double_black]
+other = "Very difficult"
+
+[mtb_place_spring_mountain]
+other = "A small ski hill with short, steep, rocky one-way descents: rock drops, ladder bridges, rock gardens and berms, with a technical cross-country loop around them. Almost everything is rated difficult. The video is my run down it. I can find no lift running for bikes, so expect to pedal or push back up, and the trail listing asks riders to register for a free trail pass first."
+
+[mtb_place_bear_creek]
+other = "My favorite trails are the ones Bear Creek has. It is cross-country riding on a ski hill: one rocky loop of about five miles around the mountain with short connectors inside it, no lift and no downhill tracks. The resort currently limits the trails to hotel guests and pass holders, so read its trail page before you drive out."
+
+[mtb_place_wissahickon]
+other = "Forbidden Drive is a flat, car-free gravel road along the creek that any bike can ride. Above it on both sides is rocky, rooty singletrack with short steep climbs, shared with hikers and horses. The city asks for a trail permit on the upper trails; the park’s own page has the current rules."
+
+[mtb_place_mianus]
+other = "A maze of old carriage roads and short singletrack loops in the woods along the Mianus River. The climbs are short; the work is roots, rocks and a few steep pitches. Bikes are allowed on the Stamford side only, so start from the Merriebrook Lane lot."
+
+[mtb_place_evansburg]
+other = "Five miles of loops at the south end of the park, kept apart from the horse and hiking trails. The state rates them most difficult, with steep sections, and they get very muddy after rain. Bikes are not allowed on the rest of the park’s trails."
+
+[mtb_place_perkiomen]
+other = "I do the Perkiomen Trail around the Spring Mountain area quite a bit. It is a rail trail along Perkiomen Creek from Oaks to Green Lane, mostly crushed stone, through woods, small towns and county parks. It runs past the foot of Spring Mountain, so one drive gets you both."
+
+[mtb_place_pennypack]
+other = "A level crushed-stone rail trail along Pennypack Creek, from Rockledge through Lorimer Park and Bryn Athyn to the county line. Woods and creek views most of the way, with a few road crossings. At the north end it carries on as the Newtown Rail Trail."
+
+[mtb_place_schuylkill_river_trail]
+other = "A wide paved path on an old railroad line beside the Schuylkill. At Oaks the Perkiomen Trail branches off to the north, and at Betzwood a bridge crosses the river to Valley Forge, so it joins three of the rides on this page."
+
+[mtb_place_lehigh_gorge]
+other = "The rail trail at Jim Thorpe is a nice one to ride, and then you head into town for some good eats. It follows the Lehigh River through the gorge for 26 miles from White Haven: crushed stone, river views and almost nothing between the access points, so bring water."
+
+[mtb_place_dr_canal]
+other = "A wide, flat packed-stone canal path that skirts Princeton and runs on through Kingston and Griggstown. Easy miles beside the water. Low sections can close after flooding."
+
+[mtb_place_delaware_canal]
+other = "The towpath between the canal and the Delaware River, through the middle of New Hope. Bridges cross to the D&R Canal path on the New Jersey side, which makes loop rides possible. Sections close for repairs fairly often, so check the status page first."
+
+[mtb_place_oneida_rail_trail]
+other = "A partly finished trail on old rail beds around Oneida: stone dust, gravel and some grass, joined by short stretches of quiet street. My ride there was 17.99 miles with 194 feet of climbing, which tells you how flat it is."
+
+[mtb_place_peace_valley]
+other = "A six-mile paved loop around Lake Galena, with parking lots and restrooms along the way. Flat, easy and shared with walkers the whole way around. Bikes stay on the pavement at the nature center end."
+
+[mtb_place_valley_forge]
+other = "A paved five-mile loop over open, rolling hills past the encampment sites. Bikes stay on the marked trails. Across the river, flat gravel and the Schuylkill River Trail make it a longer day."
+
+[mtb_place_mercer_meadows]
+other = "Flat gravel paths across open meadow and through woods, with observation towers on the Pole Farm side and a lake on the Rosedale side. A relaxed gravel ride, not technical riding."
+
+[mtb_place_mercer_county_park]
+other = "Flat, winding singletrack in the woods around Mercer Lake, laid out as four color-named loops, plus a paved trail and a bike path for an easier lap. Good for quick laps and for getting used to dirt."
+
+[mtb_place_skillman]
+other = "One paved loop of a little over two miles through open fields, with parking lots and benches all the way around. Short, flat and never far from the car, which is why I fixed my first flat on the new bike here."
+
+[mtb_place_natirar]
+other = "A former estate with two short loops over lawn, meadow and woods along the river. An easy spin shared with walkers and horses, in a very pretty place."
+
+[mtb_place_tyler]
+other = "Ten and a half miles of paved paths in a state park on Neshaminy Creek. Hillier than a rail trail: the park warns riders to slow for hills and curves. Bikes stay on the pavement here; the dirt trails are for hikers and horses."
+
+[mtb_place_core_creek]
+other = "Mostly flat singletrack through the woods along Lake Luxembourg, with roots, log-overs and small bridges, plus paved park paths on the other shore for an easy add-on."
+
+[mtb_place_verona_beach]
+other = "A flat state park on Oneida Lake with wide woods and wetland trails behind the beach and campground. Easy riding on grass and dirt, wet near the marsh. I rode it in the Trek’s first week."
+
+[mtb_place_greenwich_point]
+other = "A town beach park at the end of a causeway. You ride the park’s loop road, shared with cars, past the beaches. In season visitors pay to get in; from November through April no pass is needed."
+
+[mtb_place_cove_island]
+other = "A small city park on Long Island Sound with a cycling path, a beach and rocks to sit on. My ride there was at sunset. In summer a car without a city permit pays a daily parking fee."
+
+# --- END /mountain-biking/ ---

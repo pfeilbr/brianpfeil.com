@@ -4145,3 +4145,135 @@ a.bt-local-btn { color: var(--text-strong); }
 .en-only a { color: var(--brand); font-weight: 600; white-space: nowrap; }
 .en-only-x { flex: none; border: 0; background: none; font-size: 1.25rem; line-height: 1; color: var(--text-subtle); cursor: pointer; }
 .en-only-x:hover { color: var(--text-strong); }
+
+/* ---------------------------------------------------------------------------
+   Mountain biking (/mountain-biking/). Drawn by layouts/_default/mtb.html from
+   /data/mtb.json: a hero (text beside the newest downhill reel), a sticky row
+   of section links (.food-jump), then where I ride (cards in two columns,
+   each with its pictures, links and trail list), city riding (a row of 9:16
+   reels per city), bikes (a timeline), gear, tips and the to-ride list. The
+   page alone is 64rem wide (.mtb-main); the viewer is the /media/ lightbox.
+   --------------------------------------------------------------------------- */
+.mtb-main { max-width: 64rem; }
+#mtb-root[aria-busy="true"] { min-height: 100vh; }
+.mtb-hero { display: grid; gap: 1.25rem; margin-bottom: 1.25rem; align-items: center; }
+@media (min-width: 760px) { .mtb-hero { grid-template-columns: 1fr minmax(0, 19rem); gap: 2.5rem; } }
+.mtb-h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.02em; color: var(--text-strong); margin: 0 0 0.75rem; }
+.mtb-intro { font-size: 1.125rem; line-height: 1.6; color: var(--text-muted); margin: 0 0 1rem; max-width: 36rem; }
+.mtb-stats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; min-height: 2.25rem; }
+.mtb-stats li { padding: 0.3rem 0.8rem; border: 1px solid var(--border); border-radius: 9999px; font-size: 0.875rem; color: var(--text-muted); background-color: var(--bg-subtle); }
+.mtb-stats strong { color: var(--text-strong); font-variant-numeric: tabular-nums; }
+.mtb-hero-media { justify-self: center; width: 100%; max-width: 19rem; }
+.mtb-hero-tile { aspect-ratio: 9 / 16; border-radius: 1.25rem; box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.45); }
+.mtb-hero-tile video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mtb-hero-tile.has-video img { visibility: hidden; }
+
+.mtb-sec { margin: 2.5rem 0 0; scroll-margin-top: 3.25rem; }
+.mtb-sec[hidden], .mtb-jump a[hidden] { display: none; }
+.mtb-h2 { font-size: 1.625rem; font-weight: 800; letter-spacing: -0.01em; color: var(--text-strong); margin: 0 0 0.25rem; }
+.mtb-h3 { font-size: 1.1875rem; font-weight: 700; color: var(--text-strong); margin: 1.75rem 0 0.25rem; scroll-margin-top: 3.25rem; }
+.mtb-blurb { color: var(--text-muted); margin: 0 0 1rem; max-width: 44rem; line-height: 1.6; }
+.mtb-groupnav { display: flex; flex-wrap: wrap; gap: 0.375rem; margin: 0 0 0.25rem; }
+.mtb-groupnav a { padding: 0.2rem 0.75rem; border: 1px solid var(--border); border-radius: 9999px; font-size: 0.8125rem; font-weight: 600; color: var(--text-strong); text-decoration: none; }
+.mtb-groupnav a:hover { border-color: var(--brand); color: var(--brand); }
+
+/* Tiles: one photo or reel, cropped to its box, opening the viewer. */
+.mtb-tile { position: relative; display: block; width: 100%; padding: 0; border: 0; overflow: hidden; background-color: var(--bg-muted); cursor: zoom-in; border-radius: 0.5rem; }
+.mtb-tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mtb-tile:hover img { opacity: 0.9; }
+.mtb-tile:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.mtb-tile.is-reel { cursor: pointer; }
+.mtb-playbadge { position: absolute; left: 0.625rem; bottom: 0.625rem; width: 2.25rem; height: 2.25rem; border-radius: 9999px; background-color: rgb(0 0 0 / 0.6); }
+.mtb-playbadge::after { content: ""; position: absolute; left: 53%; top: 50%; transform: translate(-50%, -50%); border-style: solid; border-width: 0.4rem 0 0.4rem 0.65rem; border-color: transparent transparent transparent #fff; }
+.mtb-gal { display: grid; gap: 0.375rem; }
+.mtb-lead { aspect-ratio: 3 / 2; border-radius: 0; }
+/* Most of these are portrait photos cut to 3:2: keep the upper part, where the rider's head is. */
+.mtb-lead img { object-position: 50% 28%; }
+.mtb-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.375rem; padding: 0 0.375rem; }
+.mtb-strip .mtb-tile { aspect-ratio: 1; border-radius: 0.375rem; }
+.mtb-gal-strip .mtb-strip { padding-top: 0.375rem; grid-template-columns: repeat(3, 1fr); }
+.mtb-gal-strip .mtb-strip .mtb-tile { aspect-ratio: 3 / 4; }
+.mtb-strip .mtb-playbadge { width: 1.5rem; height: 1.5rem; left: 0.3rem; bottom: 0.3rem; }
+.mtb-strip .mtb-playbadge::after { border-width: 0.27rem 0 0.27rem 0.44rem; }
+
+/* Place cards. */
+.mtb-grid { display: grid; gap: 1.25rem; }
+/* Two columns as a masonry: cards differ a lot in height (photos, trail lists), and rows would leave holes. */
+@media (min-width: 760px) {
+  .mtb-grid { display: block; columns: 2; column-gap: 1.25rem; }
+  .mtb-grid > * { break-inside: avoid; margin-bottom: 1.25rem; }
+}
+.mtb-card, .mtb-gear-item { border: 1px solid var(--border); border-radius: 1rem; overflow: hidden; background-color: var(--bg); scroll-margin-top: 3.5rem; display: flex; flex-direction: column; }
+.mtb-card-body { padding: 1rem 1.125rem 1.125rem; }
+.mtb-name { font-size: 1.125rem; font-weight: 700; color: var(--text-strong); margin: 0 0 0.25rem; line-height: 1.3; }
+.mtb-meta { display: flex; flex-wrap: wrap; gap: 0.125rem 0; margin: 0 0 0.5rem; font-size: 0.8125rem; color: var(--text-subtle); }
+.mtb-meta span + span::before { content: "·"; margin: 0 0.4rem; }
+.mtb-fav { display: inline-block; margin: 0 0 0.5rem; padding: 0.1rem 0.6rem; border-radius: 9999px; background-color: color-mix(in srgb, #f59e0b 18%, var(--bg)); color: var(--text-strong); font-size: 0.75rem; font-weight: 700; }
+.mtb-fav::before { content: "★ "; color: #d97706; }
+.mtb-what { margin: 0 0 0.625rem; line-height: 1.6; color: var(--text); }
+.mtb-rode, .mtb-years { margin: 0 0 0.625rem; font-size: 0.8125rem; color: var(--text-subtle); font-variant-numeric: tabular-nums; }
+.mtb-links { display: flex; flex-wrap: wrap; gap: 0.375rem; margin: 0; }
+.mtb-link { display: inline-flex; align-items: center; padding: 0.25rem 0.7rem; border-radius: 9999px; background-color: var(--bg-muted); color: var(--text-strong); font-size: 0.8125rem; font-weight: 600; text-decoration: none; }
+.mtb-link:hover { color: var(--brand); }
+.mtb-link-official { background-color: var(--brand); color: #fff; }
+html[data-theme="dark"] .mtb-link-official { color: #0f1115; }
+.mtb-link-official:hover { color: #fff; opacity: 0.9; }
+html[data-theme="dark"] .mtb-link-official:hover { color: #0f1115; }
+.mtb-link-dir::before { content: "↗"; margin-right: 0.3rem; color: var(--text-subtle); }
+.mtb-trails { margin: 0.75rem 0 0; border-top: 1px solid var(--border); padding-top: 0.625rem; }
+.mtb-trails summary { cursor: pointer; font-size: 0.875rem; font-weight: 700; color: var(--text-strong); }
+.mtb-trails ul { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.25rem 1rem; font-size: 0.875rem; }
+@media (min-width: 480px) { .mtb-trails ul { grid-template-columns: 1fr 1fr; } }
+.mtb-trails li { display: flex; align-items: baseline; gap: 0.4rem; min-width: 0; }
+.mtb-trails a { color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+.mtb-trail-len { color: var(--text-subtle); font-size: 0.75rem; white-space: nowrap; }
+.mtb-level { flex: none; width: 0.625rem; height: 0.625rem; border-radius: 9999px; background-color: var(--text-subtle); transform: translateY(0.05rem); }
+.mtb-level-green { background-color: #16a34a; }
+.mtb-level-blue { background-color: #2563eb; border-radius: 0.125rem; }
+.mtb-level-black { background-color: var(--text-strong); border-radius: 0; transform: translateY(0.05rem) rotate(45deg); }
+.mtb-level-double_black, .mtb-level-double-black { background-color: var(--text-strong); border-radius: 0; transform: translateY(0.05rem) rotate(45deg); box-shadow: 0.5rem -0.5rem 0 0 var(--text-strong); margin-right: 0.5rem; }
+.mtb-level-pro { background-color: #dc2626; border-radius: 0; transform: translateY(0.05rem) rotate(45deg); }
+
+/* City riding: a row of 9:16 reels per city. */
+.mtb-reels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.375rem; }
+@media (min-width: 640px) { .mtb-reels { grid-template-columns: repeat(5, 1fr); gap: 0.5rem; } }
+@media (min-width: 900px) { .mtb-reels { grid-template-columns: repeat(6, 1fr); } }
+.mtb-reels .mtb-tile { aspect-ratio: 9 / 16; }
+.mtb-city .mtb-links { margin-top: 0.75rem; }
+.mtb-transit { margin: 2rem 0 0; padding: 1.125rem 1.25rem; border: 1px solid var(--border); border-radius: 1rem; background-color: var(--bg-subtle); scroll-margin-top: 3.5rem; }
+.mtb-transit .mtb-h3 { margin-top: 0; }
+.mtb-transit ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.625rem; }
+.mtb-transit li { display: grid; gap: 0.125rem; line-height: 1.5; color: var(--text); font-size: 0.9375rem; }
+@media (min-width: 640px) { .mtb-transit li { grid-template-columns: 9rem 1fr; gap: 1rem; } }
+.mtb-transit-name { font-weight: 700; color: var(--brand); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Bikes: a timeline, photo beside text. */
+.mtb-bikes { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+.mtb-bike { display: grid; border: 1px solid var(--border); border-radius: 1rem; overflow: hidden; scroll-margin-top: 3.5rem; }
+@media (min-width: 760px) { .mtb-bike { grid-template-columns: minmax(0, 24rem) 1fr; align-items: start; } }
+.mtb-bike .mtb-gal { padding-bottom: 0.375rem; }
+.mtb-years { margin: 0 0 0.125rem; font-weight: 700; color: var(--brand); font-size: 0.875rem; }
+
+/* Gear and tips. */
+.mtb-gear { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); align-items: start; }
+.mtb-gear-item .mtb-lead { aspect-ratio: 4 / 3; }
+.mtb-gear-item .mtb-strip { display: none; }
+.mtb-tips { list-style: none; counter-reset: tip; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.mtb-tip { counter-increment: tip; display: grid; gap: 0.75rem; padding: 1.125rem 1.25rem; border: 1px solid var(--border); border-radius: 1rem; scroll-margin-top: 3.5rem; }
+@media (min-width: 760px) { .mtb-tip { grid-template-columns: 1fr 12rem; gap: 1.5rem; align-items: start; } }
+.mtb-tip .mtb-name::before { content: counter(tip) ". "; color: var(--brand); font-variant-numeric: tabular-nums; }
+.mtb-tip .mtb-what { margin-bottom: 0.5rem; }
+.mtb-tip .mtb-lead { aspect-ratio: 4 / 3; border-radius: 0.5rem; }
+.mtb-tip .mtb-strip { display: none; }
+
+/* Still to ride. */
+.mtb-next { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+@media (min-width: 760px) { .mtb-next { grid-template-columns: 1fr 1fr; } }
+.mtb-next li { padding: 0.875rem 1rem; border: 1px dashed var(--border-strong); border-radius: 0.75rem; }
+.mtb-next-name { font-weight: 700; color: var(--text-strong); margin-right: 0.5rem; }
+.mtb-next-where { color: var(--text-subtle); font-size: 0.8125rem; }
+.mtb-next .mtb-links { margin-top: 0.5rem; }
+
+.mtb-overlay .mtb-ig { margin: 0 0 0.25rem; }
+.mtb-overlay .media-stage video { height: 100%; }
+[data-ic="i-bike"] { --ic-c: #16a34a; }

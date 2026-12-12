@@ -2425,3 +2425,435 @@ other = "The Chinese was translated with AI help; tell me where it reads awkward
 # /music/: why the players may not load (only where data/home.yaml local_welcome lists the language).
 [music_region_note]
 other = "These playlists play from YouTube, which is blocked in some countries; the artists I play most are listed below, so you can find them on your local music service."
+
+# --- BEGIN /mountain-biking/ ---
+[hub_mtb_title]
+other = "マウンテンバイク"
+
+[hub_mtb_blurb]
+other = "走った場所とすべてのトレイルへのリンク、バイク、装備、コツ"
+
+[hub_mtb_count]
+other = "走った場所 {{ .count }} か所"
+
+[mtb_intro]
+other = "フルサスペンションのトレイルバイクで、行く先々で走っています。Spring Mountain の岩だらけのダウンヒルライン、そのふもとを通るレイルトレイル、コネチカットのシングルトラックのループ、マンハッタンのミッドタウンの階段やレッジ。ここには、これまで走った場所をすべて載せ、自分で走りに行くためのリンクを付けました。そのあとに、バイク、装備、走りながら学んだことを書いています。"
+
+[mtb_stat_places]
+other = "{{ .n }} か所"
+
+[mtb_stat_states]
+other = "{{ .n }} 州"
+
+[mtb_stat_reels]
+other = "ライド動画 {{ .n }} 本"
+
+[mtb_stat_trails]
+other = "リンク付きトレイル {{ .n }} 本"
+
+[mtb_nav_where]
+other = "走る場所"
+
+[mtb_nav_city]
+other = "街乗り"
+
+[mtb_nav_bikes]
+other = "バイク"
+
+[mtb_nav_gear]
+other = "装備"
+
+[mtb_nav_tips]
+other = "コツ"
+
+[mtb_nav_next]
+other = "次に走りたい場所"
+
+[mtb_where_title]
+other = "走っている場所"
+
+[mtb_where_blurb]
+other = "どの場所にも、公式ページ、あればトレイルマップ、行き方を載せています。「すべてのトレイル」を開くと、名前のあるトレイルそれぞれへのリンクがあります。"
+
+[mtb_city_title]
+other = "街乗り"
+
+[mtb_city_blurb]
+other = "走りの半分は舗装の上です。階段、レッジ、広場、自転車レーンを、キャップに付けたカメラで撮っています。動画をタップするとここで再生され、それぞれ Instagram の投稿にリンクしています。"
+
+[mtb_bikes_title]
+other = "乗ってきたバイク"
+
+[mtb_bikes_blurb]
+other = "十数年で 3 台。1 台ごとに、より荒れた路面へ近づいてきました。"
+
+[mtb_gear_title]
+other = "使っている装備"
+
+[mtb_gear_blurb]
+other = "特別なものはありません。実際に身に着けているもの、バイクに付けているものです。"
+
+[mtb_tips_title]
+other = "学んだこと"
+
+[mtb_tips_blurb]
+other = "ライドを良くしてくれた小さなこと。ほとんどは、まず失敗して覚えました。"
+
+[mtb_next_title]
+other = "次に走りたい場所"
+
+[mtb_next_blurb]
+other = "まだ走っていない場所です。リンクをここに置いたので、もう言い訳はできません。"
+
+[mtb_transit_title]
+other = "電車に自転車を載せる：公式ルール"
+
+[mtb_transit_blurb]
+other = "フルサイズの自転車について、各事業者が 2026 年 12 月時点で公表している内容です。ルールは変わるので、出かける前に各ページを確認してください。"
+
+[mtb_trails]
+other = "すべてのトレイル（{{ .n }}）"
+
+[mtb_directions]
+other = "行き方"
+
+[mtb_miles]
+other = "{{ .n }} マイル"
+
+[mtb_fav]
+other = "お気に入り"
+
+[mtb_rode]
+other = "走った年：{{ .years }}"
+
+[mtb_play]
+other = "動画を再生"
+
+[mtb_on_ig]
+other = "Instagram で見る"
+
+[mtb_now]
+other = "現在"
+
+[mtb_more]
+other = "ほか {{ .n }} 件"
+
+[mtb_group_dirt]
+other = "バイクパークとシングルトラック"
+
+[mtb_group_dirt_blurb]
+other = "これぞ本物。岩、根っこ、ドロップ、ラダーブリッジ。"
+
+[mtb_group_trail]
+other = "レイルトレイルと曳舟道"
+
+[mtb_group_trail_blurb]
+other = "平らで長く、すぐ好きになれます。走行距離のほとんどはここで稼いでいます。"
+
+[mtb_group_loop]
+other = "公園の周回コースと水辺の道"
+
+[mtb_group_loop_blurb]
+other = "さっと走るための短い周回コース。湖、草原、海岸線。どれも、そのとき泊まっている場所の近くです。"
+
+[mtb_link_official]
+other = "公式サイト"
+
+[mtb_link_map]
+other = "トレイルマップ"
+
+[mtb_link_trailforks]
+other = "Trailforks"
+
+[mtb_link_mtbproject]
+other = "MTB Project"
+
+[mtb_link_traillink]
+other = "TrailLink"
+
+[mtb_link_conditions]
+other = "トレイル状況"
+
+[mtb_link_club]
+other = "トレイルクラブ"
+
+[mtb_link_rules]
+other = "自転車のルール"
+
+[mtb_link_specs]
+other = "スペック"
+
+[mtb_link_other]
+other = "詳細情報"
+
+[mtb_city_nyc]
+other = "ニューヨーク市"
+
+[mtb_city_nyc_blurb]
+other = "Bryant Park、6 番街、タイムズスクエア、ハドソン川沿いの道。バイクを持って電車で街に入ります。"
+
+[mtb_city_jersey_city]
+other = "ジャージーシティ"
+
+[mtb_city_jersey_city_blurb]
+other = "立体駐車場でトランクからバイクを降ろし、緑の自転車レーンに出て、PATH か地下鉄でマンハッタンへ。"
+
+[mtb_city_princeton]
+other = "プリンストン"
+
+[mtb_city_princeton_blurb]
+other = "Nassau Street、大学のアーチと古い石造りの建物、Streicker Bridge。秋の光の中、キャンパスをゆっくり一周。"
+
+[mtb_city_stamford]
+other = "Stamford と Darien"
+
+[mtb_city_stamford_blurb]
+other = "Stamford のダウンタウンをバイクで走り、そのまま海辺まで。"
+
+[mtb_city_campus]
+other = "大学のキャンパス"
+
+[mtb_city_campus_blurb]
+other = "Cornell、Hamilton、Villanova。長い階段、レッジ、中庭を、頭にカメラを付けて走りました。"
+
+[mtb_transit_nyc_subway]
+other = "自転車は終日、無料で、許可証なしで持ち込めます。MTA はラッシュアワーを避けるよう求めています。"
+
+[mtb_transit_path]
+other = "平日の午前 6:30 から 9:30 と午後 3:30 から 6:30 は、フルサイズの自転車を持ち込めません。それ以外の時間は 1 両に 2 台まで。先頭車両にはいつでも持ち込めません。"
+
+[mtb_transit_metro_north]
+other = "許可証は不要です。平日、午前 6 時から 10 時に Grand Central に着く列車と、午後 4 時から 8 時に Grand Central を出る列車には持ち込めません。一部の祝日も不可です。"
+
+[mtb_transit_nj_transit]
+other = "無料で、許可証も不要です。平日、午前 6 時から 10 時にニューヨーク、Newark、Hoboken に着く列車と、午後 4 時から 7 時にそこを出る列車には持ち込めません。Northeast Corridor には週末の制限もあります。"
+
+[mtb_bike_early_name]
+other = "はじまり"
+
+[mtb_bike_early]
+other = "2005 年 8 月。見つけられたなかで一番古いライドの写真です。岩だらけのシングルトラックで、ニーパッドを着けています。"
+
+[mtb_bike_hardrock]
+other = "ショートトラベルのフォークが付いたアルミの 29er ハードテイル。10 年以上、これが唯一のマウンテンバイクで、レイルトレイルも Spring Mountain もこれで走りました。2025 年の夏、フィラデルフィアで盗まれました。"
+
+[mtb_bike_hardtail]
+other = "27.5 インチホイールの、ダークグレーの GT ハードテイル。前後の 2 台のあいだの 1 年間、レイルトレイルと公園の周回コースを走りました。"
+
+[mtb_bike_trek]
+other = "2026 年 9 月に買ったフルサスペンションのトレイルバイク。フラットペダルとチューブレスタイヤです。このページの動画はすべてこのバイクで、Spring Mountain の岩場も、街の階段やレッジも走っています。"
+
+[mtb_gear_headcam]
+other = "キャップに付けた GoPro HERO13 Black"
+
+[mtb_gear_headcam_note]
+other = "ヘッドカメラ。野球帽のつばに GoPro をクリップで留めています。自分が見ているものがそのまま映り、このページのほぼすべての動画でメインカメラになっています。"
+
+[mtb_gear_facecam]
+other = "ハンドルバーのスマートフォン"
+
+[mtb_gear_facecam_note]
+other = "フェイスカメラ。ハンドルのマウントにスマートフォンを付け、自分に向けています。1 回のライドを 2 つの視点で撮ると、動画がずっと良くなります。"
+
+[mtb_gear_helmet]
+other = "トレイル用ヘルメット"
+
+[mtb_gear_helmet_note]
+other = "黒で、通気孔とバイザー付き。トレイルの日は GoPro をこの上に付けます。"
+
+[mtb_gear_gloves]
+other = "指切りグローブ"
+
+[mtb_gear_gloves_note]
+other = "指切りタイプを、毎回のライドで。"
+
+[mtb_gear_pack]
+other = "CamelBak のパック"
+
+[mtb_gear_pack_note]
+other = "長めのライドでは水を背負っていきます。"
+
+[mtb_gear_pedals]
+other = "フラットペダル"
+
+[mtb_gear_pedals_note]
+other = "Trek には赤いフラットペダル。すぐ足を着けるので、階段やレッジではそれが大事です。"
+
+[mtb_gear_lock]
+other = "Kryptonite のロック"
+
+[mtb_gear_lock_note]
+other = "街乗りには必ず持っていきます。理由はコツの項目に書きました。"
+
+[mtb_gear_trunk]
+other = "バイクはトランクに"
+
+[mtb_gear_trunk_note]
+other = "前輪を外して、SUV の荷室に積みます。以前はヒッチラックを使っていました。"
+
+[mtb_gear_app]
+other = "AllTrails"
+
+[mtb_gear_app_note]
+other = "ライドは AllTrails で記録しています。Oneida Rail Trail は 17.99 マイル、移動時間 1 時間 42 分でした。"
+
+[mtb_tip_cold]
+other = "寒いときに行く"
+
+[mtb_tip_cold_body]
+other = "寒い日に Wissahickon を走ったあとのメモです。少し肌寒いけれど良いライドだった、涼しいとあまり混まないのがいい。人気のトレイルも、寒い日には別の場所になります。"
+
+[mtb_tip_eat]
+other = "町で終わるレイルトレイルを選ぶ"
+
+[mtb_tip_eat_body]
+other = "Jim Thorpe のレイルトレイルは走って気持ちのいい道で、そのあと町に出ておいしいものを食べられます。最後に昼食が待っていると、ライドはもっと良くなります。"
+
+[mtb_tip_hardtail]
+other = "始めるのにフルサスペンションはいらない"
+
+[mtb_tip_hardtail_body]
+other = "Spring Mountain を最初に走ったのは、フロントサスペンションだけのハードテイルでした。やさしいラインを選び、自信のないところは押して歩けば、そのバイクで大丈夫です。"
+
+[mtb_tip_status]
+other = "車を出す前にトレイル状況を確認する"
+
+[mtb_tip_status_body]
+other = "バイクパークは雨やイベントで閉まり、土のトレイルは地面がやわらかいときに閉まります。状況ページがある場所は、上のカードにリンクがあります。"
+
+[mtb_tip_tubeless]
+other = "チューブレスでもサイドウォールは直らない"
+
+[mtb_tip_tubeless_body]
+other = "新しいバイクに乗り始めて数日、後輪の空気が何度も抜けました。サイドウォールに穴があり、シーラントではふさがりません。チューブとポンプはやはり持っていきましょう。"
+
+[mtb_tip_train]
+other = "バイクと一緒に電車に乗る"
+
+[mtb_tip_train_body]
+other = "車をジャージーシティに停め、PATH か地下鉄で川を渡ってマンハッタンを走ります。地下鉄は普通の自転車ならいつでも無料で持ち込めますが、PATH と通勤路線はラッシュアワーには持ち込めません。ルールは上の「街乗り」にあります。"
+
+[mtb_tip_trunk]
+other = "前輪を外してトランクへ"
+
+[mtb_tip_trunk_body]
+other = "ラックを買う必要はありません。前輪は数秒で外れ、バイクは車の荷室に平らに寝かせられます。"
+
+[mtb_tip_wash]
+other = "泥が乾く前に洗う"
+
+[mtb_tip_wash_body]
+other = "Center Lisle のダートトラックを走ったあと、バイクをそのままセルフ洗車場に持っていき、ホースで洗い流しました。濡れた泥なら 1 分で落ちます。"
+
+[mtb_tip_film]
+other = "カメラ 2 台で撮る"
+
+[mtb_tip_film_body]
+other = "頭のカメラはトレイルを、ハンドルのスマートフォンはライダーを映します。2 つを切り替えてつなぐと、普通のライドも見ごたえのある動画になります。この動画に機材一式が映っています。"
+
+[mtb_tip_lock]
+other = "毎回、必ずロックする"
+
+[mtb_tip_lock_body]
+other = "フィラデルフィアでバイクを 1 台盗まれました。それ以来、街乗りにはしっかりしたロックを必ず持っていきます。2 分止まるだけでもです。"
+
+[mtb_kind_bike_park]
+other = "バイクパーク"
+
+[mtb_kind_singletrack]
+other = "シングルトラック"
+
+[mtb_kind_rail_trail]
+other = "レイルトレイル"
+
+[mtb_kind_towpath]
+other = "運河の曳舟道"
+
+[mtb_kind_park_loop]
+other = "公園の周回コース"
+
+[mtb_kind_park_trails]
+other = "公園内トレイル"
+
+[mtb_level_green]
+other = "初級"
+
+[mtb_level_blue]
+other = "中級"
+
+[mtb_level_black]
+other = "上級"
+
+[mtb_level_double_black]
+other = "最上級"
+
+[mtb_place_spring_mountain]
+other = "小さなスキー場の丘に、短くて急な岩だらけのダウンヒルラインがあります。ロックドロップ、ラダーブリッジ、ロックガーデン、バーム。外周にはテクニカルなクロスカントリーのループもあります。ほぼすべてが上級です。動画はそこを下ったときのものです。リゾートの公式サイトには冬のことしか書かれていないので、行く前に確認し、上りは漕ぐか押すつもりでいてください。"
+
+[mtb_place_bear_creek]
+other = "一番好きなトレイルは Bear Creek にあります。スキー場の山でのクロスカントリーライドで、山を回る約 5 マイルの岩がちなループが 1 本、その内側に短い連絡路があり、リフトもダウンヒルコースもありません。リゾートは現在、トレイルの利用をホテルの宿泊客とパス保有者に限っているので、車で出かける前にトレイルのページを読んでください。"
+
+[mtb_place_wissahickon]
+other = "Forbidden Drive は川沿いの平らな砂利道で、車は入れず、どんな自転車でも走れます。その両側の斜面の上には、岩と根っこの多いシングルトラックがあり、短く急な上りが続き、ハイカーや馬と共用です。上のトレイルを走るには、市がトレイル許可証を求めています。現在のルールは公園の公式ページにあります。"
+
+[mtb_place_mianus]
+other = "Mianus River 沿いの森にある、古い馬車道と短いシングルトラックのループが入り組んだ迷路です。上りは短く、手ごわいのは根っこと岩、いくつかの急坂です。自転車が走れるのは Stamford 側だけなので、Merriebrook Lane の駐車場から出発します。"
+
+[mtb_place_evansburg]
+other = "公園の南端にある、森の中の 5 マイルのシングルトラックのループ。自転車用に作られ、馬やハイキングのトレイルとは分けられています。短く急な上り、丸太、岩があり、雨のあとはぬかるみます。公園のほかのトレイルは自転車禁止です。"
+
+[mtb_place_perkiomen]
+other = "Spring Mountain 周辺の Perkiomen Trail はよく走ります。Perkiomen Creek に沿って Oaks から Green Lane まで続くレイルトレイルで、ほとんどが砕石敷き。森、小さな町、郡立公園を抜けていきます。Spring Mountain のふもとを通るので、車で 1 回出かければ両方走れます。"
+
+[mtb_place_pennypack]
+other = "Pennypack Creek 沿いの平坦な砕石敷きのレイルトレイルで、Rockledge から Lorimer Park、Bryn Athyn を通って郡境まで続きます。ほとんどの区間で森と川の景色が続き、道路の横断が数か所あります。北端からは Newtown Rail Trail としてそのまま先へ延びています。"
+
+[mtb_place_schuylkill_river_trail]
+other = "Schuylkill 川沿いの廃線跡を使った、幅の広い舗装路です。Oaks で Perkiomen Trail が北へ分かれ、Betzwood では橋が川を渡って Valley Forge につながるので、このページのライドのうち 3 つがここで結ばれます。"
+
+[mtb_place_lehigh_gorge]
+other = "Jim Thorpe のレイルトレイルは走って気持ちのいい道で、そのあと町に出ておいしいものを食べられます。White Haven から Lehigh River に沿って渓谷を 26 マイル。砕石敷きで、川の景色が続き、出入口のあいだにはほとんど何もないので、水を持っていってください。"
+
+[mtb_place_dr_canal]
+other = "締め固めた砕石の平らな運河沿いの道で、プリンストンの端をかすめ、Kingston と Griggstown を抜けて続きます。木陰の楽な道で、ずっと水辺が隣にあります。低い区間は洪水のあと閉鎖されることがあります。"
+
+[mtb_place_delaware_canal]
+other = "運河とデラウェア川にはさまれた曳舟道で、New Hope の真ん中を通ります。橋を渡るとニュージャージー側の D&R Canal の道に出られるので、周回ライドができます。補修のための区間閉鎖がかなり多いので、先に状況ページを確認してください。"
+
+[mtb_place_oneida_rail_trail]
+other = "Oneida 周辺の廃線跡にある、一部が完成したトレイルです。石粉、砂利、ところどころ芝で、静かな通りの短い区間がそのあいだをつないでいます。ここでのライドは 17.99 マイルで獲得標高 194 フィート。どれだけ平らかがわかります。"
+
+[mtb_place_peace_valley]
+other = "Lake Galena を一周する 6 マイルの舗装ループで、両岸に駐車場とトイレがあります。平らで走りやすく、一周ずっと歩行者と共用です。"
+
+[mtb_place_valley_forge]
+other = "開けたなだらかな丘を越え、野営地跡のそばを通る 5 マイルの舗装ループです。自転車は標識のあるトレイルだけを走ります。川の向こうの平らな砂利道と Schuylkill River Trail を合わせれば、もっと長い 1 日になります。"
+
+[mtb_place_mercer_meadows]
+other = "開けた草原と森を抜ける平らな砂利道で、Pole Farm 側には展望塔が、Rosedale 側には湖があります。テクニカルな走りではなく、のんびりしたグラベルライドです。"
+
+[mtb_place_mercer_county_park]
+other = "Mercer Lake を囲む森の中の、平らで曲がりくねったシングルトラック。色の名前が付いた 4 つのループに分かれ、楽に 1 周したいときのための舗装トレイルと自転車道もあります。手早く何周かするのにも、土の路面に慣れるのにも向いています。"
+
+[mtb_place_skillman]
+other = "開けた野原を抜ける 2 マイル強の舗装ループが 1 本。一周ずっと駐車場とベンチがあります。短く、平らで、いつも車から遠くない。だから新しいバイクの最初のパンクはここで直しました。"
+
+[mtb_place_natirar]
+other = "かつての邸宅の敷地で、川沿いの芝生、草原、森を回る短いループが 2 本あります。歩行者や馬と共用の気軽なライドで、とてもきれいな場所です。"
+
+[mtb_place_tyler]
+other = "Neshaminy Creek の両岸の畑と森を抜ける、10.5 マイルの舗装された農道です。レイルトレイルより起伏があり、急坂もいくつかあります。ここでは自転車は舗装路だけ。土のトレイルはハイカーと馬のためのものです。"
+
+[mtb_place_core_creek]
+other = "Lake Luxembourg 沿いの森を抜ける、ほぼ平らなシングルトラック。根っこ、丸太越え、小さな橋があり、対岸には公園の舗装路もあるので、気軽に距離を足せます。"
+
+[mtb_place_verona_beach]
+other = "Oneida Lake に面した平らな州立公園で、ビーチとキャンプ場の裏に、森と湿地を抜ける幅の広いトレイルがあります。芝と土の上の楽なライドで、沼地の近くは濡れています。Trek に乗り始めた最初の週に走りました。"
+
+[mtb_place_greenwich_point]
+other = "土手道の先にある町営のビーチパークです。公園内の道路を走ってビーチのそばを抜け、三方を Long Island Sound に囲まれます。シーズン中、ビジターは入場料が必要で、11 月から 4 月は無料です。"
+
+[mtb_place_cove_island]
+other = "Long Island Sound に面した小さな市立公園で、舗装された自転車道、ビーチ、座れる岩場があります。短くて気軽なライドで、夕暮れどきが一番です。夏は、市の許可証のない車は駐車料金が高くつきます。"
+
+# --- END /mountain-biking/ ---

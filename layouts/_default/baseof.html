@@ -129,8 +129,8 @@
   {{ partial "icons/sprite-topics.html" . }}
   {{ if eq .Type "projects" }}{{ partial "icons/sprite-projects.html" . }}{{ end }}
   {{ partial "nav.html" . }}
-  {{- /* The home page is a bento grid and takes a wider column (.hub-main). */}}
-  <main id="main-content" class="flex-1 w-full {{ if .IsHome }}hub-main{{ else }}max-w-2xl{{ end }} mx-auto px-4 py-8">
+  {{- /* The home page is a bento grid and takes a wider column (.hub-main); so does /mountain-biking/ (.mtb-main). */}}
+  <main id="main-content" class="flex-1 w-full {{ if .IsHome }}hub-main{{ else if eq .Layout "mtb" }}mtb-main{{ else }}max-w-2xl{{ end }} mx-auto px-4 py-8">
     {{ block "main" . }}{{ end }}
     {{ partial "more-sides.html" . }}
   </main>
