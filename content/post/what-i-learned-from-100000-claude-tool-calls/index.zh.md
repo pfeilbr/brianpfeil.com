@@ -37,11 +37,11 @@ description = "七周的 Claude Code 会话记录统计：3,218 个会话、102,
 
 我打得最多的词跟代码无关，而是 `commit`、`push`、`deploy`、`reinstall`。在其中一个项目里，将近四分之一的消息都带着它们。
 
-一条真实的提示词，来自我上线 [apps.brianpfeil.com](https://apps.brianpfeil.com) 的那天：
+一条真实的提示词，来自我给这个网站加上 Web 应用目录的那天：
 
-> i want apps.brianpfeil.com to contain a directory of all my web apps [...] build commit push deploy verify live
+> i want [...] a directory of all my web apps [...] build commit push deploy verify live
 >
-> （大意：我要 apps.brianpfeil.com 列出我所有的 Web 应用……构建、提交、推送、部署，并在线上验证。）
+> （大意：我要……一个列出我所有 Web 应用的目录……构建、提交、推送、部署，并在线上验证。）
 
 少了最后那一串，Claude 写完代码就停了。接下来的三条消息我就只能问“做完了吗”“改名了没有”“我没看到啊”。
 

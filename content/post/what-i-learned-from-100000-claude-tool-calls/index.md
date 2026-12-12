@@ -36,9 +36,9 @@ Three things stood out.
 
 The words I type most aren't about code.  They are `commit`, `push`, `deploy`, `reinstall`.  In one project they are in almost a quarter of my messages.
 
-A real prompt, from the day I added [apps.brianpfeil.com](https://apps.brianpfeil.com):
+A real prompt, from the day I added a directory of my web apps to this site:
 
-> i want apps.brianpfeil.com to contain a directory of all my web apps [...] build commit push deploy verify live
+> i want [...] a directory of all my web apps [...] build commit push deploy verify live
 
 Without that last line, Claude stops when the code is written.  Then I spend the next three messages on "are you done", "did u rename it" and "i don't see it".
 
