@@ -365,6 +365,15 @@ touching a template:
   CloudFront distribution in `infra/apps.tf` serves it with origin path
   `/apps-home`, so every deploy updates it (within GitHub's 10-minute
   cache). `apps.brianpfeil.com/<key>` redirects to the app.
+  **It shows only the public apps** (B, 2026-12-13: "only show apps that are
+  public ... log in with Google ... just for me"). Its footer's "Sign in with
+  Google" uses the shared app-platform Supabase project (app `apps_portal`,
+  `params.apps_portal` in `config.yaml`, publishable key); signed in, B sees
+  his private apps, read from `apps_portal.private_apps`, which row-level
+  security lets only his account read. After adding, changing or removing a
+  `"private"` app, run `make apps-private-sync` (it proves owner/other/anon
+  access each time). The check fails if a private app's name or host appears
+  in the public page.
 - **/movies/:** append `{"title", "year"}` (or `"imdb"`) to
   `data/movies.json` and run `make movies-refresh`; check the new title in its
   output, since a year match can pick a same-year namesake. Synopses, titles

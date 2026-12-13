@@ -85,6 +85,16 @@ class PortalTest(unittest.TestCase):
         errors = cp.check_portal(portal(), {"apps": [APP, other]}, {**I18N["en"], "apps_blurb_burmese": {"other": "b"}})
         self.assertTrue(any("burmese" in e for e in errors))
 
+    def test_private_app_is_left_out(self):
+        secret = {**APP, "key": "vault", "name": "Vault", "url": "https://vault.example.com/", "private": True}
+        self.assertEqual(cp.check_portal(portal(), {"apps": [APP, secret]}, I18N["en"]), [])
+
+    def test_private_app_on_the_page_fails(self):
+        secret = {**APP, "key": "vault", "name": "Vault", "url": "https://vault.example.com/", "private": True}
+        html = portal() + '<a class="card" href="https://vault.example.com/" target="_blank" rel="noopener" id="vault">Vault</a>'
+        errors = cp.check_portal(html, {"apps": [APP, secret]}, I18N["en"])
+        self.assertTrue(any("private app shows" in e for e in errors))
+
     def test_root_relative_icon_fails(self):
         errors = cp.check_portal(portal(icon="/images/apps/mandarin.webp"), {"apps": [APP]}, I18N["en"])
         self.assertTrue(any("root-relative" in e for e in errors))

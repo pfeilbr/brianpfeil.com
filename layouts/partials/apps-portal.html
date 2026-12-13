@@ -1,5 +1,14 @@
-{{- /* apps.brianpfeil.com: a directory of every app in data/apps.json, one
-   card each (icon, name, blurb), every card opening its app in a new tab.
+{{- /* apps.brianpfeil.com: a directory of the public apps in data/apps.json,
+   one card each (icon, name, blurb), every card opening its app in a new tab.
+
+   Private apps are not in this file (B, 2026-12-13: "only show apps that are
+   public ... a log in with Google ... just for me"). The footer's "Sign in
+   with Google" uses the shared app-platform Supabase project
+   (site.Params.apps_portal); once signed in, the page reads B's private apps
+   from apps_portal.private_apps, which row-level security lets only his
+   account read (tools/apps/private_apps.py writes it: make apps-private-sync).
+   Plain fetch, no library: Supabase's implicit flow brings the tokens back in
+   the URL fragment, kept in localStorage and refreshed when they expire.
 
    One self-contained file, /apps-home/index.html: CSS inline and every icon
    a data: URI, so it needs nothing else from this site. A CloudFront
@@ -14,9 +23,8 @@
 {{- $apps := hugo.Data.apps.apps -}}
 {{- $favicon := printf "data:image/svg+xml;base64,%s" (readFile "static/favicon.svg" | base64Encode) -}}
 {{- $cards := slice -}}
-{{- range $apps -}}
+{{- range where $apps "private" "!=" true -}}
   {{- $tags := slice -}}
-  {{- if .private }}{{ $tags = $tags | append (i18n "apps_private") }}{{ end -}}
   {{- if .sign_in }}{{ $tags = $tags | append (i18n "apps_sign_in") }}{{ end -}}
   {{- if .offline }}{{ $tags = $tags | append (i18n "apps_offline") }}{{ end -}}
   {{- $icon := printf "data:image/webp;base64,%s" (readFile (printf "static%s" .icon) | base64Encode) -}}
@@ -34,6 +42,97 @@
 {{- end -}}
 {{- $title := i18n "hub_apps_title" -}}
 {{- $intro := i18n "apps_portal_intro" -}}
+{{- $auth := "" -}}
+{{- $private := "" -}}
+{{- with site.Params.apps_portal -}}
+{{- if and .supabase .key -}}
+  {{- $cfg := dict "sb" .supabase "key" .key "home" "https://apps.brianpfeil.com/"
+      "t" (dict "signedIn" (i18n "apps_portal_signed_in" (dict "name" "{name}")) "failed" (i18n "apps_portal_failed")) -}}
+  {{- $private = printf `<section id="private" hidden>
+<h2>%s</h2>
+<p id="private-none" class="intro" hidden>%s</p>
+<ul id="private-list"></ul>
+</section>
+` (i18n "apps_portal_private" | htmlEscape) (i18n "apps_portal_none" | htmlEscape) -}}
+  {{- $auth = printf `<span class="auth"><span id="who" hidden></span> <button id="signin" type="button">%s</button><button id="signout" type="button" hidden>%s</button></span>
+<p id="auth-note" role="status" hidden></p>` (i18n "apps_portal_sign_in" | htmlEscape) (i18n "apps_portal_sign_out" | htmlEscape) -}}
+  {{- $script := `<script>
+(function () {
+  var C = __CFG__, STORE = "apps-portal-session";
+  var $ = function (id) { return document.getElementById(id); };
+  var signin = $("signin"), signout = $("signout"), who = $("who"), sec = $("private"), list = $("private-list"), note = $("auth-note");
+  function get() { try { return JSON.parse(localStorage.getItem(STORE)); } catch (e) { return null; } }
+  function put(s) { if (s) localStorage.setItem(STORE, JSON.stringify(s)); else localStorage.removeItem(STORE); }
+  function session(d) {
+    return { access_token: d.access_token, refresh_token: d.refresh_token,
+      expires_at: Number(d.expires_at) || Math.floor(Date.now() / 1000) + Number(d.expires_in || 3600) };
+  }
+  function claims(t) {
+    try {
+      var b = t.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"); b += "===".slice((b.length + 3) % 4);
+      return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b), function (c) { return c.charCodeAt(0); })));
+    } catch (e) { return {}; }
+  }
+  /* Back from Google: the implicit flow puts the tokens (or an error) in the URL. */
+  var h = new URLSearchParams(location.hash.slice(1)), q = new URLSearchParams(location.search);
+  if (h.get("access_token")) put(session(Object.fromEntries(h)));
+  if (h.get("error") || q.get("error")) { note.textContent = C.t.failed; note.hidden = false; }
+  if (h.get("access_token") || h.get("error") || q.get("error")) history.replaceState(null, "", location.pathname);
+
+  function fresh() {
+    var s = get();
+    if (!s || !s.refresh_token) return Promise.resolve(null);
+    if (s.expires_at - 60 > Date.now() / 1000) return Promise.resolve(s);
+    return fetch(C.sb + "/auth/v1/token?grant_type=refresh_token", { method: "POST",
+      headers: { apikey: C.key, "Content-Type": "application/json" }, body: JSON.stringify({ refresh_token: s.refresh_token }) })
+      .then(function (r) { if (!r.ok) throw r; return r.json(); })
+      .then(function (d) { s = session(d); put(s); return s; }, function () { put(null); return null; });
+  }
+  function signedOut() { signin.hidden = false; signout.hidden = true; who.hidden = true; sec.hidden = true; list.textContent = ""; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function card(a) {
+    var li = el("li"), link = el("a", "card"), img = el("img", "icon"), text = el("span", "text"), name = el("span", "name", a.name);
+    link.href = a.url; link.target = "_blank"; link.rel = "noopener";
+    img.src = a.icon; img.alt = ""; img.width = img.height = 64;
+    var ext = el("span", "ext", "↗"); ext.setAttribute("aria-hidden", "true"); name.appendChild(ext);
+    text.append(name, el("span", "blurb", a.blurb), el("span", "meta", new URL(a.url).host));
+    link.append(img, text); li.appendChild(link); return li;
+  }
+  function show() {
+    return fresh().then(function (s) {
+      if (!s) return signedOut();
+      var c = claims(s.access_token), m = c.user_metadata || {};
+      who.textContent = C.t.signedIn.replace("{name}", m.full_name || m.name || c.email || "");
+      signin.hidden = true; signout.hidden = false; who.hidden = false;
+      return fetch(C.sb + "/rest/v1/private_apps?select=key,name,url,blurb,icon&order=sort", {
+        headers: { apikey: C.key, Authorization: "Bearer " + s.access_token, "Accept-Profile": "apps_portal" } })
+        .then(function (r) {
+          if (r.status === 401) { put(null); signedOut(); return null; }
+          return r.ok ? r.json() : [];
+        })
+        .then(function (apps) {
+          if (!apps) return;
+          apps = apps.filter(function (a) { return /^https:\/\//.test(a.url) && /^https:\/\//.test(a.icon); });
+          list.textContent = "";
+          apps.forEach(function (a) { list.appendChild(card(a)); });
+          $("private-none").hidden = apps.length > 0;
+          sec.hidden = false;
+        });
+    }).catch(signedOut);
+  }
+  signin.addEventListener("click", function () {
+    location.href = C.sb + "/auth/v1/authorize?provider=google&redirect_to=" + encodeURIComponent(C.home);
+  });
+  signout.addEventListener("click", function () {
+    var s = get(); put(null); signedOut();
+    if (s) fetch(C.sb + "/auth/v1/logout", { method: "POST", headers: { apikey: C.key, Authorization: "Bearer " + s.access_token } }).catch(function () {});
+  });
+  show();
+})();
+</script>` -}}
+  {{- $auth = printf "%s\n%s" $auth (replace $script "__CFG__" (jsonify $cfg)) -}}
+{{- end -}}
+{{- end -}}
 {{- $html := printf `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -66,8 +165,14 @@ ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-tem
 .card:hover .ext { color: var(--brand); }
 .blurb { font-size: 0.9rem; color: var(--muted); }
 .meta { font-size: 0.75rem; color: var(--subtle); overflow-wrap: anywhere; }
-footer { max-width: 68rem; margin: 0 auto; padding: 1rem 1.25rem 3rem; font-size: 0.875rem; color: var(--subtle); }
-footer a { color: var(--brand); }
+footer { max-width: 68rem; margin: 0 auto; padding: 1rem 1.25rem 3rem; font-size: 0.875rem; color: var(--subtle); display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
+footer a, footer button { color: var(--brand); }
+footer button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+#signout { margin-left: 0.5rem; }
+#auth-note { flex-basis: 100%%; margin: 0; }
+#private { margin: 0 0 2.5rem; }
+h2 { margin: 0 0 1rem; font-size: 1.125rem; }
+[hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
 </style>
 </head>
@@ -75,14 +180,15 @@ footer a { color: var(--brand); }
 <main>
 <h1>%s</h1>
 <p class="intro">%s</p>
-<ul>
+%s<ul>
 %s
 </ul>
 </main>
-<footer><a href="https://brianpfeil.com/">brianpfeil.com</a> · <a href="https://brianpfeil.com/apps/">brianpfeil.com/apps</a></footer>
+<footer><span><a href="https://brianpfeil.com/">brianpfeil.com</a> · <a href="https://brianpfeil.com/apps/">brianpfeil.com/apps</a></span>
+%s</footer>
 </body>
 </html>
-` ($title | htmlEscape) ($intro | htmlEscape) $favicon ($title | htmlEscape) ($intro | htmlEscape) (delimit $cards "\n") -}}
+` ($title | htmlEscape) ($intro | htmlEscape) $favicon ($title | htmlEscape) ($intro | htmlEscape) $private (delimit $cards "\n") $auth -}}
 {{- with resources.FromString "apps-home/index.html" $html -}}
   {{- .Publish -}}
 {{- end -}}

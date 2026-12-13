@@ -99,6 +99,14 @@ params:
   # username to show the form; empty hides it everywhere.
   newsletter:
     buttondown: "pfeilbr"
+  # apps.brianpfeil.com's "Sign in with Google", on the shared app-platform
+  # Supabase project (~/projects/app-platform, app apps_portal). The key is the
+  # publishable one, made to ship in browsers; the private apps it reveals are
+  # guarded by row-level security (tools/apps/private_apps.py). Empty: no
+  # sign-in, public apps only.
+  apps_portal:
+    supabase: "https://nbwznhjrpsaiocdjwyvb.supabase.co"
+    key: "sb_publishable_BTTWkvpNP32hln7PUNQisA_wte6K1PG"
   author:
     name: "Brian Pfeil"
     website: "https://brianpfeil.com"
