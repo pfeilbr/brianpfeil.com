@@ -192,11 +192,12 @@ def body(r, lang):
 
 # What the site shows differently from the job-finder master (B, 2026-12-13):
 # the headline is only its first part ("Principal Cloud Architect", without
-# "· AWS Serverless Specialist"), and the latest role has no end date, so it
+# "· AWS Serverless Specialist"), no location, and the latest role has no end date, so it
 # and Merck read "Current". The master stays as it is for applications.
 def site_view(r):
     r = json.loads(json.dumps(r))
     r["basics"]["label"] = r["basics"]["label"].split(" · ")[0]
+    r["basics"].pop("location", None)  # no location on the site (B, 2026-12-13)
     if r.get("work"):
         r["work"][0]["endDate"] = ""
     return r
