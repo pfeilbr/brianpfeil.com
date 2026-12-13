@@ -18,6 +18,8 @@ I'm an [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/com
 
 That is one side. The other is outdoors: park laps on skis, long rides on the bike, a kayak when the water is flat, a beach or a trail the rest of the time. I eat with real commitment (see [everything I eat](/food/)), keep a list of [films](/movies/) I'll always rewatch and [playlists](/music/) for every mood. My [photos and video](/media/) are all here, no account needed, and the skiing has [its own site](https://skiing.brianpfeil.com/).
 
+My family comes from Hazleton, Pennsylvania. I traced both sides, the Pfeils and the Boretskis, through free public records back to 1799: the [family history](/family-history/) has the tree, the records and the sources.
+
 On the work side there are [architecture guides](/architecture/) drawn from a few hundred cloud reviews, [free courses](/courses/) I wrote while learning each topic, [articles](/post/) and short [lab notes](/notes/) from building with a tool to learn it. I also make small browser apps and games for fun ([projects](/projects/), [apps](/apps/)), all open source on [GitHub](/github/).
 
 There is more: [Learn](/learn/) gathers free resources sorted by goal, the [AI radar](/ai/) refreshes every morning, and the [channels I follow](/subscriptions/) and my [résumé](/resume-full/) are here too. Browse by [tag](/tags/) or see [everything by year](/archive/).

@@ -18,6 +18,8 @@ Je suis [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/co
 
 Voilà pour un côté. L'autre se passe dehors : des tours de snowpark à skis, de longues sorties à vélo, le kayak quand l'eau est calme, et une plage ou un sentier le reste du temps. Je mange avec un vrai sérieux (voir [tout ce que je mange](/fr/food/)), je tiens une liste de [films](/fr/movies/) que je reverrai toujours et j'ai des [playlists](/fr/music/) pour chaque humeur. Mes [photos et vidéos](/fr/media/) sont toutes ici, sans compte, et le ski a [son propre site](https://skiing.brianpfeil.com/).
 
+Ma famille vient de Hazleton, en Pennsylvanie. J'ai retracé les deux côtés, les Pfeil et les Boretski, grâce aux archives publiques gratuites jusqu'en 1799 : l'[histoire familiale](/family-history/) (en anglais) rassemble l'arbre, les documents et les sources.
+
 Côté travail, il y a des [guides d'architecture](/fr/architecture/) tirés de quelques centaines de revues cloud, des [cours gratuits](/fr/courses/) écrits en apprenant chaque sujet, des [articles](/fr/post/) et de courtes [notes de labo](/fr/notes/) prises en apprenant un outil par la pratique. Je crée aussi de petites applis et de petits jeux pour navigateur, pour le plaisir ([projets](/fr/projects/), [applis](/fr/apps/)), tous open source sur [GitHub](/fr/github/).
 
 Et ce n'est pas tout : [Apprendre](/fr/learn/) rassemble des ressources gratuites classées par objectif, le [radar IA](/fr/ai/) est mis à jour chaque matin, et les [chaînes que je suis](/fr/subscriptions/) ainsi que mon [CV](/fr/resume-full/) sont ici aussi. Parcourez par [tag](/fr/tags/) ou voyez [tout par année](/fr/archive/).

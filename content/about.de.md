@@ -18,6 +18,8 @@ Ich bin [AWS Community Builder (Serverless)](https://aws.amazon.com/developer/co
 
 Das ist die eine Seite. Die andere findet draußen statt: Runden im Snowpark, lange Touren mit dem Rad, das Kajak, wenn das Wasser glatt ist, sonst ein Strand oder ein Wanderweg. Ich esse mit vollem Einsatz (siehe [alles, was ich esse](/de/food/)), führe eine Liste von [Filmen](/de/movies/), die ich immer wieder schaue, und habe [Playlists](/de/music/) für jede Stimmung. Meine [Fotos und Videos](/de/media/) sind alle hier, ganz ohne Konto, und das Skifahren hat [eine eigene Seite](https://skiing.brianpfeil.com/).
 
+Meine Familie stammt aus Hazleton, Pennsylvania. Beide Seiten, die Pfeils und die Boretskis, habe ich mit frei zugänglichen Archiven bis 1799 zurückverfolgt: Die [Familiengeschichte](/family-history/) (auf Englisch) zeigt Stammbaum, Dokumente und Quellen.
+
 Auf der beruflichen Seite gibt es [Architektur-Leitfäden](/de/architecture/) aus einigen hundert Cloud-Reviews, [kostenlose Kurse](/de/courses/), die ich beim Lernen geschrieben habe, [Artikel](/de/post/) und kurze [Labornotizen](/de/notes/) vom Lernen durch Ausprobieren. Zum Spaß baue ich außerdem kleine Browser-Apps und Spiele ([Projekte](/de/projects/), [Apps](/de/apps/)), alles Open Source auf [GitHub](/de/github/).
 
 Und es gibt noch mehr: [Lernen](/de/learn/) sammelt kostenlose Ressourcen, sortiert nach Ziel, das [KI-Radar](/de/ai/) wird jeden Morgen aktualisiert, und auch die [Kanäle, denen ich folge](/de/subscriptions/), und mein [Lebenslauf](/de/resume-full/) sind hier. Stöbere nach [Schlagwort](/de/tags/) oder sieh dir [alles nach Jahren](/de/archive/) an.

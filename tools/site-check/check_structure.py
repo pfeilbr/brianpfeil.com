@@ -46,6 +46,9 @@ FOOTER_MAP = ("learn", "projects", "off-the-clock")
 OFF_THE_CLOCK = ("media", "food", "movies", "music", "subscriptions", "tech-digest", "mountain-biking")
 # ...and these other sites of B's, by full URL (B, 2026-12-02: skiing under Off the clock).
 OFF_THE_CLOCK_SITES = ("https://skiing.brianpfeil.com/",)
+# English-only pages linked at one root URL from every language: from
+# /off-the-clock/ and the footer (B, 2026-12-13: the family history).
+ROOT_LINKED = ("/family-history/",)
 
 # The home page's bento grid has a tile (or the intro tile's link) for each
 # of these, in every language, plus the skiing site.
@@ -165,6 +168,7 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
             errors.append(f"/{lang}/ nav: {nav_links(html)} != {want}")
         foot = re.search(r"<footer\b.*?</footer>", html, re.S)
         lost = [p for p in FOOTER_MAP if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', foot.group(0) if foot else "")]
+        lost += [u for u in ROOT_LINKED if not re.search(rf'href="?{re.escape(u)}["\s>]', foot.group(0) if foot else "")]
         if lost:
             errors.append(f"/{lang}/ footer: no link to {', '.join(lost)}")
         grid = re.search(r'id="?bt-grid"?.*?<script', html, re.S)
@@ -186,7 +190,7 @@ def check(public: Path, content: Path = REPO / "content", data: Path = REPO / "d
             text = f.read_text(encoding="utf-8")
             missing = [p for p in OFF_THE_CLOCK
                        if not re.search(rf'href="?{re.escape(pre)}/{p}/["\s>]', text)]
-            missing += [u for u in OFF_THE_CLOCK_SITES if not re.search(rf'href="?{re.escape(u)}["\s>]', text)]
+            missing += [u for u in OFF_THE_CLOCK_SITES + ROOT_LINKED if not re.search(rf'href="?{re.escape(u)}["\s>]', text)]
             if missing:
                 errors.append(f"/{lang}/off-the-clock/: no link to {', '.join(missing)}")
         for path, kind in (("post", "article"), ("notes", "note")):

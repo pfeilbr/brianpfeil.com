@@ -25,12 +25,13 @@ def home(pre):
     return (nav(pre) + f'<div class=bt-chips>{chips}</div>'
             f'<div class=bt-grid id=bt-grid><article id=hub-latest data-latest=article>x</article>'
             f'<article id=hub-guides>{tiles}</article></div><script>'
-            + "<footer>" + "".join(f"<a href={pre}/{p}/ class=f>{p}</a>" for p in cs.FOOTER_MAP) + "</footer>")
+            + "<footer>" + "".join(f"<a href={pre}/{p}/ class=f>{p}</a>" for p in cs.FOOTER_MAP)
+            + "".join(f"<a href={u} class=f>x</a>" for u in cs.ROOT_LINKED) + "</footer>")
 
 
 def offclock(pre):
     return "".join(f'<a class="hub-card hub-link" href={pre}/{p}/ data-ic=x>{p}</a>' for p in cs.OFF_THE_CLOCK) + "".join(
-        f'<a class="hub-card hub-link" href="{u}" data-ic=x>{u}</a>' for u in cs.OFF_THE_CLOCK_SITES)
+        f'<a class="hub-card hub-link" href="{u}" data-ic=x>{u}</a>' for u in cs.OFF_THE_CLOCK_SITES + cs.ROOT_LINKED)
 
 
 def row(slug):
@@ -92,6 +93,13 @@ class StructureTest(unittest.TestCase):
         self.write(cs.page(self.public, "fr", "off-the-clock"),
                    offclock("/fr").replace("https://skiing.brianpfeil.com/", "https://example.com/"))
         self.assertIn("/fr/off-the-clock/: no link to https://skiing.brianpfeil.com/", self.check())
+
+    def test_family_history_missing_from_footer_and_off_the_clock_fails(self):
+        self.write(cs.page(self.public, "ja", ""), home("/ja").replace("href=/family-history/ class=f", "href=/x/ class=f"))
+        self.write(cs.page(self.public, "ja", "off-the-clock"), offclock("/ja").replace('href="/family-history/"', 'href="/x/"'))
+        errors = self.check()
+        self.assertIn("/ja/ footer: no link to /family-history/", errors)
+        self.assertIn("/ja/off-the-clock/: no link to /family-history/", errors)
 
     def test_off_the_clock_linking_another_language_fails(self):
         self.write(cs.page(self.public, "de", "off-the-clock"), offclock(""))

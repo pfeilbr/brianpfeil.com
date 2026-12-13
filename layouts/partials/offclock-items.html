@@ -1,4 +1,4 @@
-{{- /* The "Off the clock" pages -- media, movies, music, subscriptions, food, tech digest, mountain biking -- as
+{{- /* The "Off the clock" pages -- media, movies, music, subscriptions, food, tech digest, mountain biking, family history -- as
    a list of {key, path, icon, count}, shared by the home page's card and the
    /off-the-clock/ landing page so the two never drift apart. A page whose
    data file is missing is left out. Titles and blurbs are i18n
@@ -12,5 +12,8 @@
 {{- with hugo.Data.food }}{{ $items = $items | append (dict "key" "food" "path" "food" "icon" "i-food" "count" (i18n "hub_food_count" (dict "count" .photos))) }}{{ end -}}
 {{- with hugo.Data.techdigest }}{{ with .days }}{{ $items = $items | append (dict "key" "techdigest" "path" "tech-digest" "icon" "i-x" "count" (i18n "td_count" (index . 0).posts)) }}{{ end }}{{ end -}}
 {{- with hugo.Data.mtb }}{{ $items = $items | append (dict "key" "mtb" "path" "mountain-biking" "icon" "i-bike" "count" (i18n "hub_mtb_count" (dict "count" .counts.places))) }}{{ end -}}
+{{- /* The family history (B, 2026-12-13) is one English page, linked at its
+   root URL from every language; its counts are the page's own front matter. */ -}}
+{{- with hugo.Sites.Default.GetPage "/post/pfeil-boretski-family-history" }}{{ $items = $items | append (dict "key" "family" "url" .RelPermalink "icon" "i-tree" "count" (i18n "hub_family_count" (dict "gens" .Params.generations "people" .Params.relatives))) }}{{ end -}}
 {{- $items = $items | append (dict "key" "skiing" "url" "https://skiing.brianpfeil.com/" "icon" "i-ski" "count" "skiing.brianpfeil.com") -}}
 {{- return $items -}}

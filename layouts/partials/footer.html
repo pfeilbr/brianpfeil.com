@@ -4,8 +4,9 @@
      on the English site only (posts are English-only). */ -}}
   {{ $prefix := cond (eq .Site.Language.Lang hugo.Sites.Default.Language.Lang) "/" (printf "/%s/" .Site.Language.Lang) }}
   <nav class="foot-map max-w-2xl mx-auto px-4 pt-6" aria-label="{{ i18n "footer_sitemap" }}">
-    {{ range slice (slice "learn" "learn") (slice "projects" "projects") (slice "notes" "notes") (slice "ai" "ai") (slice "github" "github") (slice "apps" "apps") (slice "offclock" "off-the-clock") (slice "mtb" "mountain-biking") (slice "subscriptions" "subscriptions") (slice "techdigest" "tech-digest") (slice "resume" "resume-full") (slice "archive" "archive") (slice "tags" "") }}
-    {{ $href := cond (eq (index . 0) "tags") "/tags/" (printf "%s%s/" $prefix (index . 1)) }}
+    {{ range slice (slice "learn" "learn") (slice "projects" "projects") (slice "notes" "notes") (slice "ai" "ai") (slice "github" "github") (slice "apps" "apps") (slice "offclock" "off-the-clock") (slice "mtb" "mountain-biking") (slice "family" "family-history") (slice "subscriptions" "subscriptions") (slice "techdigest" "tech-digest") (slice "resume" "resume-full") (slice "archive" "archive") (slice "tags" "") }}
+    {{- /* Tags and the family history are English-only: one URL for every language. */}}
+    {{ $href := cond (eq (index . 0) "tags") "/tags/" (cond (eq (index . 0) "family") "/family-history/" (printf "%s%s/" $prefix (index . 1))) }}
     <a href="{{ $href }}">{{ i18n (printf "hub_%s_title" (index . 0)) }}</a>
     {{ end }}
   </nav>

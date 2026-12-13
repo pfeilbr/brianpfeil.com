@@ -14,6 +14,10 @@ tags = ["family-history", "genealogy", "personal"]
 layout = "standalone"
 standalone = "standalone/pfeil-boretski-family-history.html"
 cover = "images/cover.webp"
+# Shown on /off-the-clock/ ("6 generations · 37 relatives"); keep them in step
+# with the page's own stats when a new edition is copied in.
+generations = 6
+relatives = 37
 summary = "Two Hazleton families, traced through free public records back to Germany in 1842 and Berks County in 1799: an interactive family tree where every person is marked proven, likely or unknown and every claim links to its source."
 +++
 
