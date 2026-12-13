@@ -12,10 +12,9 @@ at /apps/<key>/ for every app. This checks, against a built site:
     canonical all agree) and is noindex;
   - /apps/ exists in every language, loads apps.json and carries that
     language's blurbs, and the home page links to it;
-  - /apps-home/ (served as apps.brianpfeil.com, infra/apps.tf) has a card
-    for every public app, in order, each opening it in a new tab with its
-    icon inlined, nothing loaded from anywhere else, and no trace of a
-    private app (B signs in to see those; tools/apps/private_apps.py).
+  - /apps-home/ (served as apps.brianpfeil.com, infra/apps.tf) is only a
+    "Sign in with Google" page: no card, and no app's name, host or blurb
+    anywhere in it (B signs in to see them; tools/apps/portal_sync.py).
 
     python3 tools/apps/check_page.py --public public
 
@@ -83,22 +82,15 @@ def check_portal(html: str, data: dict, i18n: dict) -> list[str]:
         errors.append("canonical is not https://apps.brianpfeil.com/")
     if 'name="robots" content="noindex"' not in html:
         errors.append("not noindex")
-    public = [a for a in data["apps"] if not a.get("private")]
-    cards = re.findall(r'<a class="card" href="([^"]+)" target="_blank" rel="noopener" id="([^"]+)">', html)
-    if [k for _, k in cards] != [a["key"] for a in public]:
-        errors.append("cards do not match the public apps in data/apps.json (same apps, same order)")
-    for a in public:
-        if (a["url"], a["key"]) not in cards:
-            errors.append(f"{a['key']}: no card opening {a['url']} in a new tab")
-        if html_escape(i18n[f"apps_blurb_{a['key']}"]["other"]) not in html:
-            errors.append(f"{a['key']}: blurb missing")
+    if 'id="signin"' not in html:
+        errors.append("no sign-in button")
+    if 'class="card"' in html:
+        errors.append("has app cards; the page must be sign-in only")
     for a in data["apps"]:
-        if a.get("private"):
-            host = re.sub(r"^https://([^/]+).*$", r"\1", a["url"])
-            if host in html or html_escape(a["name"]) in html:
-                errors.append(f"{a['key']}: private app shows on the public page")
-    if html.count('class="icon" src="data:image/webp;base64,') != len(public):
-        errors.append("every card needs its icon inlined as a data: URI")
+        host = re.sub(r"^https://([^/]+).*$", r"\1", a["url"])
+        blurb = i18n.get(f"apps_blurb_{a['key']}", {}).get("other", "")
+        if host in html or html_escape(a["name"]) in html or (blurb and html_escape(blurb) in html):
+            errors.append(f"{a['key']}: shows on the sign-in page")
     if re.search(r'(?:src|href)="/(?!/)', html):
         errors.append("loads a root-relative URL, which apps.brianpfeil.com does not serve")
     return errors

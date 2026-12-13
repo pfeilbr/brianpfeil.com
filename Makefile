@@ -166,8 +166,8 @@ test-movies: ## Tests for the per-language /data/movies.<lang>.json check
 apps-icon: ## Write an app's /apps/ tile, static/images/apps/<KEY>.webp (KEY=… FROM=icon.png, or EMOJI=… [COLORS=top,bottom])
 	uv run --with pillow tools/apps/icon.py --key $(KEY) $(if $(FROM),--from $(FROM),--emoji $(EMOJI) $(if $(COLORS),--colors '$(COLORS)'))
 
-apps-private-sync: ## Write the private apps of data/apps.json to apps.brianpfeil.com's sign-in-only list (DRY=1 prints the SQL)
-	python3 tools/apps/private_apps.py $(if $(DRY),--dry-run)
+apps-portal-sync: ## Write every app of data/apps.json to the sign-in-only list behind apps.brianpfeil.com (DRY=1 prints the SQL)
+	python3 tools/apps/portal_sync.py $(if $(DRY),--dry-run)
 
 test-apps: ## Tests for the /apps/ check, and a check of data/apps.json (verify also checks the built page and short links)
 	python3 -m unittest discover -s tools/apps -p 'test_*.py'
@@ -326,4 +326,4 @@ tf-validate: ## terraform fmt -check and validate, both stacks (as CI does)
 help: ## List every target
 	@awk 'BEGIN {FS = ":.*## "} /^[a-z0-9-]+:.*## / {printf "  \033[1m%-22s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-.PHONY: apps-private-sync resume-sync lint test-ci test-drafts-extract test-ig-carousel test-newsletter test-subscriptions media-posters notes-strip check-post-links links-rescue test-movies apps-icon test-apps test-profiles learn-pages social-kit social-post devto-preview devto-push test-social help dev build verify generate-posts music-refresh test-music movies-refresh ai-refresh ai-i18n ai-digest test-ai test-ai-page github-refresh test-github test-tools media-deps media-stage media-publish media-release media-sync media-audit media-status media-watch-install media-watch-uninstall media-watch-status test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs check-repo-links check-learn-links courses-sync check-course-links images-optimize images-rescue images-selfhost tf-init tf-plan tf-validate guides-pdf
+.PHONY: apps-portal-sync resume-sync lint test-ci test-drafts-extract test-ig-carousel test-newsletter test-subscriptions media-posters notes-strip check-post-links links-rescue test-movies apps-icon test-apps test-profiles learn-pages social-kit social-post devto-preview devto-push test-social help dev build verify generate-posts music-refresh test-music movies-refresh ai-refresh ai-i18n ai-digest test-ai test-ai-page github-refresh test-github test-tools media-deps media-stage media-publish media-release media-sync media-audit media-status media-watch-install media-watch-uninstall media-watch-status test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs check-repo-links check-learn-links courses-sync check-course-links images-optimize images-rescue images-selfhost tf-init tf-plan tf-validate guides-pdf

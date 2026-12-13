@@ -65,38 +65,30 @@ class RedirectTest(unittest.TestCase):
         self.assertEqual(cp.check_redirect(html, URL), ["not noindex"])
 
 
-def portal(url: str = URL, *, target: bool = True, icon: str = "data:image/webp;base64,AA") -> str:
-    blank = ' target="_blank" rel="noopener"' if target else ""
+def portal(extra: str = "") -> str:
     return ('<link rel="canonical" href="https://apps.brianpfeil.com/"><meta name="robots" content="noindex">'
-            f'<a class="card" href="{url}"{blank} id="mandarin"><img class="icon" src="{icon}" alt="">'
-            '<span class="blurb">blurb en</span></a>')
+            f'<button id="signin">Sign in with Google</button>{extra}')
 
 
 class PortalTest(unittest.TestCase):
-    def test_good_portal_passes(self):
+    def test_sign_in_only_page_passes(self):
         self.assertEqual(cp.check_portal(portal(), {"apps": [APP]}, I18N["en"]), [])
 
-    def test_card_must_open_a_new_tab(self):
-        errors = cp.check_portal(portal(target=False), {"apps": [APP]}, I18N["en"])
-        self.assertTrue(any("new tab" in e for e in errors))
+    def test_a_card_fails(self):
+        errors = cp.check_portal(portal('<a class="card" href="https://x.example/">X</a>'), {"apps": [APP]}, I18N["en"])
+        self.assertTrue(any("cards" in e for e in errors))
 
-    def test_missing_app_fails(self):
-        other = {**APP, "key": "burmese"}
-        errors = cp.check_portal(portal(), {"apps": [APP, other]}, {**I18N["en"], "apps_blurb_burmese": {"other": "b"}})
-        self.assertTrue(any("burmese" in e for e in errors))
+    def test_an_app_name_or_blurb_fails(self):
+        for extra in (APP["name"], "blurb en"):
+            errors = cp.check_portal(portal(extra), {"apps": [APP]}, I18N["en"])
+            self.assertTrue(any("shows on the sign-in page" in e for e in errors), extra)
 
-    def test_private_app_is_left_out(self):
-        secret = {**APP, "key": "vault", "name": "Vault", "url": "https://vault.example.com/", "private": True}
-        self.assertEqual(cp.check_portal(portal(), {"apps": [APP, secret]}, I18N["en"]), [])
+    def test_no_sign_in_button_fails(self):
+        errors = cp.check_portal(portal().replace('id="signin"', ""), {"apps": [APP]}, I18N["en"])
+        self.assertTrue(any("sign-in" in e for e in errors))
 
-    def test_private_app_on_the_page_fails(self):
-        secret = {**APP, "key": "vault", "name": "Vault", "url": "https://vault.example.com/", "private": True}
-        html = portal() + '<a class="card" href="https://vault.example.com/" target="_blank" rel="noopener" id="vault">Vault</a>'
-        errors = cp.check_portal(html, {"apps": [APP, secret]}, I18N["en"])
-        self.assertTrue(any("private app shows" in e for e in errors))
-
-    def test_root_relative_icon_fails(self):
-        errors = cp.check_portal(portal(icon="/images/apps/mandarin.webp"), {"apps": [APP]}, I18N["en"])
+    def test_root_relative_url_fails(self):
+        errors = cp.check_portal(portal('<img src="/x.png">'), {"apps": [APP]}, I18N["en"])
         self.assertTrue(any("root-relative" in e for e in errors))
 
 
