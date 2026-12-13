@@ -106,6 +106,9 @@ def check_rendered(public: Path, directory: Path = I18N) -> list[str]:
         }
         for page in pages_for(public, lang):
             body = html.unescape(page.read_text(encoding="utf-8"))
+            # /resume-full/ keeps the résumé itself in English on every page
+            # (tools/resume/sync.py marks it lang="en"); check only the rest.
+            body = re.sub(r'<div class="?resume"? lang="?en"?>.*?</article>', "", body, flags=re.S)
             for key, english in suspects.items():
                 if english in body:
                     rel = page.relative_to(public).as_posix()

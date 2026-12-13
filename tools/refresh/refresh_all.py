@@ -75,6 +75,10 @@ STEPS = [
      ["data/courses.json", "static/courses", "content/courses", "static/sitemap-courses.xml"],
      lambda: None if (pathlib.Path.home() / "projects/learn").is_dir()
      else "~/projects/learn is not on this machine"),
+    ("resume", ["python3", "tools/resume/sync.py"],
+     ["content/resume-full.md"] + [f"content/resume-full.{l}.md" for l in "zh es pt fr de it ja ko".split()],
+     lambda: None if (pathlib.Path.home() / "projects/job-finder/resume/resume.json").is_file()
+     else "~/projects/job-finder is not on this machine"),
     ("instagram", ["python3", "tools/refresh/instagram.py"], [],  # commits in its own repo
      lambda: None if instagram.archive_root()
      else "the instagram-archive project is not on this machine"),

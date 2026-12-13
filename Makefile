@@ -95,6 +95,9 @@ test-learn-links: ## Tests for the /learn/ link checker, its offline check of da
 	python3 tools/learn-links/check_learn_links.py --offline
 	python3 tools/learn-links/path_pages.py --check
 
+resume-sync: ## Rewrite /resume-full/ in all nine languages from ~/projects/job-finder/resume/resume.json
+	python3 tools/resume/sync.py
+
 learn-pages: ## Regenerate content/learn/<path>.<lang>.md (one page per /learn/ path) from data/learn.json
 	python3 tools/learn-links/path_pages.py
 
@@ -320,4 +323,4 @@ tf-validate: ## terraform fmt -check and validate, both stacks (as CI does)
 help: ## List every target
 	@awk 'BEGIN {FS = ":.*## "} /^[a-z0-9-]+:.*## / {printf "  \033[1m%-22s\033[0m %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-.PHONY: lint test-ci test-drafts-extract test-ig-carousel test-newsletter test-subscriptions media-posters notes-strip check-post-links links-rescue test-movies apps-icon test-apps test-profiles learn-pages social-kit social-post devto-preview devto-push test-social help dev build verify generate-posts music-refresh test-music movies-refresh ai-refresh ai-i18n ai-digest test-ai test-ai-page github-refresh test-github test-tools media-deps media-stage media-publish media-release media-sync media-audit media-status media-watch-install media-watch-uninstall media-watch-status test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs check-repo-links check-learn-links courses-sync check-course-links images-optimize images-rescue images-selfhost tf-init tf-plan tf-validate guides-pdf
+.PHONY: resume-sync lint test-ci test-drafts-extract test-ig-carousel test-newsletter test-subscriptions media-posters notes-strip check-post-links links-rescue test-movies apps-icon test-apps test-profiles learn-pages social-kit social-post devto-preview devto-push test-social help dev build verify generate-posts music-refresh test-music movies-refresh ai-refresh ai-i18n ai-digest test-ai test-ai-page github-refresh test-github test-tools media-deps media-stage media-publish media-release media-sync media-audit media-status media-watch-install media-watch-uninstall media-watch-status test-media test-layout test-link-check test-learn-links test-courses test-indexnow test-site-check test-image-rescue test-i18n test-docs check-repo-links check-learn-links courses-sync check-course-links images-optimize images-rescue images-selfhost tf-init tf-plan tf-validate guides-pdf
