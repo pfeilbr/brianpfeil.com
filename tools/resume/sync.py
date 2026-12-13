@@ -30,7 +30,7 @@ LANGS = ["en", "zh", "es", "pt", "fr", "de", "it", "ja", "ko"]
 T = {
     "en": dict(title="Résumé", experience="Experience", skills="Skills",
                recognition="Recognition", projects="Projects", education="Education",
-               present="Present", contact="Get in touch", note="",
+               present="Current", contact="Get in touch", note="",
                months="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec",
                desc="Résumé of Brian Pfeil, {label}: experience, skills, recognition and education."),
     "zh": dict(title="完整履历", experience="工作经历", skills="技能",
@@ -190,6 +190,18 @@ def body(r, lang):
     return "\n".join(out) + "\n"
 
 
+# What the site shows differently from the job-finder master (B, 2026-12-13):
+# the headline is only its first part ("Principal Cloud Architect", without
+# "· AWS Serverless Specialist"), and the latest role has no end date, so it
+# and Merck read "Current". The master stays as it is for applications.
+def site_view(r):
+    r = json.loads(json.dumps(r))
+    r["basics"]["label"] = r["basics"]["label"].split(" · ")[0]
+    if r.get("work"):
+        r["work"][0]["endDate"] = ""
+    return r
+
+
 def page(r, lang):
     t = T[lang]
     desc = t["desc"].format(label=r["basics"]["label"])
@@ -214,7 +226,7 @@ def main():
     ap.add_argument("--src", type=pathlib.Path, default=DEFAULT_SRC)
     ap.add_argument("--check", action="store_true", help="exit 1 if a page is stale")
     a = ap.parse_args()
-    r = json.loads(a.src.read_text())
+    r = site_view(json.loads(a.src.read_text()))
     stale = []
     for lang in LANGS:
         path = ROOT / "content" / ("resume-full.md" if lang == "en" else f"resume-full.{lang}.md")
