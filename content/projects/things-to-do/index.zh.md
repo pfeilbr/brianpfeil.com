@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "二十四座城市的游玩指南，汇总成一张可排序、可搜索的表格。"
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 单页应用，纯客户端运行，无需构建步骤。
 
-[打开使用](https://things-to-do.brianpfeil.com/)
+[打开使用](https://outings.brianpfeil.com/)

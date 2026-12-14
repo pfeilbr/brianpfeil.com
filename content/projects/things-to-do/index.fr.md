@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "Vingt-quatre guides de ville dans un seul tableau triable et consultable."
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ Choisissez une ville dans la liste déroulante et découvrez quoi y faire, dans 
 
 Une seule page, entièrement côté client, sans étape de build.
 
-[Ouvrir](https://things-to-do.brianpfeil.com/)
+[Ouvrir](https://outings.brianpfeil.com/)

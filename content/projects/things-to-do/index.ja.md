@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "24 都市のガイドを、並べ替えも検索もできる 1 つの表にまとめました。"
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 シングルページ、完全クライアントサイド、ビルド不要。
 
-[開く](https://things-to-do.brianpfeil.com/)
+[開く](https://outings.brianpfeil.com/)

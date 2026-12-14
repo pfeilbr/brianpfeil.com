@@ -29,7 +29,7 @@ truncated = true
 
 A single-page, fully client-side web app — pick a city from the dropdown, get things to do in one sortable, searchable table. Ships with twenty-six guides: **Philly (Willow Grove) · Forest Hills · NYC · Brooklyn · Queens · Flushing · Ithaca (Cornell) · Verona · Atlantic City · Baltimore · Washington DC · Pittsburgh · Richmond · Stamford · Boston · Virginia Beach · Buffalo · Cleveland · Raleigh-Durham · Chicago · Toronto · Nashville · Los Angeles · San Francisco · Seattle · San Diego**.
 
-**Live site:** https://things-to-do.brianpfeil.com (private: owner sign-in only)
+**Live site:** https://outings.brianpfeil.com (private: owner sign-in only)
 
 ## Features
 

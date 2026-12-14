@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "Twenty-four city guides in one sortable, searchable table."
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -12,4 +12,4 @@ Pick a city from the dropdown and get things to do in one sortable, searchable t
 
 Single-page, fully client-side, no build step.
 
-[Open it](https://things-to-do.brianpfeil.com/)
+[Open it](https://outings.brianpfeil.com/)

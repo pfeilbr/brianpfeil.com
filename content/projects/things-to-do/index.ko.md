@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "도시 가이드 24개를 정렬·검색 가능한 표 하나에 담았습니다."
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 단일 페이지, 전부 클라이언트에서 동작, 빌드 단계 없음.
 
-[열어 보기](https://things-to-do.brianpfeil.com/)
+[열어 보기](https://outings.brianpfeil.com/)

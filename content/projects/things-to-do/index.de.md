@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "Vierundzwanzig Städteführer in einer sortier- und durchsuchbaren Tabelle."
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ Eine Stadt aus dem Dropdown wählen und bekommen, was man dort unternehmen kann 
 
 Eine einzige Seite, komplett clientseitig, ohne Build-Schritt.
 
-[Öffnen](https://things-to-do.brianpfeil.com/)
+[Öffnen](https://outings.brianpfeil.com/)

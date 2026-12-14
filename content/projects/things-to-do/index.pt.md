@@ -1,5 +1,5 @@
 +++
-title = "Things To Do"
+title = "Outings"
 description = "Vinte e quatro guias de cidades numa única tabela ordenável e pesquisável."
 date = 2026-07-19T00:00:00Z
 draft = false
@@ -11,4 +11,4 @@ Escolha uma cidade na lista e receba o que fazer por lá numa única tabela orde
 
 Página única, totalmente client-side, sem etapa de build.
 
-[Abrir](https://things-to-do.brianpfeil.com/)
+[Abrir](https://outings.brianpfeil.com/)
