@@ -11,4 +11,4 @@ Eine Stadt aus dem Dropdown wählen und bekommen, was man dort unternehmen kann 
 
 Eine einzige Seite, komplett clientseitig, ohne Build-Schritt.
 
-[Öffnen](https://pfeilbr.github.io/things-to-do/) · [Quellcode](https://github.com/pfeilbr/things-to-do)
+[Öffnen](https://things-to-do.brianpfeil.com/)

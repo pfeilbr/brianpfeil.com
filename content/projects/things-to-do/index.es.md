@@ -11,4 +11,4 @@ Elige una ciudad en el desplegable y obtén cosas que hacer en una sola tabla or
 
 De una sola página, íntegramente del lado del cliente, sin paso de compilación.
 
-[Abrir](https://pfeilbr.github.io/things-to-do/) · [Código](https://github.com/pfeilbr/things-to-do)
+[Abrir](https://things-to-do.brianpfeil.com/)

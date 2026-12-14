@@ -11,4 +11,4 @@ Scegli una città dal menu a tendina e trovi le cose da fare in un'unica tabella
 
 Pagina singola, tutto lato client, nessuna fase di build.
 
-[Aprila](https://pfeilbr.github.io/things-to-do/) · [Codice sorgente](https://github.com/pfeilbr/things-to-do)
+[Aprila](https://things-to-do.brianpfeil.com/)

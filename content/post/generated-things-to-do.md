@@ -26,11 +26,10 @@ truncated = true
 </div>
 
 
-[![CI](https://github.com/pfeilbr/things-to-do/actions/workflows/ci.yml/badge.svg)](https://github.com/pfeilbr/things-to-do/actions/workflows/ci.yml) [![Deploy](https://github.com/pfeilbr/things-to-do/actions/workflows/pages.yml/badge.svg)](https://github.com/pfeilbr/things-to-do/actions/workflows/pages.yml) [![Timetables](https://github.com/pfeilbr/things-to-do/actions/workflows/transit.yml/badge.svg)](https://github.com/pfeilbr/things-to-do/actions/workflows/transit.yml)
 
 A single-page, fully client-side web app — pick a city from the dropdown, get things to do in one sortable, searchable table. Ships with twenty-six guides: **Philly (Willow Grove) · Forest Hills · NYC · Brooklyn · Queens · Flushing · Ithaca (Cornell) · Verona · Atlantic City · Baltimore · Washington DC · Pittsburgh · Richmond · Stamford · Boston · Virginia Beach · Buffalo · Cleveland · Raleigh-Durham · Chicago · Toronto · Nashville · Los Angeles · San Francisco · Seattle · San Diego**.
 
-**Live site:** https://pfeilbr.github.io/things-to-do/
+**Live site:** https://things-to-do.brianpfeil.com (private: owner sign-in only)
 
 ## Features
 
@@ -93,7 +92,7 @@ The data files are fetched at runtime, so the page doesn't work over `file://`. 
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000. Pushes to `main` deploy automatically via GitHub Pages.
+Then open http://localhost:8000. Pushes to `main` deploy automatically to S3 + CloudFront.
 
 Tests use only node and Python builtins:
 
@@ -113,6 +112,6 @@ python3 -m unittest discover -s tests/scripts
 - **Deploy** — every push to `main` that touches a served file runs `.github/workflows/pages.yml`. It runs the schema and unit suites first, publishes only what the site serves (no `tests/`, `scripts/`, dotfiles or Markdown), then waits until the live site answers with the new `BUILD` stamp and checks that every file the service worker precaches returns 200. A deploy that serves the old page fails.
 - **Release stamp** — bump `const BUILD` in `index.html` on every deploy. Open pages compare it against a `no-store` fetch of themselves and reload when it changes.
 - **Monitoring** — CI runs weekly (Monday 11:00 UTC). It catches dated data going stale, a timetable refresh that stopped landing, and a live site that drifted from `main`.
-- **Rollback** — every change ships as one commit: `git revert <sha> && git push` undoes it and redeploys within a few minutes. The only setting outside git is the Pages source (GitHub Actions); see `CLAUDE.md` for the one-line command to switch it back to branch builds.
+- **Rollback** — every change ships as one commit: `git revert <sha> && git push` undoes it and redeploys within a few minutes.
 - **Offline copies** — after any change to `sw.js`, bump its `CACHE` name so installed copies replace their cache.
 

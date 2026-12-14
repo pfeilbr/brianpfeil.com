@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 シングルページ、完全クライアントサイド、ビルド不要。
 
-[開く](https://pfeilbr.github.io/things-to-do/) · [ソースコード](https://github.com/pfeilbr/things-to-do)
+[開く](https://things-to-do.brianpfeil.com/)

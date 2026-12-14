@@ -11,4 +11,4 @@ Escolha uma cidade na lista e receba o que fazer por lá numa única tabela orde
 
 Página única, totalmente client-side, sem etapa de build.
 
-[Abrir](https://pfeilbr.github.io/things-to-do/) · [Código-fonte](https://github.com/pfeilbr/things-to-do)
+[Abrir](https://things-to-do.brianpfeil.com/)

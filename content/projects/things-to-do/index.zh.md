@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 单页应用，纯客户端运行，无需构建步骤。
 
-[打开使用](https://pfeilbr.github.io/things-to-do/) · [源代码](https://github.com/pfeilbr/things-to-do)
+[打开使用](https://things-to-do.brianpfeil.com/)

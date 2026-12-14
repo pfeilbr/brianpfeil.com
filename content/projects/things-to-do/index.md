@@ -12,4 +12,4 @@ Pick a city from the dropdown and get things to do in one sortable, searchable t
 
 Single-page, fully client-side, no build step.
 
-[Open it](https://pfeilbr.github.io/things-to-do/) · [Source](https://github.com/pfeilbr/things-to-do)
+[Open it](https://things-to-do.brianpfeil.com/)

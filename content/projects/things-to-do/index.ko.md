@@ -11,4 +11,4 @@ repo = "pfeilbr/things-to-do"
 
 단일 페이지, 전부 클라이언트에서 동작, 빌드 단계 없음.
 
-[열어 보기](https://pfeilbr.github.io/things-to-do/) · [소스](https://github.com/pfeilbr/things-to-do)
+[열어 보기](https://things-to-do.brianpfeil.com/)

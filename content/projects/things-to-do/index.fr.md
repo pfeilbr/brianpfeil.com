@@ -11,4 +11,4 @@ Choisissez une ville dans la liste déroulante et découvrez quoi y faire, dans 
 
 Une seule page, entièrement côté client, sans étape de build.
 
-[Ouvrir](https://pfeilbr.github.io/things-to-do/) · [Code source](https://github.com/pfeilbr/things-to-do)
+[Ouvrir](https://things-to-do.brianpfeil.com/)
