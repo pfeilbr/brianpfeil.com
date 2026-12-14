@@ -1,7 +1,7 @@
 {
  "user": "pfeilbr",
- "updated": "2026-12-13",
- "count": 414,
+ "updated": "2026-12-14",
+ "count": 413,
  "areas": [
   {
    "key": "games",
@@ -238,7 +238,6 @@
     "azure-static-website-hosting-in-blob-storage",
     "react-native-ios-split-screen",
     "angular-browserify-app-template",
-    "xiaoling-lindsey-zhou-website",
     "pocono-lake-house-2026",
     "gh-pages-static-site-test-01"
    ]
@@ -4228,7 +4227,7 @@
    "kind": "project",
    "stars": 0,
    "created": "2026-02-16",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "readme": "Personal site built with Hugo, in nine languages: English at the root, and zh es pt fr de it ja ko under //. Posts are English-only; pages, layouts and UI strings are translated. For working on it with an AI agent, CLAUDE.md holds the conventions and the gotchas that have bitten before, and opens with where current work stands. Hugo Extended 0.166.0 — the version CI is pinned to. A different local version can build fine and still fail to deploy. Go 1.25+ — only for generating posts from GitHub repos Python 3.11+ and ffmpeg — only for the media page Terraform 1.10+ and the AWS CLI — only for…",
    "post": false,
    "homepage": "https://brianpfeil.com/"
@@ -10596,7 +10595,7 @@
    "kind": "project",
    "stars": 0,
    "created": "2026-07-19",
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-13",
    "readme": "A single-page, fully client-side web app — pick a city from the dropdown, get things to do in one sortable, searchable table. Ships with twenty-six guides: Philly (Willow Grove) · Forest Hills · NYC · Brooklyn · Queens · Flushing · Ithaca (Cornell) · Verona · Atlantic City · Baltimore · Washington DC · Pittsburgh · Richmond · Stamford · Boston · Virginia Beach · Buffalo · Cleveland · Raleigh-Durham · Chicago · Toronto · Nashville · Los Angeles · San Francisco · Seattle · San Diego. Live site: https://pfeilbr.github.io/things-to-do/ City switcher — a region-grouped dropdown in the app bar…",
    "post": true
   },
@@ -11190,39 +11189,6 @@
    "readme": "Content for website. Hosted using GitHub Pages",
    "post": false,
    "homepage": "http://wyattpfeil.com"
-  },
-  {
-   "name": "xiaoling-lindsey-zhou-website",
-   "desc": "Link-in-bio page for Lindsey (Xiaoling) Zhou",
-   "lang": "HTML",
-   "langs": [
-    [
-     "HTML",
-     39
-    ],
-    [
-     "JavaScript",
-     30
-    ],
-    [
-     "CSS",
-     26
-    ],
-    [
-     "Python",
-     4
-    ]
-   ],
-   "areas": [
-    "web"
-   ],
-   "tags": [],
-   "kind": "project",
-   "stars": 0,
-   "created": "2026-09-01",
-   "pushed": "2026-09-02",
-   "readme": "A small, fast, dependency-free link-in-bio page for Lindsey (Xiaoling) Zhou, hosted on GitHub Pages. Live: https://lindseyzhou.com/ No build step, no framework, no external JS. The only network dependency is Google Fonts (Fraunces + Inter), and the page degrades to system fonts if that fails. LinkedIn — in/xiaolingzhou X (Twitter) — @lindsey7926 Instagram — @lindsey.zhou Facebook — lingling.zhou.96 WeChat — ACL-beauty (tap to copy; WeChat has no profile URL scheme) Responsive down to ~320px, laid out with fluid clamp() type Light + dark themes: follows the OS by default, overridable with the…",
-   "post": false
   },
   {
    "name": "youtube-api-playground",
