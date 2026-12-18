@@ -375,6 +375,17 @@ touching a template:
   removing any app, run `make apps-portal-sync` (it proves owner/other/anon
   access each time). The check fails if any app's name, host or blurb
   appears in the page.
+- **/mixer/** (B, 2026-12-18: "take songs from my YouTube music account ... clips ... stitch them
+  together ... crossfade"): a static app, `static/mixer/` (plain ES modules, English only like B's other
+  apps, listed on /apps/ as `mixer`). **Editor**: audio files or a Chrome *tab capture* (getDisplayMedia →
+  raw PCM via an AudioWorklet, so a YouTube Music tab can be recorded) → clips cut on a waveform →
+  equal-power crossfades, loudness match, normalize → rendered with OfflineAudioContext → WAV, or MP3 by the
+  vendored lamejs (LGPL, `vendor/`, loaded only on MP3 export). Sources and the project live in the
+  browser's IndexedDB. **Live mix**: YouTube / YouTube Music links (+ start/end) played by two IFrame
+  players whose volumes cross-fade; the next one is pre-warmed at volume 0; share links carry the list in
+  `#live=`. No audio is ever downloaded from YouTube (that is the point of the two modes). Pure logic is in
+  `mix.js` / `live.js` exports, tested by `make test-mixer` (verify and CI). An app hosted on this site is
+  matched by its path, not its host, in the apps-portal check.
 - **/movies/:** append `{"title", "year"}` (or `"imdb"`) to
   `data/movies.json` and run `make movies-refresh`; check the new title in its
   output, since a year match can pick a same-year namesake. Synopses, titles

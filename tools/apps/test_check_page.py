@@ -83,6 +83,13 @@ class PortalTest(unittest.TestCase):
             errors = cp.check_portal(portal(extra), {"apps": [APP]}, I18N["en"])
             self.assertTrue(any("shows on the sign-in page" in e for e in errors), extra)
 
+    def test_an_app_on_this_site_is_matched_by_its_path(self):
+        app = {"key": "mixer", "name": "Mixer", "url": "https://brianpfeil.com/mixer/"}
+        i18n = {**I18N["en"], "apps_blurb_mixer": {"other": "mixer blurb"}}
+        self.assertEqual(cp.check_portal(portal("brianpfeil.com"), {"apps": [app]}, i18n), [])
+        errors = cp.check_portal(portal("https://brianpfeil.com/mixer/"), {"apps": [app]}, i18n)
+        self.assertTrue(any("shows on the sign-in page" in e for e in errors))
+
     def test_no_sign_in_button_fails(self):
         errors = cp.check_portal(portal().replace('id="signin"', ""), {"apps": [APP]}, I18N["en"])
         self.assertTrue(any("sign-in" in e for e in errors))

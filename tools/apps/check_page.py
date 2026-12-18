@@ -30,6 +30,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 LANGS = ("en", "zh", "es", "pt", "fr", "de", "it", "ja", "ko")
+SITE_HOST = "brianpfeil.com"
 KEY = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -88,6 +89,8 @@ def check_portal(html: str, data: dict, i18n: dict) -> list[str]:
         errors.append("has app cards; the page must be sign-in only")
     for a in data["apps"]:
         host = re.sub(r"^https://([^/]+).*$", r"\1", a["url"])
+        if host == SITE_HOST:  # an app on this site (/mixer/): the page names the site anyway, so its path is the giveaway
+            host = re.sub(r"^https://", "", a["url"]).rstrip("/")
         blurb = i18n.get(f"apps_blurb_{a['key']}", {}).get("other", "")
         if host in html or html_escape(a["name"]) in html or (blurb and html_escape(blurb) in html):
             errors.append(f"{a['key']}: shows on the sign-in page")
