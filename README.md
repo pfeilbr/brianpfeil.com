@@ -164,6 +164,7 @@ See [`tools/instagram-media/README.md`](tools/instagram-media/README.md).
 | `make test-music` | Tests for the music page's playlist refresher |
 | `make test-subscriptions` | Tests for the YouTube and Twitch subscription refreshers |
 | `make test-apps` | Tests for the `/apps/` check, and a check of `data/apps.json` (verify also checks the built page and the `/apps/<key>/` short links) |
+| `make test-mixer` | Tests for `/mixer/` (clip layout, crossfade curves, WAV encoding, YouTube link parsing and share links; node) |
 | `make test-mtb` | Tests for the `/mountain-biking/` builder and its data check, and a check of `data/mtb.json` (strings in all nine languages; fails on a preview build) |
 | `make test-food` | Tests for the `/food/` publisher, and a check of `data/food.json` |
 | `make test-profiles` | Tests for the social-profile check (`tools/profiles/`) and the TikTok handle switch (`tiktok_handle.py`, run daily by `tiktok-handle.yml`); verify also checks every profile is linked on `/about/`, the home hero, the `sameAs` and the footer in all nine languages |
