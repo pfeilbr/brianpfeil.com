@@ -1,6 +1,7 @@
 name: Music refresh
 
-# Rewrites data/music.yaml (the /music/ page) every Thursday and deploys it.
+# Rewrites data/music.yaml (the /music/ page) and data/music_tracks.json
+# (the track lists /mixer/ picks from) every Thursday and deploys them.
 # The refresher reads only public YouTube data, so no secret is needed. A new
 # public playlist on @pfeilbr is added only if its embed reports OK with this
 # site as the referer -- what a visitor's browser gets -- and one that stops
@@ -39,7 +40,7 @@ jobs:
       - name: Anything new?
         id: diff
         run: |
-          if git diff --quiet -- data/music.yaml; then
+          if git diff --quiet -- data/music.yaml data/music_tracks.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"; echo "nothing new; skipping the build"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -71,7 +72,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/music.yaml
+          git add data/music.yaml data/music_tracks.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0

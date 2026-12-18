@@ -22,8 +22,51 @@
 <main>
 <!-- ───────────── Editor ───────────── -->
 <section id="editor" role="tabpanel" aria-labelledby="tab-editor">
+  <div class="card" id="picker">
+    <h2>1 · Songs from YouTube Music</h2>
+    <p class="hint">My public and saved playlists (refreshed every week). Pick a song, mark the part you want, and record it: it lands in Sources with that part selected. A private playlist isn't listed; paste a link to one of its songs instead.</p>
+    <div class="row gap">
+      <select id="pk-list" aria-label="Playlist"><option value="*">Loading playlists…</option></select>
+      <input id="pk-q" type="search" placeholder="Filter by song or artist" aria-label="Filter songs">
+      <span id="pk-count" class="muted"></span>
+    </div>
+    <div class="row gap">
+      <input id="pk-url" type="text" class="url" placeholder="…or paste a song or playlist link" aria-label="Song or playlist link">
+      <button id="pk-go" class="btn">Load</button>
+      <span id="pk-msg" class="muted"></span>
+    </div>
+    <div class="pk-wrap">
+      <ol id="pk-tracks" class="tracks"></ol>
+      <div id="pk-rec" class="pk-rec" hidden>
+        <div class="pl on"><div id="yt-rec"></div></div>
+        <p class="now"><b id="pk-now-title"></b><br><span id="pk-now-artist" class="muted"></span></p>
+        <div class="row gap">
+          <label>In <input id="pk-in" class="t" type="text"></label>
+          <button id="pk-set-in" class="btn small" title="Set the in point to where the player is">⇤ now</button>
+          <button id="pk-play-in" class="btn small" title="Play from the in point">▶ in</button>
+        </div>
+        <div class="row gap">
+          <label>Out <input id="pk-out" class="t" type="text"></label>
+          <button id="pk-set-out" class="btn small" title="Set the out point to where the player is">⇥ now</button>
+        </div>
+        <div class="row gap">
+          <button id="pk-rec-range" class="btn primary">● Record in → out</button>
+          <button id="pk-rec-free" class="btn">● Record from here</button>
+        </div>
+        <p id="pk-status" class="muted"></p>
+        <div id="pk-blocked" class="hint warn" hidden>
+          <span id="pk-blocked-why"></span>
+          <a id="pk-open" href="#" target="_blank" rel="noopener">Open it in YouTube Music</a>, then
+          <button id="pk-cap" class="btn small">Capture that tab</button> and press play there.
+        </div>
+        <p class="hint">Recording plays the song in real time. The first time, Chrome asks to share <b>this tab</b> with its audio; that lasts until you stop sharing or close the tab.</p>
+      </div>
+    </div>
+    <div id="pk-helper" class="offscreen" aria-hidden="true"></div>
+  </div>
+
   <div class="card">
-    <h2>1 · Sources</h2>
+    <h2>2 · Sources</h2>
     <p class="hint">Add audio files, or record what another tab plays (for example a song in YouTube Music). Everything stays in this browser.</p>
     <div class="row gap">
       <label class="btn primary">Add audio files<input id="file-in" type="file" accept="audio/*,video/*" multiple hidden></label>
@@ -46,7 +89,7 @@
   </div>
 
   <div class="card">
-    <h2>2 · Mix</h2>
+    <h2>3 · Mix</h2>
     <div class="settings">
       <label>Crossfade <input id="s-xf" type="number" min="0" max="30" step="0.5"> s</label>
       <label>Curve
@@ -75,7 +118,7 @@
   </div>
 
   <div class="card">
-    <h2>3 · Export</h2>
+    <h2>4 · Export</h2>
     <div class="row gap">
       <button id="ex-wav" class="btn" disabled>Download WAV</button>
       <button id="ex-mp3" class="btn" disabled>Download MP3</button>

@@ -1,6 +1,6 @@
 // Live mix: YouTube / YouTube Music links played through two IFrame players,
 // with the volume of one faded into the other. Nothing is downloaded.
-import { $, el, fmt, parseTime, clamp, uid } from "./util.js";
+import { $, el, fmt, parseTime, clamp, uid, loadYouTube } from "./util.js";
 
 const STORE = "mixer-live";
 const S = { rows: [], xf: 6 }; // row: { key, id, start, end, title }
@@ -150,18 +150,9 @@ function changed() {
 
 /* ───────── engine ───────── */
 
-function loadApi() {
-  return new Promise((res, rej) => {
-    if (window.YT?.Player) return res();
-    const prev = window.onYouTubeIframeAPIReady;
-    window.onYouTubeIframeAPIReady = () => { prev?.(); res(); };
-    document.head.append(el("script", { src: "https://www.youtube.com/iframe_api", onerror: () => rej(new Error("YouTube's player didn't load (blocked by an extension or network?)")) }));
-  });
-}
-
 async function ensurePlayers() {
   if (P.length) return;
-  await loadApi();
+  await loadYouTube();
   const make = (elId, n) => new Promise((res) => {
     const p = new YT.Player(elId, {
       width: 356, height: 200,
@@ -354,6 +345,12 @@ function finish() {
   $("#lv-play").textContent = "▶ Play";
   highlight();
   status("");
+}
+
+/** Add songs from elsewhere (the playlist picker). rows: [{ id, title, start?, end? }] */
+export function addToLive(rows) {
+  initLive();
+  addRows(rows.map((r) => ({ id: r.id, start: r.start || 0, end: r.end ?? null, title: r.title || "" })));
 }
 
 /* ───────── wiring ───────── */

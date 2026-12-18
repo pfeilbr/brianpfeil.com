@@ -58,7 +58,7 @@ def gh_token():
 # name, command, files it owns, why it might be skipped (None = always runs)
 STEPS = [
     ("music", ["python3", "tools/music/refresh.py"],
-     ["data/music.yaml"], None),
+     ["data/music.yaml", "data/music_tracks.json"], None),
     ("twitch", ["python3", "tools/subscriptions/twitch.py"],
      ["data/twitch.yaml"], None),
     ("youtube", ["python3", "tools/subscriptions/youtube.py"],

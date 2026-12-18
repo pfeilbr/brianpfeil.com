@@ -279,7 +279,7 @@ touching a template:
 
 | Page | Data | Layout |
 | --- | --- | --- |
-| `/music/` | `data/music.yaml` (`make music-refresh`) | `layouts/_default/music.html` |
+| `/music/` | `data/music.yaml` (`make music-refresh`; also writes `data/music_tracks.json` for `/mixer/`) | `layouts/_default/music.html` |
 | `/subscriptions/` | `data/subscriptions.yaml`, `data/twitch.yaml` | `layouts/_default/subscriptions.html` |
 | `/media/` | `data/media.yaml`, `data/photos.yaml` (both generated) | `layouts/_default/media.html` |
 | `/movies/` | `data/movies.json` (`make movies-refresh`) | `layouts/_default/movies.html` |
@@ -383,7 +383,18 @@ touching a template:
   vendored lamejs (LGPL, `vendor/`, loaded only on MP3 export). Sources and the project live in the
   browser's IndexedDB. **Live mix**: YouTube / YouTube Music links (+ start/end) played by two IFrame
   players whose volumes cross-fade; the next one is pre-warmed at volume 0; share links carry the list in
-  `#live=`. No audio is ever downloaded from YouTube (that is the point of the two modes). Pure logic is in
+  `#live=`. **Songs from YouTube Music** (B, 2026-12-18: "pick songs ... by loading my existing YouTube music
+  playlists"): the Editor's first card lists every public playlist on @pfeilbr and every saved one from
+  `data/music_tracks.json` (written by `make music-refresh` / the Thursday Action, no sign-in; private
+  playlists can't be listed, so a pasted song or playlist link covers them). A picked song plays in an
+  embedded player; "Record in → out" records **this tab** (getDisplayMedia `preferCurrentTab`, asked once)
+  with 1.5 s either side and lands in Sources with in..out selected. A song YouTube won't embed (from a
+  datacenter IP, all of them) falls back to "open in YouTube Music, capture that tab". The track file is
+  not filtered by embeddability, and keeps every playlist already on /music/ even when the channel's
+  Playlists tab answers short; it has its own vanish guard, so a run where music.yaml is refused (embeds
+  blocked from some networks) still refreshes it. Test tab capture headed under `xvfb-run` with
+  `--auto-accept-this-tab-capture` (headless Chromium has no getDisplayMedia; `--use-fake-ui-for-media-stream`
+  breaks it). No audio is ever downloaded from YouTube (that is the point of the two modes). Pure logic is in
   `mix.js` / `live.js` exports, tested by `make test-mixer` (verify and CI). An app hosted on this site is
   matched by its path, not its host, in the apps-portal check.
 - **/movies/:** append `{"title", "year"}` (or `"imdb"`) to

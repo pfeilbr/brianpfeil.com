@@ -52,6 +52,35 @@ class Parsing(unittest.TestCase):
         self.assertEqual(refresh.artists_of(item("v", [{"text": "Nas - Topic"}])["musicResponsiveListItemRenderer"]),
                          ["Nas"])
 
+    def test_track_rows_carry_title_artists_and_length(self):
+        a = item("v1", [artist_run("Drake"), {"text": " & "}, artist_run("21 Savage")])
+        a["musicResponsiveListItemRenderer"]["fixedColumns"] = [
+            {"musicResponsiveListItemFixedColumnRenderer": {"text": {"runs": [{"text": "3:16"}]}}}]
+        b = item("v2", [{"text": "Nas - Topic"}])
+        self.assertEqual(refresh.track_rows({"x": [a, b]}),
+                         [["v1", "song", "Drake, 21 Savage", 196], ["v2", "song", "Nas", None]])
+
+    def test_tracks_vanished_share(self):
+        old = refresh.tracks_json([{"id": i, "title": i, "rows": []} for i in ("A", "B", "C", "D")], [])
+        new = refresh.tracks_json([{"id": i, "title": i, "rows": []} for i in ("A", "B", "C")], [])
+        self.assertEqual(refresh.tracks_vanished(old, new), 0.25)
+        self.assertEqual(refresh.tracks_vanished("", new), 0.0)
+
+    def test_seconds(self):
+        self.assertEqual(refresh.seconds("3:16"), 196)
+        self.assertEqual(refresh.seconds("1:02:03"), 3723)
+        self.assertIsNone(refresh.seconds("live"))
+        self.assertIsNone(refresh.seconds(None))
+
+    def test_tracks_json_is_one_playlist_per_line_and_valid(self):
+        mine = [{"id": "PL1", "title": "gym 💪", "by": "me", "rows": [["v1", "song", "A", 60]]}]
+        saved = [{"id": "PL2", "title": "jazz", "by": "Someone", "rows": []}]
+        out = refresh.tracks_json(mine, saved)
+        self.assertEqual(len(out.strip().splitlines()), 4)
+        d = json.loads(out)
+        self.assertEqual(d["playlists"][0], {"id": "PL1", "title": "gym 💪", "kind": "mine", "tracks": [["v1", "song", "A", 60]]})
+        self.assertEqual(d["playlists"][1]["by"], "Someone")
+
     def test_header(self):
         data = {"h": {"musicResponsiveHeaderRenderer": {
             "title": {"runs": [{"text": "Jazzhop Studies"}]},

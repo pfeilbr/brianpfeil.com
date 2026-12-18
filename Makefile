@@ -138,7 +138,7 @@ refresh: ## Run every content refresher (tools/refresh/refresh_all.py); STEPS=�
 	python3 tools/refresh/refresh_all.py $(STEPS) $(if $(COMMIT),--commit)
 
 # Add a movie to data/movies.json as {"title": …, "year": …} (or "imdb": "tt…"), then run this.
-music-refresh: ## Refresh data/music.yaml from my public YouTube Music playlists
+music-refresh: ## Refresh data/music.yaml (and the track lists /mixer/ reads, data/music_tracks.json) from my public YouTube Music playlists
 	python3 tools/music/refresh.py
 
 test-music: ## Tests for the music page's playlist refresher

@@ -105,7 +105,7 @@ function computePeaks(buffer) {
   return out;
 }
 
-async function addSource(blob, name, id = uid(), sel = null, persist = true) {
+export async function addSource(blob, name, id = uid(), sel = null, persist = true) {
   let buffer;
   try {
     buffer = await ac.decodeAudioData(await blob.arrayBuffer());
@@ -477,7 +477,64 @@ registerProcessor("rec", Rec);`;
 let cap = null;
 let workletReady = null;
 
-async function startCapture() {
+/**
+ * Record the audio tracks of a stream as raw PCM (no lossy re-encode).
+ * Returns { t0 (AudioContext time it started), stop() -> { L, R, frames, sr, t0 } }.
+ */
+export async function recorder(tracks, onLevel = () => {}) {
+  await ac.resume();
+  workletReady ||= ac.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], { type: "text/javascript" })));
+  await workletReady;
+  const node = new AudioWorkletNode(ac, "rec", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2], channelCount: 2, channelCountMode: "explicit" });
+  const input = ac.createMediaStreamSource(new MediaStream(tracks));
+  const sink = ac.createGain();
+  sink.gain.value = 0; // the tab already plays its own sound; this only keeps the recorder running
+  input.connect(node).connect(sink).connect(ac.destination);
+  const c = { l: [], r: [], frames: 0, t0: ac.currentTime };
+  let onflush = null;
+  node.port.onmessage = (e) => {
+    const { l, r, pk, flush } = e.data;
+    c.l.push(l); c.r.push(r); c.frames += l.length;
+    onLevel(pk);
+    if (flush && onflush) onflush();
+  };
+  return {
+    t0: c.t0,
+    async stop() {
+      await new Promise((res) => { onflush = res; node.port.postMessage("flush"); setTimeout(res, 500); });
+      input.disconnect(); node.disconnect(); sink.disconnect();
+      const join = (parts) => { const o = new Float32Array(c.frames); let k = 0; for (const p of parts) { o.set(p.subarray(0, Math.min(p.length, c.frames - k)), k); k += p.length; } return o; };
+      return { L: join(c.l), R: join(c.r), frames: c.frames, sr: ac.sampleRate, t0: c.t0 };
+    },
+  };
+}
+
+export const audioNow = () => ac.currentTime;
+
+/**
+ * Turn a recording into a source: silence trimmed off both ends, stored as WAV.
+ * marks: { a, b } in seconds from the start of the recording, to preselect.
+ */
+export async function addRecording(rec, name, marks = null) {
+  const { L, R, frames, sr } = rec;
+  const loud = (i) => Math.abs(L[i]) > 0.001 || Math.abs(R[i]) > 0.001;
+  let a = 0, b = frames;
+  while (a < b && !loud(a)) a++;
+  while (b > a && !loud(b - 1)) b--;
+  a = Math.max(0, a - Math.floor(sr * 0.05));
+  b = Math.min(frames, b + Math.floor(sr * 0.25));
+  if (b - a < sr) return null;
+  const blob = encodeWav([L.subarray(a, b), R.subarray(a, b)], sr);
+  const len = (b - a) / sr, cut = a / sr;
+  const sel = marks ? { a: clamp(marks.a - cut, 0, len), b: clamp(marks.b - cut, 0, len) } : null;
+  const s = await addSource(blob, name, uid(), sel && sel.b - sel.a > 0.5 ? sel : null);
+  if (s) { changed(); s.els.root.scrollIntoView({ behavior: "smooth", block: "center" }); }
+  return s;
+}
+
+/** Record another tab (the user picks it). name: what to call the result. */
+export async function startCapture(name = null) {
+  if (cap) return;
   if (!navigator.mediaDevices?.getDisplayMedia) return capStatus("This browser can't capture tab audio. Use Chrome or Edge on a computer.");
   let stream;
   try {
@@ -494,21 +551,8 @@ async function startCapture() {
     stream.getTracks().forEach((t) => t.stop());
     return capStatus("No audio came through: pick a tab and leave “Also share tab audio” ticked.");
   }
-  await ac.resume();
-  workletReady ||= ac.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], { type: "text/javascript" })));
-  await workletReady;
-  const node = new AudioWorkletNode(ac, "rec", { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [2], channelCount: 2, channelCountMode: "explicit" });
-  const input = ac.createMediaStreamSource(new MediaStream(tracks));
-  const sink = ac.createGain();
-  sink.gain.value = 0; // the tab already plays its own sound; this only keeps the recorder running
-  input.connect(node).connect(sink).connect(ac.destination);
-  const c = { stream, node, input, sink, l: [], r: [], frames: 0, t0: Date.now() };
-  node.port.onmessage = (e) => {
-    const { l, r, pk, flush } = e.data;
-    c.l.push(l); c.r.push(r); c.frames += l.length;
-    $("#cap-meter i").style.width = `${Math.min(100, pk * 100)}%`;
-    if (flush && c.onflush) c.onflush();
-  };
+  const rec = await recorder(tracks, (pk) => ($("#cap-meter i").style.width = `${Math.min(100, pk * 100)}%`));
+  const c = { stream, rec, name, t0: Date.now() };
   stream.getTracks().forEach((t) => t.addEventListener("ended", () => stopCapture()));
   cap = c;
   const btn = $("#cap-btn");
@@ -516,6 +560,7 @@ async function startCapture() {
   btn.classList.add("rec");
   $("#cap-meter").hidden = false;
   c.timer = setInterval(() => capStatus(`Recording ${fmt((Date.now() - c.t0) / 1000, true)}… press play in the other tab.`), 250);
+  $("#cap-btn").scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 async function stopCapture() {
@@ -523,30 +568,17 @@ async function stopCapture() {
   if (!c) return;
   cap = null;
   clearInterval(c.timer);
-  await new Promise((res) => { c.onflush = res; c.node.port.postMessage("flush"); setTimeout(res, 500); });
+  const rec = await c.rec.stop();
   c.stream.getTracks().forEach((t) => t.stop());
-  c.input.disconnect(); c.node.disconnect(); c.sink.disconnect();
   const btn = $("#cap-btn");
   btn.textContent = "● Capture tab audio";
   btn.classList.remove("rec");
   $("#cap-meter").hidden = true;
-  const sr = ac.sampleRate;
-  const join = (parts) => { const o = new Float32Array(c.frames); let k = 0; for (const p of parts) { o.set(p, k); k += p.length; } return o; };
-  const L = join(c.l), R = join(c.r);
-  // Trim the silence before you pressed play and after the song stopped.
-  const loud = (i) => Math.abs(L[i]) > 0.001 || Math.abs(R[i]) > 0.001;
-  let a = 0, b = c.frames;
-  while (a < b && !loud(a)) a++;
-  while (b > a && !loud(b - 1)) b--;
-  a = Math.max(0, a - Math.floor(sr * 0.05));
-  b = Math.min(c.frames, b + Math.floor(sr * 0.25));
-  if (b - a < sr) return capStatus("Nothing was recorded: no sound reached the capture. Was the tab playing?");
-  const blob = encodeWav([L.subarray(a, b), R.subarray(a, b)], sr);
   const when = new Date();
-  const name = `Tab capture ${when.toLocaleDateString()} ${when.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
+  const name = c.name || `Tab capture ${when.toLocaleDateString()} ${when.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
   capStatus("Saving…");
-  const s = await addSource(blob, name);
-  if (s) capStatus(`Captured ${fmt(s.buffer.duration, true)}. Rename it with ✎.`);
+  const s = await addRecording(rec, name);
+  capStatus(s ? `Captured ${fmt(s.buffer.duration, true)}.${c.name ? "" : " Rename it with ✎."}` : "Nothing was recorded: no sound reached the capture. Was the tab playing?");
 }
 
 function capStatus(t) { $("#cap-status").textContent = t; }

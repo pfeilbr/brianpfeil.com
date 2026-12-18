@@ -46,3 +46,14 @@ export function download(blob, name) {
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 export const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 export const uid = () => (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2));
+
+/** The YouTube IFrame API, loaded once. */
+let ytLoading = null;
+export function loadYouTube() {
+  if (window.YT?.Player) return Promise.resolve();
+  return (ytLoading ||= new Promise((res, rej) => {
+    const prev = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => { prev?.(); res(); };
+    document.head.append(el("script", { src: "https://www.youtube.com/iframe_api", onerror: () => { ytLoading = null; rej(new Error("YouTube's player didn't load (blocked by an extension or network?)")); } }));
+  }));
+}
