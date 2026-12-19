@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixer: clips, crossfades and live mixes</title>
+<meta name="description" content="Cut clips from songs, crossfade them into one mix and export WAV or MP3, all in the browser. Or play a crossfaded mix of YouTube and YouTube Music links.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/apps/">← apps</a>
+  <h1>Mixer</h1>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-editor" aria-controls="editor" aria-selected="true">Editor <small>files → WAV/MP3</small></button>
+    <button role="tab" id="tab-live" aria-controls="live" aria-selected="false">Live mix <small>YouTube links</small></button>
+  </nav>
+</header>
+
+<main>
+<!-- ───────────── Editor ───────────── -->
+<section id="editor" role="tabpanel" aria-labelledby="tab-editor">
+  <div class="card" id="picker">
+    <h2>1 · Songs from YouTube Music</h2>
+    <p class="hint">My public and saved playlists (refreshed every week). Pick a song, mark the part you want, and record it: it lands in Sources with that part selected. A private playlist isn't listed; paste a link to one of its songs instead.</p>
+    <div class="row gap">
+      <select id="pk-list" aria-label="Playlist"><option value="*">Loading playlists…</option></select>
+      <input id="pk-q" type="search" placeholder="Filter by song or artist" aria-label="Filter songs">
+      <span id="pk-count" class="muted"></span>
+    </div>
+    <div class="row gap">
+      <input id="pk-url" type="text" class="url" placeholder="…or paste a song or playlist link" aria-label="Song or playlist link">
+      <button id="pk-go" class="btn">Load</button>
+      <span id="pk-msg" class="muted"></span>
+    </div>
+    <div class="pk-wrap">
+      <ol id="pk-tracks" class="tracks"></ol>
+      <div id="pk-rec" class="pk-rec" hidden>
+        <div class="pl on"><div id="yt-rec"></div></div>
+        <p class="now"><b id="pk-now-title"></b><br><span id="pk-now-artist" class="muted"></span></p>
+        <div class="row gap">
+          <label>In <input id="pk-in" class="t" type="text"></label>
+          <button id="pk-set-in" class="btn small" title="Set the in point to where the player is">⇤ now</button>
+          <button id="pk-play-in" class="btn small" title="Play from the in point">▶ in</button>
+        </div>
+        <div class="row gap">
+          <label>Out <input id="pk-out" class="t" type="text"></label>
+          <button id="pk-set-out" class="btn small" title="Set the out point to where the player is">⇥ now</button>
+        </div>
+        <div class="row gap">
+          <button id="pk-rec-range" class="btn primary">● Record in → out</button>
+          <button id="pk-rec-free" class="btn">● Record from here</button>
+        </div>
+        <p id="pk-status" class="muted"></p>
+        <div id="pk-blocked" class="hint warn" hidden>
+          <span id="pk-blocked-why"></span>
+          <a id="pk-open" href="#" target="_blank" rel="noopener">Open it in YouTube Music</a>, then
+          <button id="pk-cap" class="btn small">Capture that tab</button> and press play there.
+        </div>
+        <p class="hint">Recording plays the song in real time. The first time, Chrome asks to share <b>this tab</b> with its audio; that lasts until you stop sharing or close the tab.</p>
+      </div>
+    </div>
+    <div id="pk-helper" class="offscreen" aria-hidden="true"></div>
+  </div>
+
+  <div class="card">
+    <h2>2 · Sources</h2>
+    <p class="hint">Add audio files, or record what another tab plays (for example a song in YouTube Music). Everything stays in this browser.</p>
+    <div class="row gap">
+      <label class="btn primary">Add audio files<input id="file-in" type="file" accept="audio/*,video/*" multiple hidden></label>
+      <button id="cap-btn" class="btn">● Capture tab audio</button>
+      <span id="cap-status" class="muted"></span>
+    </div>
+    <div id="cap-meter" class="meter" hidden><i></i></div>
+    <details class="hint">
+      <summary>How tab capture works</summary>
+      <ol>
+        <li>Open the song in another Chrome or Edge tab (YouTube Music, YouTube, anything).</li>
+        <li>Press <b>Capture tab audio</b>, pick that tab, and leave <b>Also share tab audio</b> ticked.</li>
+        <li>Play the part you want, then press <b>Stop capture</b>. The recording becomes a source below.</li>
+      </ol>
+      <p>Audio is recorded as raw PCM in real time (no second lossy encode). Firefox and Safari can't share tab audio.
+      To record a whole <b>Live mix</b>, open it in its own tab and capture that tab.</p>
+    </details>
+    <div id="drop" class="drop">or drop files here</div>
+    <div id="sources"></div>
+  </div>
+
+  <div class="card">
+    <h2>3 · Mix</h2>
+    <div class="settings">
+      <label>Crossfade <input id="s-xf" type="number" min="0" max="30" step="0.5"> s</label>
+      <label>Curve
+        <select id="s-curve">
+          <option value="equal">Equal power</option>
+          <option value="linear">Linear</option>
+          <option value="scurve">S-curve</option>
+        </select>
+      </label>
+      <label>Fade in <input id="s-in" type="number" min="0" max="30" step="0.5"> s</label>
+      <label>Fade out <input id="s-out" type="number" min="0" max="30" step="0.5"> s</label>
+      <label class="check"><input id="s-match" type="checkbox"> Match loudness</label>
+      <label class="check"><input id="s-norm" type="checkbox"> Normalize to −1 dBFS</label>
+    </div>
+    <p id="clips-empty" class="hint">Select part of a source's waveform and press <b>Add clip</b>. Clips play in this order, each crossfading into the next.</p>
+    <table id="clips" class="clips" hidden>
+      <thead><tr><th>#</th><th>Source</th><th>Start</th><th>End</th><th>Length</th><th>Gain dB</th><th title="Crossfade into the next clip; blank = default">X-fade →</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <canvas id="timeline" class="timeline" height="96" hidden></canvas>
+    <div class="row gap">
+      <button id="mix-play" class="btn primary" disabled>▶ Preview mix</button>
+      <button id="mix-stop" class="btn" disabled>■ Stop</button>
+      <span id="mix-info" class="muted"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>4 · Export</h2>
+    <div class="row gap">
+      <button id="ex-wav" class="btn" disabled>Download WAV</button>
+      <button id="ex-mp3" class="btn" disabled>Download MP3</button>
+      <select id="s-kbps" aria-label="MP3 bitrate">
+        <option value="128">128 kbps</option>
+        <option value="192">192 kbps</option>
+        <option value="256">256 kbps</option>
+        <option value="320">320 kbps</option>
+      </select>
+      <input id="s-name" type="text" class="name" aria-label="File name" placeholder="mix">
+      <span id="ex-status" class="muted"></span>
+    </div>
+    <p class="hint">A mix of other people's songs is fine for listening; publishing it (Instagram, YouTube, a site) can draw copyright claims.</p>
+    <p class="row gap"><button id="proj-clear" class="btn danger small">Clear project</button></p>
+  </div>
+</section>
+
+<!-- ───────────── Live mix ───────────── -->
+<section id="live" role="tabpanel" aria-labelledby="tab-live" hidden>
+  <div class="card">
+    <h2>Playlist</h2>
+    <p class="hint">Paste YouTube or YouTube Music links, one per line, optionally followed by a start and end time:
+      <code>https://music.youtube.com/watch?v=… 1:05 2:30</code>. Plays through two YouTube players, fading one into the other. Nothing is downloaded, so there's no file to export: to record one, use the Editor's tab capture.</p>
+    <textarea id="lv-paste" rows="3" placeholder="https://music.youtube.com/watch?v=…  0:45  2:10"></textarea>
+    <div class="row gap"><button id="lv-add" class="btn">Add</button><span id="lv-msg" class="muted"></span></div>
+    <table id="lv-rows" class="clips" hidden>
+      <thead><tr><th>#</th><th>Track</th><th>Start</th><th>End</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="row gap wrap">
+      <button id="lv-play" class="btn primary" disabled>▶ Play</button>
+      <button id="lv-next" class="btn" disabled>⇥ Fade to next</button>
+      <button id="lv-stop" class="btn" disabled>■ Stop</button>
+      <label>Crossfade <input id="lv-xf" type="number" min="0" max="30" step="0.5"> s</label>
+      <button id="lv-share" class="btn" disabled>Copy share link</button>
+      <span id="lv-status" class="muted"></span>
+    </div>
+    <div class="progress"><i id="lv-prog"></i></div>
+    <p id="lv-ios" class="hint warn" hidden>iPhone and iPad don't let a page change a YouTube player's volume, so transitions there are cuts, not fades.</p>
+    <div class="players">
+      <div class="pl"><div id="yt-a"></div></div>
+      <div class="pl"><div id="yt-b"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>Runs entirely in your browser. MP3 encoding by <a href="https://github.com/zhuker/lamejs">lamejs</a>, a port of <a href="https://lame.sourceforge.io/">LAME</a> (<a href="vendor/LAME-LICENSE.txt">LGPL</a>).</span>
+  <a href="/">brianpfeil.com</a>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

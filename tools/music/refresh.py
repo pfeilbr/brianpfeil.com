@@ -32,6 +32,16 @@ song on three playlists counts three times.
 Playlist notes are i18n (pl_note_<key>); config "note_keys" maps a
 playlist id to its key. A new playlist has no note until one is added.
 
+It also writes data/music_tracks.json: the tracks (video id, title,
+artists, seconds) of every public playlist on the channel and every saved
+one, which /mixer/ reads so clips can be picked from them without a sign-in
+or an API key. Unlike /music/, this does not need the playlist to embed:
+/mixer/ records a song from a YouTube Music tab when it won't play on the
+page. Playlists already on /music/ are included even when the channel's
+Playlists tab answers short (it sometimes lists 20 of 25). "exclude"
+applies here too. Whether YouTube Music greys a track out depends on where
+the request comes from, so that is left to the browser.
+
   python3 tools/music/refresh.py            # fetch and write
   python3 tools/music/refresh.py --dry-run  # fetch and print, write nothing
 
@@ -51,6 +61,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 OUT = ROOT / "data" / "music.yaml"
+TRACKS_OUT = ROOT / "data" / "music_tracks.json"
 CONFIG = HERE / "config.json"
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
@@ -223,6 +234,45 @@ def tracks(data):
     return out
 
 
+def seconds(s):
+    """"3:16" -> 196, "1:02:03" -> 3723, anything else -> None."""
+    if not re.fullmatch(r"\d+(?::\d{1,2}){1,2}", s or ""):
+        return None
+    n = 0
+    for part in s.split(":"):
+        n = n * 60 + int(part)
+    return n
+
+
+def track_rows(data):
+    """[videoId, title, "Artist, Artist", seconds] of each track."""
+    out = []
+    for item in walk(data, "musicResponsiveListItemRenderer"):
+        vid = next((w["videoId"] for w in walk(item, "watchEndpoint") if w.get("videoId")), None)
+        if not vid:
+            vid = item.get("playlistItemData", {}).get("videoId")
+        if not vid:
+            continue
+        cols = item.get("flexColumns", [])
+        title = text(cols[0].get("musicResponsiveListItemFlexColumnRenderer", {}).get("text")) if cols else ""
+        fixed = item.get("fixedColumns", [])
+        dur = seconds(text(fixed[0].get("musicResponsiveListItemFixedColumnRenderer", {}).get("text"))) if fixed else None
+        out.append([vid, title, ", ".join(artists_of(item)), dur])
+    return out
+
+
+def tracks_json(mine, saved):
+    """data/music_tracks.json: one playlist per line, so a weekly diff stays readable."""
+    lines = []
+    for kind, ps in (("mine", mine), ("saved", saved)):
+        for p in ps:
+            head = {"id": p["id"], "title": p["title"], "kind": kind}
+            if kind == "saved":
+                head["by"] = p["by"]
+            lines.append(json.dumps({**head, "tracks": p["rows"]}, ensure_ascii=False, separators=(",", ":")))
+    return '{"playlists":[\n' + ",\n".join(lines) + "\n]}\n"
+
+
 def header(data):
     """(title, owner, track count) from a YouTube Music playlist page."""
     for key in ("musicResponsiveHeaderRenderer", "musicDetailHeaderRenderer",
@@ -258,6 +308,13 @@ def vanished(old, new):
     """Share of the playlists listed in `old` that `new` no longer lists."""
     before = listed_ids(old)
     return len(before - listed_ids(new)) / len(before) if before else 0.0
+
+
+def tracks_vanished(old, new):
+    """Share of the playlists in the old music_tracks.json that the new one drops."""
+    ids = lambda t: set(re.findall(r'^\{"id":"([^"]+)"', t, re.M))
+    before = ids(old)
+    return len(before - ids(new)) / len(before) if before else 0.0
 
 
 def q(s):
@@ -306,13 +363,14 @@ def fetch_playlist(pid):
     title, owner, count = header(data)
     if not title:
         return None
-    tl = tracks(data)
+    tl, rows = tracks(data), track_rows(data)
     token, pages = continuation(data), 0
     while token and pages < MAX_PAGES:
         more = music_browse({"continuation": token})
         tl += tracks(more)
+        rows += track_rows(more)
         token, pages = continuation(more), pages + 1
-    return {"id": pid, "title": title, "by": owner, "tracks": count or len(tl), "list": tl}
+    return {"id": pid, "title": title, "by": owner, "tracks": count or len(tl), "list": tl, "rows": rows}
 
 
 def playable(p, status=None):
@@ -340,11 +398,20 @@ def main():
     cfg = json.loads(CONFIG.read_text())
 
     mine, skipped = [], []
-    for pid, title in fetch_channel(cfg["channel"]):
+    all_mine, all_saved = [], []  # every playlist a stranger can open, embeddable or not (for /mixer/)
+    channel = fetch_channel(cfg["channel"])
+    on_page = listed_ids(OUT.read_text()) if OUT.exists() else set()
+    for pid in sorted(on_page - {i for i, _ in channel} - set(cfg["saved"]) - set(cfg["exclude"])):
+        p = fetch_playlist(pid)  # on /music/ but missing from a short channel listing: /mixer/ keeps it
+        if p and p["rows"]:
+            all_mine.append(p)
+    for pid, title in channel:
         if pid in cfg["exclude"]:
             skipped.append(f"{title} (excluded in config)")
             continue
         p = fetch_playlist(pid)
+        if p and p["rows"]:
+            all_mine.append(p)
         if not playable(p):
             skipped.append(f"{title} (not playable by a stranger)")
             continue
@@ -355,6 +422,8 @@ def main():
     saved = []
     for pid in cfg["saved"]:
         p = fetch_playlist(pid)
+        if p and p["rows"]:
+            all_saved.append(p)
         if playable(p):
             saved.append(p)
         else:
@@ -375,18 +444,32 @@ def main():
         print(f"  skip   {s}")
     print(f"  {counted} tracks; top artist {artists[0]['name']} ({artists[0]['count']})")
 
+    all_mine.sort(key=lambda p: (-len(p["rows"]), p["title"].lower()))
+    tracks_out = tracks_json(all_mine, all_saved)
+    print(f"  /mixer/: {len(all_mine) + len(all_saved)} playlists, "
+          f"{sum(len(p['rows']) for p in all_mine + all_saved)} tracks")
+
     if args.dry_run:
         return
+    # Each file has its own guard, so a run that YouTube answers partly
+    # (embeds refused from some networks) can still refresh the other.
     old = OUT.read_text() if OUT.exists() else ""
-    lost = vanished(old, out)
-    if lost > MAX_LOSS and not args.force:
-        sys.exit(f"{lost:.0%} of the listed playlists vanished -- likely a partial answer "
-                 "from YouTube, so nothing was written (--force if it is real)")
-    if old == out:
-        print("data/music.yaml unchanged")
-        return
-    OUT.write_text(out)
-    print("wrote data/music.yaml")
+    old_tracks = TRACKS_OUT.read_text() if TRACKS_OUT.exists() else ""
+    for path, new, lost in ((OUT, out, vanished(old, out)),
+                            (TRACKS_OUT, tracks_out, tracks_vanished(old_tracks, tracks_out))):
+        name = path.relative_to(ROOT)
+        if lost > MAX_LOSS and not args.force:
+            print(f"{name}: {lost:.0%} of its playlists vanished -- likely a partial answer "
+                  "from YouTube, so it was not written (--force if it is real)", file=sys.stderr)
+            failed = True
+            continue
+        if path.exists() and path.read_text() == new:
+            print(f"{name} unchanged")
+        else:
+            path.write_text(new)
+            print(f"wrote {name}")
+    if "failed" in locals():
+        sys.exit(1)
 
 
 if __name__ == "__main__":
