@@ -39,6 +39,7 @@ main { max-width: 64rem; margin: 0 auto; padding: 1rem; }
 .btn { display: inline-flex; align-items: center; gap: .3rem; border: 1px solid var(--line); background: var(--card); color: var(--text); padding: .45rem .85rem; border-radius: 8px; font: inherit; cursor: pointer; white-space: nowrap; }
 .btn:hover:not(:disabled) { border-color: var(--accent); }
 .btn:disabled { opacity: .45; cursor: default; }
+.btn.on { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn.rec { background: var(--danger); border-color: var(--danger); color: #fff; }
 .btn.danger { color: var(--danger); }

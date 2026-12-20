@@ -54,9 +54,10 @@ function save() {
 
 /* ───────── playback ───────── */
 
-let playing = null; // { node, from, t0, onTick }
+let playing = null; // { node, from, to, loop, pos, last, onTick }
 
-function play(buffer, from, to, onTick) {
+/** Play buffer from..to; with loop, repeat from..to until stopped (seamless: Web Audio's own loop). */
+function play(buffer, from, to, onTick, loop = false) {
   stop();
   ac.resume();
   from = clamp(from, 0, buffer.duration);
@@ -65,16 +66,42 @@ function play(buffer, from, to, onTick) {
   const node = ac.createBufferSource();
   node.buffer = buffer;
   node.connect(ac.destination);
-  node.start(0, from, to - from);
-  const p = { node, from, to, t0: ac.currentTime, onTick };
+  if (loop) {
+    node.loop = true;
+    node.loopStart = from;
+    node.loopEnd = to;
+    node.start(0, from);
+  } else node.start(0, from, to - from);
+  const p = { node, from, to, loop, pos: from, last: ac.currentTime, onTick };
   node.onended = () => { if (playing === p) stop(); };
   playing = p;
-  const loop = () => {
+  const tick = () => {
     if (playing !== p) return;
-    onTick(Math.min(to, from + ac.currentTime - p.t0));
-    p.raf = requestAnimationFrame(loop);
+    // Track the playhead the way the node moves it, so a loop moved mid-play stays in step.
+    const now = ac.currentTime;
+    p.pos += now - p.last;
+    p.last = now;
+    if (p.loop && p.pos >= p.to) p.pos = p.from + ((p.pos - p.to) % (p.to - p.from));
+    onTick(Math.min(p.to, p.pos));
+    p.raf = requestAnimationFrame(tick);
   };
-  loop();
+  tick();
+}
+
+/** Move a playing loop to a new range without a restart (the node wraps at the new end). */
+function retarget(from, to) {
+  const p = playing;
+  if (!p || !p.loop || to - from < 0.05) return;
+  if (p.pos < from || p.pos >= to) { // the playhead is outside the new loop: jump into it
+    const src = p.src;
+    play(p.node.buffer, from, to, p.onTick, true);
+    if (playing) playing.src = src;
+    return;
+  }
+  p.node.loopStart = from;
+  p.node.loopEnd = to;
+  p.from = from;
+  p.to = to;
 }
 
 function stop() {
@@ -137,6 +164,7 @@ function buildSource(s) {
   const end = el("input", { class: "t", type: "text", "aria-label": "Selection end" });
   const len = el("span", { class: "muted" });
   const playBtn = el("button", { class: "btn small", text: "▶ Play selection" });
+  const loopBtn = el("button", { class: "btn small", text: "⟲ Loop", title: "Loop the selection; drag its edges while it plays", "aria-pressed": "false" });
   const name = el("b", { text: s.name, title: s.name });
   const root = el("div", { class: "src" },
     el("div", { class: "src-head" }, name, el("span", { class: "muted", text: fmt(s.buffer.duration, true) }),
@@ -148,21 +176,27 @@ function buildSource(s) {
     canvas,
     el("div", { class: "src-ctl" },
       el("span", { class: "muted", text: "Selection" }), start, el("span", { text: "–" }), end, len,
-      playBtn,
+      playBtn, loopBtn,
       el("button", { class: "btn small primary", text: "+ Add clip", onclick: () => addClip(s) })));
-  s.els = { root, canvas, start, end, len, playBtn };
+  s.els = { root, canvas, start, end, len, playBtn, loopBtn };
 
   const setSel = () => {
     const a = parseTime(start.value), b = parseTime(end.value);
     if (a == null || b == null || isNaN(a) || isNaN(b)) return syncSel(s);
     s.sel = { a: clamp(Math.min(a, b), 0, s.buffer.duration), b: clamp(Math.max(a, b), 0, s.buffer.duration) };
     syncSel(s); save();
+    followLoop(s);
   };
   start.addEventListener("change", setSel);
   end.addEventListener("change", setSel);
   playBtn.addEventListener("click", () => {
-    if (playing && playing.src === s) return stop();
+    if (playing && playing.src === s && !playing.loop) return stop();
     play(s.buffer, s.sel.a, s.sel.b, (t) => tickSource(s, t));
+    if (playing) playing.src = s;
+  });
+  loopBtn.addEventListener("click", () => {
+    if (playing && playing.src === s && playing.loop) return stop();
+    play(s.buffer, s.sel.a, s.sel.b, (t) => tickSource(s, t), true);
     if (playing) playing.src = s;
   });
 
@@ -191,6 +225,7 @@ function buildSource(s) {
       if (s.sel.a > s.sel.b) { s.sel = { a: s.sel.b, b: s.sel.a }; drag.mode = drag.mode === "a" ? "b" : "a"; }
     }
     syncSel(s);
+    followLoop(s);
   });
   canvas.addEventListener("pointerup", (e) => {
     if (!drag) return;
@@ -208,8 +243,17 @@ function buildSource(s) {
 
 function tickSource(s, t) {
   s.pos = t;
-  s.els.playBtn.textContent = t == null ? "▶ Play selection" : "■ Stop";
+  const looping = t != null && playing?.loop;
+  s.els.playBtn.textContent = t == null || looping ? "▶ Play selection" : "■ Stop";
+  s.els.loopBtn.textContent = looping ? "■ Stop loop" : "⟲ Loop";
+  s.els.loopBtn.setAttribute("aria-pressed", String(!!looping));
+  s.els.loopBtn.classList.toggle("on", !!looping);
   drawWave(s);
+}
+
+/** A looping source follows its selection as it changes. */
+function followLoop(s) {
+  if (playing && playing.src === s && playing.loop) retarget(s.sel.a, s.sel.b);
 }
 
 function syncSel(s) {
