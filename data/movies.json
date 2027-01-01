@@ -83,17 +83,25 @@
       "offers": [
         {
           "type": "free",
-          "service": "Tubi TV",
-          "icon": "/movies/services/tubitv.webp",
-          "url": "https://tubitv.com/movies/602430",
-          "price": null,
-          "quality": "SD"
-        },
-        {
-          "type": "free",
           "service": "YouTube Free",
           "icon": "/movies/services/youtubefree.webp",
           "url": "https://www.youtube.com/watch?v=VrRr3sUmC18",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Peacock Premium",
+          "icon": "/movies/services/peacocktv.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/the-shawshank-redemption/f322088d-ac24-31a8-be27-4c6f38675b51",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Peacock Premium Plus",
+          "icon": "/movies/services/peacocktvpremium.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/the-shawshank-redemption/f322088d-ac24-31a8-be27-4c6f38675b51",
           "price": null,
           "quality": "HD"
         },
@@ -141,8 +149,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0000399WI?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$8.35",
+          "url": "https://www.amazon.com/dp/B0C2WL7QMW?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$13.28",
           "quality": "DVD"
         },
         {
@@ -287,6 +295,22 @@
           "quality": "SD"
         },
         {
+          "type": "stream",
+          "service": "Peacock Premium",
+          "icon": "/movies/services/peacocktv.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/fight-club/c6c59ab5-459f-3a59-b57e-fd21fcf82300",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
+          "service": "Peacock Premium Plus",
+          "icon": "/movies/services/peacocktvpremium.webp",
+          "url": "https://www.peacocktv.com/watch/asset/movies/fight-club/c6c59ab5-459f-3a59-b57e-fd21fcf82300",
+          "price": null,
+          "quality": "HD"
+        },
+        {
           "type": "rent",
           "service": "Amazon Video",
           "icon": "/movies/services/amazon.webp",
@@ -315,7 +339,7 @@
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
           "url": "https://www.amazon.com/dp/B00003W8NM?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$2.21",
+          "price": "$2.15",
           "quality": "DVD"
         },
         {
@@ -821,6 +845,14 @@
       "offers": [
         {
           "type": "stream",
+          "service": "AMC+ Amazon Channel",
+          "icon": "/movies/services/amazonamcplus.webp",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c6774d53-9b7b-47e5-9de8-fe33eb38af04",
+          "price": null,
+          "quality": "HD"
+        },
+        {
+          "type": "stream",
           "service": "Howdy Amazon Channel",
           "icon": "/movies/services/amazonhowdy.webp",
           "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c6774d53-9b7b-47e5-9de8-fe33eb38af04",
@@ -861,22 +893,6 @@
         },
         {
           "type": "stream",
-          "service": "Peacock Premium",
-          "icon": "/movies/services/peacocktv.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/gladiator/ee0889ae-2fd9-39d5-89c4-141d46a7bf70",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Peacock Premium Plus",
-          "icon": "/movies/services/peacocktvpremium.webp",
-          "url": "https://www.peacocktv.com/watch/asset/movies/gladiator/ee0889ae-2fd9-39d5-89c4-141d46a7bf70",
-          "price": null,
-          "quality": "HD"
-        },
-        {
-          "type": "stream",
           "service": "Philo",
           "icon": "/movies/services/philo.webp",
           "url": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0Mzk1MzU",
@@ -903,8 +919,8 @@
           "type": "rent",
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
-          "url": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A397380075",
-          "price": "$5.99",
+          "url": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A978530057",
+          "price": "$3.99",
           "quality": "4K"
         },
         {
@@ -943,9 +959,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0010V619W?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$11.98",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B079ZS9M3T?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$16.95",
+          "quality": "BLURAY_4K"
         },
         {
           "type": "buy",
@@ -959,7 +975,7 @@
           "type": "buy",
           "service": "Apple TV Store",
           "icon": "/movies/services/itunes.webp",
-          "url": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A397380075",
+          "url": "https://tv.apple.com/us/movie/gladiator/umc.cmc.50lk1pxm803ym8vizumxitxd2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A978530057",
           "price": "$4.99",
           "quality": "4K"
         },
@@ -1148,8 +1164,8 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B003VD2QAU?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$9.68",
+          "url": "https://www.amazon.com/dp/B003TT2X6I?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$2.99",
           "quality": "BLURAY"
         },
         {
@@ -1353,9 +1369,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B00LTQPAVI?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$8.99",
-          "quality": "DVD"
+          "url": "https://www.amazon.com/dp/B003TT2X72?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$7.82",
+          "quality": "BLURAY"
         },
         {
           "type": "buy",
@@ -1696,35 +1712,11 @@
         },
         {
           "type": "free",
-          "service": "Tubi TV",
-          "icon": "/movies/services/tubitv.webp",
-          "url": "https://tubitv.com/movies/457982",
-          "price": null,
-          "quality": "SD"
-        },
-        {
-          "type": "free",
           "service": "YouTube Free",
           "icon": "/movies/services/youtubefree.webp",
           "url": "https://www.youtube.com/watch?v=QnmMjj9e2Dc",
           "price": null,
           "quality": "HD"
-        },
-        {
-          "type": "stream",
-          "service": "Apple TV",
-          "icon": "/movies/services/appletvplus.webp",
-          "url": "https://tv.apple.com/us/movie/titanic/umc.cmc.2xfg89gkgo2469x0985e0eqq7?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
-          "price": null,
-          "quality": "4K"
-        },
-        {
-          "type": "stream",
-          "service": "Apple TV Amazon Channel",
-          "icon": "/movies/services/amazonappletvplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d6a9f69d-e7a0-eb6c-e4db-c3687f8cdcee",
-          "price": null,
-          "quality": "4K"
         },
         {
           "type": "stream",
@@ -1746,7 +1738,7 @@
           "type": "stream",
           "service": "Paramount+ Amazon Channel",
           "icon": "/movies/services/amazonparamountplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e6bc3d22-a2f1-4d76-ade2-7f5a15867d20",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d6a9f69d-e7a0-eb6c-e4db-c3687f8cdcee",
           "price": null,
           "quality": "4K"
         },
@@ -1966,7 +1958,7 @@
           "type": "stream",
           "service": "Paramount+ Amazon Channel",
           "icon": "/movies/services/amazonparamountplus.webp",
-          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a75bbfef-d811-4fcc-9b4c-192e2fc43b28",
+          "url": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
           "price": null,
           "quality": "4K"
         },
@@ -2038,9 +2030,9 @@
           "type": "buy",
           "service": "Amazon DVD / Blu-ray",
           "icon": "/movies/services/amazondvdbr.webp",
-          "url": "https://www.amazon.com/dp/B0923GKN5Y?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
-          "price": "$13.74",
-          "quality": "BLURAY"
+          "url": "https://www.amazon.com/dp/B00005S06A?tag=justwatch09-20&linkCode=osi&th=1&psc=1",
+          "price": "$14.69",
+          "quality": "DVD"
         },
         {
           "type": "buy",
